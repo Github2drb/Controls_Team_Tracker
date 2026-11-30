@@ -6836,7 +6836,29 @@
       ],
       "currentStatus": "in_progress",
       "constraint": ""
+    },
+    {
+      "id": "wa-1796020180508",
+      "engineerName": "Ramkumar Annamalai",
+      "weekStart": "2026-11-30",
+      "projectName": "[3A-CC1-26040] Classified Cycling-7SP HUB ASSEMBLY & EO",
+      "resourceLockedFrom": "",
+      "resourceLockedTill": "",
+      "internalTarget": "",
+      "customerTarget": "",
+      "tasks": [
+        {
+          "id": "t-1796020175809",
+          "taskName": "Complete testing of line except laser marking controller",
+          "type": "weekly",
+          "assignedDate": "2026-11-30",
+          "status": "not_started",
+          "targetDate": "2026-11-30"
+        }
+      ],
+      "currentStatus": "in_progress",
+      "constraint": ""
     }
   ],
-  "lastUpdated": "2026-11-30T06:11:47.439Z"
+  "lastUpdated": "2026-11-30T06:29:40.508Z"
 }
