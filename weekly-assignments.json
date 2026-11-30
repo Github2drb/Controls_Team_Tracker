@@ -6732,7 +6732,45 @@
       ],
       "currentStatus": "installation_in_progress",
       "constraint": ""
+    },
+    {
+      "id": "wa-1796019032960",
+      "engineerName": "Susanth K M",
+      "weekStart": "2026-11-30",
+      "projectName": "DK1-25110- ODU Assembly auto line",
+      "resourceLockedFrom": "",
+      "resourceLockedTill": "",
+      "internalTarget": "",
+      "customerTarget": "",
+      "tasks": [
+        {
+          "id": "t-1796018988130",
+          "taskName": "Taking Peak Load and Distance from Smart Kit and pushing it to PLC",
+          "type": "weekly",
+          "assignedDate": "2026-11-30",
+          "status": "not_started",
+          "targetDate": "2026-11-30"
+        },
+        {
+          "id": "t-1796019003536",
+          "taskName": "Auto Station initialization testing",
+          "type": "weekly",
+          "assignedDate": "2026-11-30",
+          "status": "not_started",
+          "targetDate": "2026-11-30"
+        },
+        {
+          "id": "t-1796019025992",
+          "taskName": "Rotor pressing change from position mode to load based",
+          "type": "daily",
+          "assignedDate": "2026-11-30",
+          "status": "not_started",
+          "targetDate": "2026-11-30"
+        }
+      ],
+      "currentStatus": "in_progress",
+      "constraint": ""
     }
   ],
-  "lastUpdated": "2026-11-30T06:07:25.570Z"
+  "lastUpdated": "2026-11-30T06:10:32.960Z"
 }
