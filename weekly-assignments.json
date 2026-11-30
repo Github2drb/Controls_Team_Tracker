@@ -6792,7 +6792,29 @@
       ],
       "currentStatus": "in_progress",
       "constraint": ""
+    },
+    {
+      "id": "wa-1796019083170",
+      "engineerName": "Harsha K",
+      "weekStart": "2026-11-30",
+      "projectName": "3A-SL1-26070 - Summit Laemchabang-New Vacuum Cold Press Machine",
+      "resourceLockedFrom": "",
+      "resourceLockedTill": "",
+      "internalTarget": "",
+      "customerTarget": "",
+      "tasks": [
+        {
+          "id": "t-1796019078502",
+          "taskName": "Individual test and HMI Screens Completion",
+          "type": "weekly",
+          "assignedDate": "2026-11-30",
+          "status": "not_started",
+          "targetDate": "2026-11-30"
+        }
+      ],
+      "currentStatus": "in_progress",
+      "constraint": ""
     }
   ],
-  "lastUpdated": "2026-11-30T06:10:57.591Z"
+  "lastUpdated": "2026-11-30T06:11:23.170Z"
 }
