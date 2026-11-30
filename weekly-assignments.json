@@ -6673,8 +6673,9 @@
           "taskName": "FMT Trials with customer part in front of customers",
           "type": "weekly",
           "assignedDate": "2026-11-27",
-          "status": "not_started",
-          "targetDate": "2026-11-27"
+          "status": "completed",
+          "targetDate": "2026-11-27",
+          "completionDate": "2026-11-30"
         },
         {
           "id": "t-1795764514745",
