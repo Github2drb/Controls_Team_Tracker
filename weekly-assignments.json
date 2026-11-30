@@ -6507,8 +6507,9 @@
           "taskName": "Main HMI All screen completion",
           "type": "weekly",
           "assignedDate": "2026-11-24",
-          "status": "in_progress",
-          "targetDate": "2026-11-24"
+          "status": "completed",
+          "targetDate": "2026-11-24",
+          "completionDate": "2026-11-30"
         }
       ],
       "currentStatus": "in_progress",
