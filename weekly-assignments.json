@@ -6165,7 +6165,7 @@
       "customerTarget": "2026-12-11",
       "tasks": [],
       "currentStatus": "in_progress",
-      "constraint": "DAP not yet shared by Mechanical Team. \nWiring going ON\nDAP Shared. Sequence Chart shared to Harsha. \n16-11-26 Offline Programming in progress.\n25-11-26 Mitsubishi Servo Configuration done"
+      "constraint": "DAP not yet shared by Mechanical Team. \nWiring going ON\nDAP Shared. Sequence Chart shared to Harsha. \n16-11-26 Offline Programming in progress.\n25-11-26 Mitsubishi Servo Configuration done\n30-11-26 Individual Test Screen development in progress"
     },
     {
       "id": "wa-1794813913026",
@@ -6730,5 +6730,5 @@
       "constraint": ""
     }
   ],
-  "lastUpdated": "2026-11-30T06:06:16.555Z"
+  "lastUpdated": "2026-11-30T06:06:39.353Z"
 }
