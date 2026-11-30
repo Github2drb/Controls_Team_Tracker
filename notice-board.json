@@ -366,7 +366,19 @@
         }
       ],
       "dismissedMissed": []
+    },
+    "admin": {
+      "comments": [
+        {
+          "id": "c-1796037099468",
+          "text": "Interview done for Santhosh. Krishna not joined for interview. both are for pune team. Discussed with susanth regarding sequence change in station -3 when press is NG. Hold Teams meeting with Nithya,Krishna regarding ODU sign off and cycle time reduction consideration in station-5 and 9",
+          "date": "2026-11-30",
+          "type": "update",
+          "createdAt": "2026-11-30T11:11:39.468Z"
+        }
+      ],
+      "dismissedMissed": []
     }
   },
-  "lastUpdated": "2026-08-18T11:39:29.892Z"
+  "lastUpdated": "2026-11-30T11:11:39.468Z"
 }
