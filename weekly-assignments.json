@@ -6467,8 +6467,9 @@
           "taskName": "Auto Initialization rework in sequence",
           "type": "daily",
           "assignedDate": "2026-11-24",
-          "status": "in_progress",
-          "targetDate": "2026-11-24"
+          "status": "completed",
+          "targetDate": "2026-11-24",
+          "completionDate": "2026-11-30"
         },
         {
           "id": "t-1795500178053",
