@@ -412,9 +412,9 @@
           "currentStatus": "sat",
           "resourceLockedFrom": "2026-07-20",
           "resourceLockedTill": "2026-11-06",
-          "internalTarget": "2026-11-13",
-          "customerTarget": "2026-11-14",
-          "updatedAt": "2026-12-01T04:22:58.390Z"
+          "internalTarget": "2026-12-07",
+          "customerTarget": "2026-12-10",
+          "updatedAt": "2026-12-01T04:24:46.872Z"
         },
         "veeresh m": {
           "displayName": "Veeresh M",
@@ -611,5 +611,5 @@
       }
     }
   },
-  "lastUpdated": "2026-12-01T04:23:19.573Z"
+  "lastUpdated": "2026-12-01T04:24:46.872Z"
 }
