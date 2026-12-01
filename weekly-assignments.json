@@ -4958,9 +4958,9 @@
       "weekStart": "2026-10-05",
       "projectName": "[3A-CC1-26040] Classified Cycling-7SP HUB ASSEMBLY & EO",
       "resourceLockedFrom": "2026-09-08",
-      "resourceLockedTill": "2026-12-05",
+      "resourceLockedTill": "2026-12-12",
       "internalTarget": "2026-11-09",
-      "customerTarget": "2026-11-13",
+      "customerTarget": "2026-11-11",
       "tasks": [
         {
           "id": "t-1791520116769",
@@ -6860,5 +6860,5 @@
       "constraint": ""
     }
   ],
-  "lastUpdated": "2026-12-01T04:23:34.867Z"
+  "lastUpdated": "2026-12-01T04:23:50.964Z"
 }
