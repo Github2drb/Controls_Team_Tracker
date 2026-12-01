@@ -429,10 +429,10 @@
           "displayName": "Indrakumar",
           "currentStatus": "sat",
           "resourceLockedFrom": "2026-10-01",
-          "resourceLockedTill": "2026-11-07",
-          "internalTarget": "2026-11-10",
-          "customerTarget": "2026-11-12",
-          "updatedAt": "2026-12-01T04:23:19.573Z"
+          "resourceLockedTill": "2026-12-11",
+          "internalTarget": "2026-12-07",
+          "customerTarget": "2026-12-10",
+          "updatedAt": "2026-12-01T04:25:06.896Z"
         },
         "swapnil pradip patil": {
           "displayName": "Swapnil Pradip Patil",
@@ -611,5 +611,5 @@
       }
     }
   },
-  "lastUpdated": "2026-12-01T04:24:46.872Z"
+  "lastUpdated": "2026-12-01T04:25:06.896Z"
 }
