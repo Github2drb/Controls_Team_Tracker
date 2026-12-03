@@ -6870,7 +6870,19 @@
       "customerTarget": "2027-01-29",
       "tasks": [],
       "currentStatus": "not_started"
+    },
+    {
+      "id": "wa-1796273658723",
+      "engineerName": "Santhosh N",
+      "weekStart": "2026-11-30",
+      "projectName": "3A-YI1-26117-Horizontal Twisting SPM",
+      "resourceLockedFrom": "2026-12-02",
+      "resourceLockedTill": "2027-01-31",
+      "internalTarget": "2027-01-26",
+      "customerTarget": "2027-01-29",
+      "tasks": [],
+      "currentStatus": "not_started"
     }
   ],
-  "lastUpdated": "2026-12-03T04:34:05.055Z"
+  "lastUpdated": "2026-12-03T04:54:18.723Z"
 }
