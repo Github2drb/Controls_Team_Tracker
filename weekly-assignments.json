@@ -6852,7 +6852,7 @@
           "taskName": "Complete testing of line except laser marking controller",
           "type": "weekly",
           "assignedDate": "2026-11-30",
-          "status": "not_started",
+          "status": "in_progress",
           "targetDate": "2026-11-30"
         }
       ],
