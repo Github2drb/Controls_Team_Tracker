@@ -6942,7 +6942,53 @@
       ],
       "currentStatus": "not_started",
       "constraint": ""
+    },
+    {
+      "id": "wa-1796303554467",
+      "engineerName": "Ramkumar Annamalai",
+      "weekStart": "2026-11-30",
+      "projectName": "[3A-CC1-26040] Classified Cycling-7SP HUB ASSEMBLY & EO",
+      "resourceLockedFrom": "",
+      "resourceLockedTill": "",
+      "internalTarget": "",
+      "customerTarget": "",
+      "tasks": [
+        {
+          "id": "t-1796303483618",
+          "taskName": "Flap Sequence(3 times) in station1A and 1B",
+          "type": "weekly",
+          "assignedDate": "2026-12-03",
+          "status": "not_started",
+          "targetDate": "2026-12-03"
+        },
+        {
+          "id": "t-1796303503052",
+          "taskName": "Sun2 Flap followed by Sun1 Flap in Station4",
+          "type": "weekly",
+          "assignedDate": "2026-12-03",
+          "status": "not_started",
+          "targetDate": "2026-12-03"
+        },
+        {
+          "id": "t-1796303539272",
+          "taskName": "Flap1:2 times->Flap2:2times->Flap1:2times->Flap3:2times",
+          "type": "weekly",
+          "assignedDate": "2026-12-03",
+          "status": "not_started",
+          "targetDate": "2026-12-03"
+        },
+        {
+          "id": "t-1796303551655",
+          "taskName": "Laser Controller Date format change",
+          "type": "weekly",
+          "assignedDate": "2026-12-03",
+          "status": "not_started",
+          "targetDate": "2026-12-03"
+        }
+      ],
+      "currentStatus": "not_started",
+      "constraint": ""
     }
   ],
-  "lastUpdated": "2026-12-03T13:00:46.028Z"
+  "lastUpdated": "2026-12-03T13:12:34.467Z"
 }
