@@ -7002,16 +7002,7 @@
       "resourceLockedTill": "",
       "internalTarget": "",
       "customerTarget": "",
-      "tasks": [
-        {
-          "id": "t-1796360094468",
-          "taskName": "Flap Sequence change in station-2",
-          "type": "daily",
-          "assignedDate": "2026-12-04",
-          "status": "not_started",
-          "targetDate": "2026-12-04"
-        }
-      ],
+      "tasks": [],
       "currentStatus": "in_progress",
       "constraint": ""
     }
