@@ -17,6 +17,20 @@
       "createdAt": "2026-06-05T12:38:33.659Z"
     },
     {
+      "id": "post-1796377372878",
+      "title": "Push Button and Indicator Form",
+      "author": "Admin",
+      "date": "2026-12-04",
+      "category": "General",
+      "tags": [],
+      "coverImage": "https://raw.githubusercontent.com/Github2drb/Controls_Team_Tracker/main/blog-images/customer-pb-form-cover.jpg",
+      "excerpt": "",
+      "content": "<div class=\"pbf\">\n<style>\n.pbf{max-width:780px;display:grid;gap:18px;font-size:15px;line-height:1.6}\n.pbf *{box-sizing:border-box}\n.pbf h2,.pbf h3,.pbf p,.pbf ol,.pbf ul{margin:0}\n.pbf-hero{border:1px solid hsl(var(--border));border-radius:16px;padding:22px;background:linear-gradient(135deg,hsl(var(--primary)/.12),hsl(var(--card)))}\n.pbf-hero h2{font-size:21px;font-weight:700;margin-bottom:6px}\n.pbf-hero p{color:hsl(var(--muted-foreground));margin-bottom:16px}\n.pbf a.pbf-btn{display:inline-flex;align-items:center;gap:8px;padding:11px 20px;border-radius:10px;background:hsl(var(--primary));color:hsl(var(--primary-foreground));font-weight:600;text-decoration:none}\n.pbf a.pbf-btn:hover{opacity:.9}\n.pbf-note{font-size:13px;color:hsl(var(--muted-foreground));margin-top:12px!important}\n.pbf h3{font-size:16px;font-weight:700;margin-bottom:10px}\n.pbf-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:10px;list-style:none;padding:0}\n.pbf-grid li{border:1px solid hsl(var(--border));border-radius:10px;padding:10px 12px;background:hsl(var(--card))}\n.pbf-grid b{color:hsl(var(--primary));margin-right:6px}\n.pbf ol{padding-left:22px;display:grid;gap:6px;list-style:decimal}\n.pbf-tip{border-left:3px solid hsl(var(--primary));border-radius:0 10px 10px 0;padding:10px 14px;background:hsl(var(--muted)/.6)}\n</style>\n  <div class=\"pbf-hero\">\n    <h2>Customer PB, Indicator, Panel Wiring &amp; Safety Logic Requirement Form</h2>\n    <p>Capture the customer's push button, indicator lamp, tower lamp, panel wiring and safety logic requirements in one form, then export it as Excel and PDF.</p>\n    <a class=\"pbf-btn\" href=\"/customer-pb-indicator-form\">📝 Open the Form</a>\n    <p class=\"pbf-note\">You need to be logged in to the Controls Dashboard. The form is also in the top menu as <b>Customer Form</b>.</p>\n  </div>\n\n  <div>\n    <h3>What the form covers</h3>\n    <ul class=\"pbf-grid\">\n      <li><b>1</b>Project Information</li>\n      <li><b>2</b>Push Buttons, Indicators &amp; Tower Lamp device list</li>\n      <li><b>3</b>Electrical Panel Requirements checklist</li>\n      <li><b>4</b>Standard colour coding for wiring</li>\n      <li><b>5</b>Safety Indicator Light Logic</li>\n      <li><b>6</b>Tower Lamp Status Logic</li>\n      <li><b>7</b>Door Safety &amp; Reset Logic</li>\n      <li><b>8</b>Emergency Stop &amp; Reset Logic</li>\n      <li><b>9</b>Light Curtain Logic</li>\n      <li><b>10</b>Review &amp; Customer Sign-off</li>\n    </ul>\n  </div>\n\n  <div>\n    <h3>How to use it</h3>\n    <ol>\n      <li>Click <b>Open the Form</b> and fill in the Project Information (Project Name or Code, and Customer Name are required).</li>\n      <li>Complete the device list, panel checklist and the safety logic sections with the customer.</li>\n      <li>Use <b>Save Draft</b> to keep your progress and <b>Load Draft</b> to continue later. Drafts are stored on <b>this device and browser only</b>.</li>\n      <li>Use <b>Download Excel</b> or <b>Download PDF</b> any time to get a copy.</li>\n      <li>When the customer has signed off, click <b>Submit Completed Form</b>. It downloads the Excel and PDF, then opens an email to the admin.</li>\n    </ol>\n  </div>\n\n  <p class=\"pbf-tip\"><b>Before you send:</b> the email opens without attachments. Attach the two downloaded files (<i>PB_Indicator_Safety_Form_…xlsx</i> and <i>…pdf</i>) and then press Send.</p>\n</div>",
+      "isPinned": false,
+      "isPublished": true,
+      "createdAt": "2026-12-04T09:42:52.878Z"
+    },
+    {
       "id": "post-1783138187307",
       "title": "Engineer Performance Matrix — How the Score Is Calculated ",
       "author": "Admin",
@@ -61,21 +75,7 @@
       "isPinned": false,
       "isPublished": true,
       "createdAt": "2026-06-21T08:05:00.720Z"
-    },
-    {
-      "id": "post-1796377372878",
-      "title": "Push Button and Indicator Form",
-      "author": "Admin",
-      "date": "2026-12-04",
-      "category": "General",
-      "tags": [],
-      "coverImage": "https://raw.githubusercontent.com/Github2drb/Controls_Team_Tracker/main/blog-images/customer-pb-form-cover.jpg",
-      "excerpt": "",
-      "content": "<div class=\"pbf\">\n<style>\n.pbf{max-width:780px;display:grid;gap:18px;font-size:15px;line-height:1.6}\n.pbf *{box-sizing:border-box}\n.pbf h2,.pbf h3,.pbf p,.pbf ol,.pbf ul{margin:0}\n.pbf-hero{border:1px solid hsl(var(--border));border-radius:16px;padding:22px;background:linear-gradient(135deg,hsl(var(--primary)/.12),hsl(var(--card)))}\n.pbf-hero h2{font-size:21px;font-weight:700;margin-bottom:6px}\n.pbf-hero p{color:hsl(var(--muted-foreground));margin-bottom:16px}\n.pbf a.pbf-btn{display:inline-flex;align-items:center;gap:8px;padding:11px 20px;border-radius:10px;background:hsl(var(--primary));color:hsl(var(--primary-foreground));font-weight:600;text-decoration:none}\n.pbf a.pbf-btn:hover{opacity:.9}\n.pbf-note{font-size:13px;color:hsl(var(--muted-foreground));margin-top:12px!important}\n.pbf h3{font-size:16px;font-weight:700;margin-bottom:10px}\n.pbf-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:10px;list-style:none;padding:0}\n.pbf-grid li{border:1px solid hsl(var(--border));border-radius:10px;padding:10px 12px;background:hsl(var(--card))}\n.pbf-grid b{color:hsl(var(--primary));margin-right:6px}\n.pbf ol{padding-left:22px;display:grid;gap:6px;list-style:decimal}\n.pbf-tip{border-left:3px solid hsl(var(--primary));border-radius:0 10px 10px 0;padding:10px 14px;background:hsl(var(--muted)/.6)}\n</style>\n  <div class=\"pbf-hero\">\n    <h2>Customer PB, Indicator, Panel Wiring &amp; Safety Logic Requirement Form</h2>\n    <p>Capture the customer's push button, indicator lamp, tower lamp, panel wiring and safety logic requirements in one form, then export it as Excel and PDF.</p>\n    <a class=\"pbf-btn\" href=\"/customer-pb-indicator-form\">📝 Open the Form</a>\n    <p class=\"pbf-note\">You need to be logged in to the Controls Dashboard. The form is also in the top menu as <b>Customer Form</b>.</p>\n  </div>\n\n  <div>\n    <h3>What the form covers</h3>\n    <ul class=\"pbf-grid\">\n      <li><b>1</b>Project Information</li>\n      <li><b>2</b>Push Buttons, Indicators &amp; Tower Lamp device list</li>\n      <li><b>3</b>Electrical Panel Requirements checklist</li>\n      <li><b>4</b>Standard colour coding for wiring</li>\n      <li><b>5</b>Safety Indicator Light Logic</li>\n      <li><b>6</b>Tower Lamp Status Logic</li>\n      <li><b>7</b>Door Safety &amp; Reset Logic</li>\n      <li><b>8</b>Emergency Stop &amp; Reset Logic</li>\n      <li><b>9</b>Light Curtain Logic</li>\n      <li><b>10</b>Review &amp; Customer Sign-off</li>\n    </ul>\n  </div>\n\n  <div>\n    <h3>How to use it</h3>\n    <ol>\n      <li>Click <b>Open the Form</b> and fill in the Project Information (Project Name or Code, and Customer Name are required).</li>\n      <li>Complete the device list, panel checklist and the safety logic sections with the customer.</li>\n      <li>Use <b>Save Draft</b> to keep your progress and <b>Load Draft</b> to continue later. Drafts are stored on <b>this device and browser only</b>.</li>\n      <li>Use <b>Download Excel</b> or <b>Download PDF</b> any time to get a copy.</li>\n      <li>When the customer has signed off, click <b>Submit Completed Form</b>. It downloads the Excel and PDF, then opens an email to the admin.</li>\n    </ol>\n  </div>\n\n  <p class=\"pbf-tip\"><b>Before you send:</b> the email opens without attachments. Attach the two downloaded files (<i>PB_Indicator_Safety_Form_…xlsx</i> and <i>…pdf</i>) and then press Send.</p>\n</div>",
-      "isPinned": false,
-      "isPublished": true,
-      "createdAt": "2026-12-04T09:42:52.878Z"
     }
   ],
-  "lastUpdated": "2026-12-04T09:48:42.662Z"
+  "lastUpdated": "2026-12-04T09:50:54.735Z"
 }
