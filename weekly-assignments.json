@@ -7027,7 +7027,19 @@
       ],
       "currentStatus": "in_progress",
       "constraint": ""
+    },
+    {
+      "id": "wa-1796369118531",
+      "engineerName": "Santhosh N",
+      "weekStart": "2026-11-30",
+      "projectName": "Pipe shrinkage & Fitting machine",
+      "resourceLockedFrom": "2026-12-02",
+      "resourceLockedTill": "2027-02-28",
+      "internalTarget": "2027-02-15",
+      "customerTarget": "2027-02-18",
+      "tasks": [],
+      "currentStatus": "not_started"
     }
   ],
-  "lastUpdated": "2026-12-04T05:10:56.180Z"
+  "lastUpdated": "2026-12-04T07:25:18.531Z"
 }
