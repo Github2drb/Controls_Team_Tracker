@@ -7005,7 +7005,29 @@
       "tasks": [],
       "currentStatus": "in_progress",
       "constraint": ""
+    },
+    {
+      "id": "wa-1796360321724",
+      "engineerName": "Ramkumar Annamalai",
+      "weekStart": "2026-11-30",
+      "projectName": "[3A-CC1-26040] Classified Cycling-7SP HUB ASSEMBLY & EO",
+      "resourceLockedFrom": "",
+      "resourceLockedTill": "",
+      "internalTarget": "",
+      "customerTarget": "",
+      "tasks": [
+        {
+          "id": "t-1796360318338",
+          "taskName": "LED Display in AIOI Flap",
+          "type": "weekly",
+          "assignedDate": "2026-12-04",
+          "status": "not_started",
+          "targetDate": "2026-12-04"
+        }
+      ],
+      "currentStatus": "in_progress",
+      "constraint": ""
     }
   ],
-  "lastUpdated": "2026-12-04T04:54:57.520Z"
+  "lastUpdated": "2026-12-04T04:58:41.724Z"
 }
