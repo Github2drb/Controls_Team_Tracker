@@ -6984,8 +6984,9 @@
           "taskName": "Laser Controller Date format change",
           "type": "weekly",
           "assignedDate": "2026-12-03",
-          "status": "not_started",
-          "targetDate": "2026-12-03"
+          "status": "completed",
+          "targetDate": "2026-12-03",
+          "completionDate": "2026-12-04"
         }
       ],
       "currentStatus": "not_started",
