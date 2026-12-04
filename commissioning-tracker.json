@@ -556,7 +556,7 @@
           "electricalConstraint": "OD Checking Unit Servo Actuator wiring pending",
           "mechanicalConstraint": "1 -Gauss Sensor Enclosure\n2- OD Servo Installation",
           "trialTime": "2 days",
-          "status": "trials_in_progress",
+          "status": "completed",
           "notes": "0- HMI Screen in development (parallelly for manual operating screen working )\n1- Vision Teaching pending\n2 - IR Net Runner configuration\n3 - OD configuration\n4. Annunciator Check",
           "images": []
         },
@@ -923,7 +923,7 @@
       ],
       "siteInchargeEmail": "rudramurthy.s@3dcad-global.com",
       "programManagerEmail": "",
-      "lastUpdated": "2026-11-30T07:06:45.657Z",
+      "lastUpdated": "2026-12-04T06:47:11.464Z",
       "updatedBy": "Admin"
     },
     "dk1-25110- odu assembly auto line": {
@@ -1375,5 +1375,5 @@
       "updatedBy": "Admin"
     }
   },
-  "lastUpdated": "2026-11-30T07:06:45.657Z"
+  "lastUpdated": "2026-12-04T06:47:11.464Z"
 }
