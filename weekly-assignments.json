@@ -6726,7 +6726,7 @@
           "taskName": "Equipment power up and installation and commissioning",
           "type": "daily",
           "assignedDate": "2026-12-04",
-          "status": "not_started",
+          "status": "in_progress",
           "targetDate": "2026-12-04"
         }
       ],
