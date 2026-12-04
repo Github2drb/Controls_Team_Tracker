@@ -6917,14 +6917,6 @@
       "customerTarget": "",
       "tasks": [
         {
-          "id": "t-1796302831022",
-          "taskName": "1:two times->2:two times->1:2 times->3:2 times",
-          "type": "weekly",
-          "assignedDate": "2026-12-03",
-          "status": "not_started",
-          "targetDate": "2026-12-03"
-        },
-        {
           "id": "t-1796302844462",
           "taskName": "Barcode reading at start of the line",
           "type": "weekly",
