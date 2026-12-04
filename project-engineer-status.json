@@ -609,7 +609,21 @@
           "updatedAt": "2026-11-25T05:06:32.805Z"
         }
       }
+    },
+    "3a-jc2-26138- jcb india limited-3400011150_front axle facility relayout": {
+      "projectName": "3A-JC2-26138- JCB INDIA LIMITED-3400011150_Front axle facility relayout",
+      "engineers": {
+        "kishor mawkar": {
+          "displayName": "Kishor Mawkar",
+          "currentStatus": "not_started",
+          "resourceLockedFrom": "2026-12-02",
+          "resourceLockedTill": "2027-02-28",
+          "internalTarget": "2027-01-27",
+          "customerTarget": "2027-01-29",
+          "updatedAt": "2026-12-04T07:30:11.145Z"
+        }
+      }
     }
   },
-  "lastUpdated": "2026-12-04T04:34:04.783Z"
+  "lastUpdated": "2026-12-04T07:30:11.145Z"
 }
