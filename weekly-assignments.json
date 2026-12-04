@@ -7039,7 +7039,19 @@
       "customerTarget": "2027-02-18",
       "tasks": [],
       "currentStatus": "not_started"
+    },
+    {
+      "id": "wa-1796369175850",
+      "engineerName": "Santhosh N",
+      "weekStart": "2026-11-30",
+      "projectName": "Tack Welding Machine",
+      "resourceLockedFrom": "2026-12-03",
+      "resourceLockedTill": "2027-02-28",
+      "internalTarget": "2027-02-22",
+      "customerTarget": "2027-02-25",
+      "tasks": [],
+      "currentStatus": "not_started"
     }
   ],
-  "lastUpdated": "2026-12-04T07:25:18.531Z"
+  "lastUpdated": "2026-12-04T07:26:15.850Z"
 }
