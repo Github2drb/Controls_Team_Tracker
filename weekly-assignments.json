@@ -6967,8 +6967,9 @@
           "taskName": "Sun2 Flap followed by Sun1 Flap in Station4",
           "type": "weekly",
           "assignedDate": "2026-12-03",
-          "status": "not_started",
-          "targetDate": "2026-12-03"
+          "status": "completed",
+          "targetDate": "2026-12-03",
+          "completionDate": "2026-12-04"
         },
         {
           "id": "t-1796303539272",
