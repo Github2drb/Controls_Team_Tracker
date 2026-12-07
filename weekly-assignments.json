@@ -6953,8 +6953,9 @@
           "taskName": "Flap1:2 times->Flap2:2times->Flap1:2times->Flap3:2times",
           "type": "weekly",
           "assignedDate": "2026-12-03",
-          "status": "not_started",
-          "targetDate": "2026-12-03"
+          "status": "completed",
+          "targetDate": "2026-12-03",
+          "completionDate": "2026-12-07"
         },
         {
           "id": "t-1796303551655",
