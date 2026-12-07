@@ -7082,7 +7082,37 @@
       ],
       "currentStatus": "not_started",
       "constraint": ""
+    },
+    {
+      "id": "wa-1796618885134",
+      "engineerName": "Ramkumar Annamalai",
+      "weekStart": "2026-12-07",
+      "projectName": "3A-S02-25054_Surface Hinge Assembly",
+      "resourceLockedFrom": "",
+      "resourceLockedTill": "",
+      "internalTarget": "",
+      "customerTarget": "",
+      "tasks": [
+        {
+          "id": "t-1796618870627",
+          "taskName": "Trq+Barcode Data saving",
+          "type": "daily",
+          "assignedDate": "2026-12-07",
+          "status": "not_started",
+          "targetDate": "2026-12-07"
+        },
+        {
+          "id": "t-1796618878330",
+          "taskName": "Meeting with Pradeep",
+          "type": "daily",
+          "assignedDate": "2026-12-07",
+          "status": "not_started",
+          "targetDate": "2026-12-07"
+        }
+      ],
+      "currentStatus": "not_started",
+      "constraint": ""
     }
   ],
-  "lastUpdated": "2026-12-07T04:47:25.638Z"
+  "lastUpdated": "2026-12-07T04:48:05.134Z"
 }
