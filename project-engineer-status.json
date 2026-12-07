@@ -169,6 +169,15 @@
           "displayName": "Indrakumar",
           "currentStatus": "completed",
           "updatedAt": "2026-08-24T07:56:25.830Z"
+        },
+        "ramkumar annamalai": {
+          "displayName": "Ramkumar Annamalai",
+          "currentStatus": "not_started",
+          "resourceLockedFrom": "2026-12-07",
+          "resourceLockedTill": "2026-12-07",
+          "internalTarget": "2026-12-07",
+          "customerTarget": "2026-12-07",
+          "updatedAt": "2026-12-07T05:16:17.108Z"
         }
       }
     },
@@ -625,5 +634,5 @@
       }
     }
   },
-  "lastUpdated": "2026-12-04T07:30:11.145Z"
+  "lastUpdated": "2026-12-07T05:16:17.108Z"
 }
