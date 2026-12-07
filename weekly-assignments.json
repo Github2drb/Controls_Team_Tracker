@@ -7200,7 +7200,37 @@
       ],
       "currentStatus": "not_started",
       "constraint": ""
+    },
+    {
+      "id": "wa-1796619046639",
+      "engineerName": "Baskar",
+      "weekStart": "2026-12-07",
+      "projectName": "3A-JC2-26138- JCB INDIA LIMITED-3400011150_Front axle facility relayout",
+      "resourceLockedFrom": "",
+      "resourceLockedTill": "",
+      "internalTarget": "",
+      "customerTarget": "",
+      "tasks": [
+        {
+          "id": "t-1796619031795",
+          "taskName": "BOM generation",
+          "type": "weekly",
+          "assignedDate": "2026-12-07",
+          "status": "not_started",
+          "targetDate": "2026-12-07"
+        },
+        {
+          "id": "t-1796619039881",
+          "taskName": "Electrical Drawing Preparation",
+          "type": "weekly",
+          "assignedDate": "2026-12-07",
+          "status": "not_started",
+          "targetDate": "2026-12-07"
+        }
+      ],
+      "currentStatus": "not_started",
+      "constraint": ""
     }
   ],
-  "lastUpdated": "2026-12-07T04:50:17.831Z"
+  "lastUpdated": "2026-12-07T04:50:46.639Z"
 }
