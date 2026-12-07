@@ -17307,6 +17307,72 @@
         }
       ],
       "completedActivities": []
+    },
+    {
+      "engineerName": "Baskar",
+      "date": "2026-11-30",
+      "targetTasks": [
+        {
+          "id": "wa-1796620653434-dpez",
+          "text": "[Pipe shrinkage & Fitting machine] 04-12-26 Project number yet to be assigned\n07-12-26 Electrical Designer not yet assigned"
+        }
+      ],
+      "completedActivities": []
+    },
+    {
+      "engineerName": "Baskar",
+      "date": "2026-12-01",
+      "targetTasks": [
+        {
+          "id": "wa-1796620653532-rj97",
+          "text": "[Pipe shrinkage & Fitting machine] 04-12-26 Project number yet to be assigned\n07-12-26 Electrical Designer not yet assigned"
+        }
+      ],
+      "completedActivities": []
+    },
+    {
+      "engineerName": "Baskar",
+      "date": "2026-12-02",
+      "targetTasks": [
+        {
+          "id": "wa-1796620653535-k5j3",
+          "text": "[Pipe shrinkage & Fitting machine] 04-12-26 Project number yet to be assigned\n07-12-26 Electrical Designer not yet assigned"
+        }
+      ],
+      "completedActivities": []
+    },
+    {
+      "engineerName": "Baskar",
+      "date": "2026-12-03",
+      "targetTasks": [
+        {
+          "id": "wa-1796620653536-2lwt",
+          "text": "[Pipe shrinkage & Fitting machine] 04-12-26 Project number yet to be assigned\n07-12-26 Electrical Designer not yet assigned"
+        }
+      ],
+      "completedActivities": []
+    },
+    {
+      "engineerName": "Baskar",
+      "date": "2026-12-04",
+      "targetTasks": [
+        {
+          "id": "wa-1796620653637-yvhy",
+          "text": "[Pipe shrinkage & Fitting machine] 04-12-26 Project number yet to be assigned\n07-12-26 Electrical Designer not yet assigned"
+        }
+      ],
+      "completedActivities": []
+    },
+    {
+      "engineerName": "Baskar",
+      "date": "2026-12-05",
+      "targetTasks": [
+        {
+          "id": "wa-1796620653637-9ezt",
+          "text": "[Pipe shrinkage & Fitting machine] 04-12-26 Project number yet to be assigned\n07-12-26 Electrical Designer not yet assigned"
+        }
+      ],
+      "completedActivities": []
     }
   ]
 }
