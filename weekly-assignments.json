@@ -7203,7 +7203,19 @@
       "customerTarget": "2027-02-25",
       "tasks": [],
       "currentStatus": "not_started"
+    },
+    {
+      "id": "wa-1796620776748",
+      "engineerName": "Baskar",
+      "weekStart": "2026-12-07",
+      "projectName": "Tack Welding Machine",
+      "resourceLockedFrom": "2026-12-07",
+      "resourceLockedTill": "2027-02-28",
+      "internalTarget": "2027-02-22",
+      "customerTarget": "2027-02-25",
+      "tasks": [],
+      "currentStatus": "not_started"
     }
   ],
-  "lastUpdated": "2026-12-07T05:18:59.333Z"
+  "lastUpdated": "2026-12-07T05:19:36.748Z"
 }
