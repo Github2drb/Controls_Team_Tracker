@@ -6882,7 +6882,7 @@
       "customerTarget": "2027-01-29",
       "tasks": [],
       "currentStatus": "not_started",
-      "constraint": "04-12-26 PHD not available"
+      "constraint": "04-12-26 PHD not available\n07-12-26 Electrical Designer not yet assigned"
     },
     {
       "id": "wa-1796280095390",
@@ -7055,5 +7055,5 @@
       "constraint": "04-12-2026 Project Number yet to be assigned"
     }
   ],
-  "lastUpdated": "2026-12-07T04:41:52.213Z"
+  "lastUpdated": "2026-12-07T04:42:11.275Z"
 }
