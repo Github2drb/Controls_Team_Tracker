@@ -7060,7 +7060,29 @@
       "tasks": [],
       "currentStatus": "not_started",
       "constraint": "04-12-2026 Project Number yet to be assigned"
+    },
+    {
+      "id": "wa-1796618845638",
+      "engineerName": "Ramkumar Annamalai",
+      "weekStart": "2026-12-07",
+      "projectName": "3A-AV1-25120-Eddy Current Testing Equipment",
+      "resourceLockedFrom": "",
+      "resourceLockedTill": "",
+      "internalTarget": "",
+      "customerTarget": "",
+      "tasks": [
+        {
+          "id": "t-1796618838346",
+          "taskName": "Sensor addition and interlock",
+          "type": "daily",
+          "assignedDate": "2026-12-07",
+          "status": "not_started",
+          "targetDate": "2026-12-07"
+        }
+      ],
+      "currentStatus": "not_started",
+      "constraint": ""
     }
   ],
-  "lastUpdated": "2026-12-07T04:44:23.449Z"
+  "lastUpdated": "2026-12-07T04:47:25.638Z"
 }
