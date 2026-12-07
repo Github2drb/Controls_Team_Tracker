@@ -7023,19 +7023,6 @@
       "constraint": ""
     },
     {
-      "id": "wa-1796369118531",
-      "engineerName": "Santhosh N, Baskar",
-      "weekStart": "2026-11-30",
-      "projectName": "Pipe shrinkage & Fitting machine",
-      "resourceLockedFrom": "2026-12-02",
-      "resourceLockedTill": "2027-02-28",
-      "internalTarget": "2027-02-15",
-      "customerTarget": "2027-02-18",
-      "tasks": [],
-      "currentStatus": "not_started",
-      "constraint": "04-12-26 Project number yet to be assigned\n07-12-26 Electrical Designer not yet assigned"
-    },
-    {
       "id": "wa-1796369175850",
       "engineerName": "Santhosh N",
       "weekStart": "2026-11-30",
@@ -7219,5 +7206,5 @@
       "constraint": ""
     }
   ],
-  "lastUpdated": "2026-12-07T05:17:31.033Z"
+  "lastUpdated": "2026-12-07T05:17:38.582Z"
 }
