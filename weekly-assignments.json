@@ -6869,7 +6869,8 @@
       "internalTarget": "2027-01-26",
       "customerTarget": "2027-01-29",
       "tasks": [],
-      "currentStatus": "not_started"
+      "currentStatus": "not_started",
+      "constraint": "07-12-26  Electrical Designer not yet assigned"
     },
     {
       "id": "wa-1796273658723",
@@ -7055,5 +7056,5 @@
       "constraint": "04-12-2026 Project Number yet to be assigned"
     }
   ],
-  "lastUpdated": "2026-12-07T04:43:32.361Z"
+  "lastUpdated": "2026-12-07T04:43:53.274Z"
 }
