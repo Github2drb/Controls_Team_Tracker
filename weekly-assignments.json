@@ -7156,7 +7156,29 @@
       ],
       "currentStatus": "in_progress",
       "constraint": ""
+    },
+    {
+      "id": "wa-1796618992469",
+      "engineerName": "Harsha K",
+      "weekStart": "2026-12-07",
+      "projectName": "3A-SL1-26070 - Summit Laemchabang-New Vacuum Cold Press Machine",
+      "resourceLockedFrom": "",
+      "resourceLockedTill": "",
+      "internalTarget": "",
+      "customerTarget": "",
+      "tasks": [
+        {
+          "id": "t-1796618985458",
+          "taskName": "Auto Test and Safety Interlock",
+          "type": "weekly",
+          "assignedDate": "2026-12-07",
+          "status": "not_started",
+          "targetDate": "2026-12-07"
+        }
+      ],
+      "currentStatus": "not_started",
+      "constraint": ""
     }
   ],
-  "lastUpdated": "2026-12-07T04:49:30.571Z"
+  "lastUpdated": "2026-12-07T04:49:52.469Z"
 }
