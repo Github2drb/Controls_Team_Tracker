@@ -630,9 +630,18 @@
           "internalTarget": "2027-01-27",
           "customerTarget": "2027-01-29",
           "updatedAt": "2026-12-04T07:30:11.145Z"
+        },
+        "baskar": {
+          "displayName": "Baskar",
+          "currentStatus": "not_started",
+          "resourceLockedFrom": "2026-12-07",
+          "resourceLockedTill": "2027-02-28",
+          "internalTarget": "2027-02-23",
+          "customerTarget": "2027-02-26",
+          "updatedAt": "2026-12-07T05:17:08.714Z"
         }
       }
     }
   },
-  "lastUpdated": "2026-12-07T05:16:34.355Z"
+  "lastUpdated": "2026-12-07T05:17:08.714Z"
 }
