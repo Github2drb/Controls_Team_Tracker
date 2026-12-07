@@ -16887,6 +16887,72 @@
         }
       ],
       "completedActivities": []
+    },
+    {
+      "engineerName": "Ramkumar Annamalai",
+      "date": "2026-12-07",
+      "targetTasks": [
+        {
+          "id": "wa-1796618847391-qp07",
+          "text": "[3A-AV1-25120-Eddy Current Testing Equipment] Weekly project task"
+        }
+      ],
+      "completedActivities": []
+    },
+    {
+      "engineerName": "Ramkumar Annamalai",
+      "date": "2026-12-08",
+      "targetTasks": [
+        {
+          "id": "wa-1796618847391-fkqm",
+          "text": "[3A-AV1-25120-Eddy Current Testing Equipment] Weekly project task"
+        }
+      ],
+      "completedActivities": []
+    },
+    {
+      "engineerName": "Ramkumar Annamalai",
+      "date": "2026-12-09",
+      "targetTasks": [
+        {
+          "id": "wa-1796618847391-vy8u",
+          "text": "[3A-AV1-25120-Eddy Current Testing Equipment] Weekly project task"
+        }
+      ],
+      "completedActivities": []
+    },
+    {
+      "engineerName": "Ramkumar Annamalai",
+      "date": "2026-12-10",
+      "targetTasks": [
+        {
+          "id": "wa-1796618847392-n8ny",
+          "text": "[3A-AV1-25120-Eddy Current Testing Equipment] Weekly project task"
+        }
+      ],
+      "completedActivities": []
+    },
+    {
+      "engineerName": "Ramkumar Annamalai",
+      "date": "2026-12-11",
+      "targetTasks": [
+        {
+          "id": "wa-1796618847392-hb8d",
+          "text": "[3A-AV1-25120-Eddy Current Testing Equipment] Weekly project task"
+        }
+      ],
+      "completedActivities": []
+    },
+    {
+      "engineerName": "Ramkumar Annamalai",
+      "date": "2026-12-12",
+      "targetTasks": [
+        {
+          "id": "wa-1796618847392-7t6p",
+          "text": "[3A-AV1-25120-Eddy Current Testing Equipment] Weekly project task"
+        }
+      ],
+      "completedActivities": []
     }
   ]
 }
