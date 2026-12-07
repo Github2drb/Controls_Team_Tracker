@@ -7039,7 +7039,7 @@
       "customerTarget": "2027-02-18",
       "tasks": [],
       "currentStatus": "not_started",
-      "constraint": "04-12-26 Project number yet to be assigned"
+      "constraint": "04-12-26 Project number yet to be assigned\n07-12-26 Electrical Designer not yet assigned"
     },
     {
       "id": "wa-1796369175850",
@@ -7055,5 +7055,5 @@
       "constraint": "04-12-2026 Project Number yet to be assigned"
     }
   ],
-  "lastUpdated": "2026-12-07T04:41:28.716Z"
+  "lastUpdated": "2026-12-07T04:41:52.213Z"
 }
