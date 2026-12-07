@@ -7024,8 +7024,9 @@
           "taskName": "LED Display in AIOI Flap",
           "type": "weekly",
           "assignedDate": "2026-12-04",
-          "status": "in_progress",
-          "targetDate": "2026-12-04"
+          "status": "completed",
+          "targetDate": "2026-12-04",
+          "completionDate": "2026-12-07"
         }
       ],
       "currentStatus": "in_progress",
