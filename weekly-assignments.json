@@ -6863,19 +6863,6 @@
       "constraint": ""
     },
     {
-      "id": "wa-1796272445055",
-      "engineerName": "Santhosh N,  Kishor Mawkar",
-      "weekStart": "2026-11-30",
-      "projectName": "3A-JC2-26138- JCB INDIA LIMITED-3400011150_Front axle facility relayout",
-      "resourceLockedFrom": "2026-12-02",
-      "resourceLockedTill": "2027-01-31",
-      "internalTarget": "2027-01-26",
-      "customerTarget": "2027-01-29",
-      "tasks": [],
-      "currentStatus": "not_started",
-      "constraint": "07-12-26  Electrical Designer not yet assigned"
-    },
-    {
       "id": "wa-1796273658723",
       "engineerName": "Santhosh N",
       "weekStart": "2026-11-30",
@@ -7232,5 +7219,5 @@
       "constraint": ""
     }
   ],
-  "lastUpdated": "2026-12-07T04:50:46.639Z"
+  "lastUpdated": "2026-12-07T05:07:34.266Z"
 }
