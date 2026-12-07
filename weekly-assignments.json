@@ -7178,7 +7178,29 @@
       ],
       "currentStatus": "not_started",
       "constraint": ""
+    },
+    {
+      "id": "wa-1796619017831",
+      "engineerName": "Dhanesh M",
+      "weekStart": "2026-12-07",
+      "projectName": "3A-IE1-26042 & 3A-IE1-26043 -INDIC-Wave Soldering Machine Conveyor Assembly -Misumi & Bosch",
+      "resourceLockedFrom": "",
+      "resourceLockedTill": "",
+      "internalTarget": "",
+      "customerTarget": "",
+      "tasks": [
+        {
+          "id": "t-1796619009685",
+          "taskName": "Site visit for trial support",
+          "type": "weekly",
+          "assignedDate": "2026-12-07",
+          "status": "not_started",
+          "targetDate": "2026-12-07"
+        }
+      ],
+      "currentStatus": "not_started",
+      "constraint": ""
     }
   ],
-  "lastUpdated": "2026-12-07T04:49:52.469Z"
+  "lastUpdated": "2026-12-07T04:50:17.831Z"
 }
