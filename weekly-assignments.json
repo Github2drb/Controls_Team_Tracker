@@ -7204,7 +7204,19 @@
       ],
       "currentStatus": "not_started",
       "constraint": ""
+    },
+    {
+      "id": "wa-1796620695959",
+      "engineerName": "Baskar",
+      "weekStart": "2026-12-07",
+      "projectName": "Pipe shrinkage & Fitting machine",
+      "resourceLockedFrom": "2026-12-07",
+      "resourceLockedTill": "2027-02-28",
+      "internalTarget": "2027-02-22",
+      "customerTarget": "2027-02-25",
+      "tasks": [],
+      "currentStatus": "not_started"
     }
   ],
-  "lastUpdated": "2026-12-07T05:17:38.582Z"
+  "lastUpdated": "2026-12-07T05:18:15.959Z"
 }
