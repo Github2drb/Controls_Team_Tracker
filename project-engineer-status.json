@@ -641,7 +641,21 @@
           "updatedAt": "2026-12-07T05:17:08.714Z"
         }
       }
+    },
+    "tack welding machine": {
+      "projectName": "Tack Welding Machine",
+      "engineers": {
+        "baskar": {
+          "displayName": "Baskar",
+          "currentStatus": "not_started",
+          "resourceLockedFrom": "2026-12-07",
+          "resourceLockedTill": "2027-02-28",
+          "internalTarget": "2027-02-22",
+          "customerTarget": "2027-02-25",
+          "updatedAt": "2026-12-07T05:18:53.304Z"
+        }
+      }
     }
   },
-  "lastUpdated": "2026-12-07T05:17:08.714Z"
+  "lastUpdated": "2026-12-07T05:18:53.304Z"
 }
