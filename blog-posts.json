@@ -75,7 +75,21 @@
       "isPinned": false,
       "isPublished": true,
       "createdAt": "2026-06-21T08:05:00.720Z"
+    },
+    {
+      "id": "post-1796733361208",
+      "title": "Bearing Moving",
+      "author": "Admin",
+      "date": "2026-12-08",
+      "category": "General",
+      "tags": [],
+      "coverImage": "",
+      "excerpt": "",
+      "content": "<iframe src=\"https://www.linkedin.com/embed/feed/update/urn:li:ugcPost:7535936967885164545\" height=\"875\" width=\"504\" frameborder=\"0\" allowfullscreen=\"\" title=\"Embedded post\"></iframe>",
+      "isPinned": false,
+      "isPublished": true,
+      "createdAt": "2026-12-08T12:36:01.208Z"
     }
   ],
-  "lastUpdated": "2026-12-04T09:53:34.482Z"
+  "lastUpdated": "2026-12-08T12:36:01.208Z"
 }
