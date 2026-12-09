@@ -7225,7 +7225,37 @@
       "customerTarget": "2027-02-25",
       "tasks": [],
       "currentStatus": "not_started"
+    },
+    {
+      "id": "wa-1796791902820",
+      "engineerName": "Susanth K M",
+      "weekStart": "2026-12-07",
+      "projectName": "DK1-25110- ODU Assembly auto line",
+      "resourceLockedFrom": "",
+      "resourceLockedTill": "",
+      "internalTarget": "",
+      "customerTarget": "",
+      "tasks": [
+        {
+          "id": "t-1796791873377",
+          "taskName": "Replacement Gantry Inclusion",
+          "type": "weekly",
+          "assignedDate": "2026-12-09",
+          "status": "not_started",
+          "targetDate": "2026-12-09"
+        },
+        {
+          "id": "t-1796791892316",
+          "taskName": "NG Pallet return sequence bypassing NG Conveyor",
+          "type": "weekly",
+          "assignedDate": "2026-12-09",
+          "status": "not_started",
+          "targetDate": "2026-12-09"
+        }
+      ],
+      "currentStatus": "not_started",
+      "constraint": ""
     }
   ],
-  "lastUpdated": "2026-12-09T04:47:34.113Z"
+  "lastUpdated": "2026-12-09T04:51:42.820Z"
 }
