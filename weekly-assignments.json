@@ -335,7 +335,7 @@
         }
       ],
       "currentStatus": "sat",
-      "constraint": "DAP Completed. Offline PLC and HMI completed\nMechanical installation at customer site\nElectrical Assembly installation at customer site\nConveyor taken to customer area and remaining activities to be completed from site.\nConveyor tested. 29/07 -  Line need to be explained to customer.\nSanthosh deputed to site to inspect motor on 31/07/26(Issue on mechanical chain side)\nDhanesh working on Manual testing(06-08)- Completed\nAuto Cycle Completed on both Misumi and Bosch Conveyor.(Wave soldering machine need to be checked)-Misumi Completed. Bosch in progress-Completed.\nPLC training held today for customers- completed\n07-12-26 Dhanesh need to be planned for site visit"
+      "constraint": "DAP Completed. Offline PLC and HMI completed\nMechanical installation at customer site\nElectrical Assembly installation at customer site\nConveyor taken to customer area and remaining activities to be completed from site.\nConveyor tested. 29/07 -  Line need to be explained to customer.\nSanthosh deputed to site to inspect motor on 31/07/26(Issue on mechanical chain side)\nDhanesh working on Manual testing(06-08)- Completed\nAuto Cycle Completed on both Misumi and Bosch Conveyor.(Wave soldering machine need to be checked)-Misumi Completed. Bosch in progress-Completed.\nPLC training held today for customers- completed\n07-12-26 Dhanesh need to be planned for site visit - Completed\n08-12-26 Dhanesh Visit to Site - Completed\n09-12-26 Dhanesh Visit to Site"
     },
     {
       "id": "wa-1779455033744",
@@ -7223,5 +7223,5 @@
       "currentStatus": "not_started"
     }
   ],
-  "lastUpdated": "2026-12-09T04:46:07.257Z"
+  "lastUpdated": "2026-12-09T04:46:41.244Z"
 }
