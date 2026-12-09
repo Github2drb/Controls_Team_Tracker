@@ -7359,7 +7359,29 @@
       ],
       "currentStatus": "not_started",
       "constraint": ""
+    },
+    {
+      "id": "wa-1796792057938",
+      "engineerName": "Baskar",
+      "weekStart": "2026-12-07",
+      "projectName": "Pipe shrinkage & Fitting machine",
+      "resourceLockedFrom": "",
+      "resourceLockedTill": "",
+      "internalTarget": "",
+      "customerTarget": "",
+      "tasks": [
+        {
+          "id": "t-1796792047168",
+          "taskName": "BOM Generation",
+          "type": "weekly",
+          "assignedDate": "2026-12-09",
+          "status": "not_started",
+          "targetDate": "2026-12-09"
+        }
+      ],
+      "currentStatus": "not_started",
+      "constraint": ""
     }
   ],
-  "lastUpdated": "2026-12-09T04:53:55.171Z"
+  "lastUpdated": "2026-12-09T04:54:17.938Z"
 }
