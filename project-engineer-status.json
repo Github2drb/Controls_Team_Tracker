@@ -676,9 +676,18 @@
           "internalTarget": "2026-11-18",
           "customerTarget": "2026-11-20",
           "updatedAt": "2026-12-09T04:56:45.248Z"
+        },
+        "santhosh n": {
+          "displayName": "Santhosh N",
+          "currentStatus": "equipment_handover",
+          "resourceLockedFrom": "2026-03-09",
+          "resourceLockedTill": "2026-12-10",
+          "internalTarget": "2026-03-11",
+          "customerTarget": "2026-11-27",
+          "updatedAt": "2026-12-09T04:57:30.959Z"
         }
       }
     }
   },
-  "lastUpdated": "2026-12-09T04:56:45.248Z"
+  "lastUpdated": "2026-12-09T04:57:30.959Z"
 }
