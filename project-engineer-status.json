@@ -679,15 +679,15 @@
         },
         "santhosh n": {
           "displayName": "Santhosh N",
-          "currentStatus": "equipment_handover",
+          "currentStatus": "completed",
           "resourceLockedFrom": "2026-03-09",
           "resourceLockedTill": "2026-12-10",
           "internalTarget": "2026-03-11",
           "customerTarget": "2026-11-27",
-          "updatedAt": "2026-12-09T04:57:30.959Z"
+          "updatedAt": "2026-12-09T11:02:23.594Z"
         }
       }
     }
   },
-  "lastUpdated": "2026-12-09T11:00:47.841Z"
+  "lastUpdated": "2026-12-09T11:02:23.594Z"
 }
