@@ -7299,7 +7299,45 @@
       ],
       "currentStatus": "fat",
       "constraint": ""
+    },
+    {
+      "id": "wa-1796792014636",
+      "engineerName": "Indrakumar",
+      "weekStart": "2026-12-07",
+      "projectName": "[3A-CC1-26040] Classified Cycling-7SP HUB ASSEMBLY & EO",
+      "resourceLockedFrom": "",
+      "resourceLockedTill": "",
+      "internalTarget": "",
+      "customerTarget": "",
+      "tasks": [
+        {
+          "id": "t-1796791987766",
+          "taskName": "Flap Indicator always ON Sequence check and inclusion",
+          "type": "weekly",
+          "assignedDate": "2026-12-09",
+          "status": "not_started",
+          "targetDate": "2026-12-09"
+        },
+        {
+          "id": "t-1796791997718",
+          "taskName": "Barcode Scanning at 1A HMI",
+          "type": "weekly",
+          "assignedDate": "2026-12-09",
+          "status": "not_started",
+          "targetDate": "2026-12-09"
+        },
+        {
+          "id": "t-1796792005016",
+          "taskName": "Force Mode in station-3",
+          "type": "weekly",
+          "assignedDate": "2026-12-09",
+          "status": "not_started",
+          "targetDate": "2026-12-09"
+        }
+      ],
+      "currentStatus": "not_started",
+      "constraint": ""
     }
   ],
-  "lastUpdated": "2026-12-09T04:52:51.828Z"
+  "lastUpdated": "2026-12-09T04:53:34.636Z"
 }
