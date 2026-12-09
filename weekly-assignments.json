@@ -3970,7 +3970,7 @@
       "customerTarget": "2026-12-30",
       "tasks": [],
       "currentStatus": "procurement_stage",
-      "constraint": "Electrical DAP submitted.\n05-10-26 - BOM overall generation need to be completed\nE-Plan drawing to start - completed.\n17-11-26 No concrete plan for equipment readiness..hardware status and fixture status unknown\n23-11-26 Only section alone built. no mechanical assembly made\n"
+      "constraint": "Electrical DAP submitted.\n05-10-26 - BOM overall generation need to be completed\nE-Plan drawing to start - completed.\n17-11-26 No concrete plan for equipment readiness..hardware status and fixture status unknown\n23-11-26 Only section alone built. no mechanical assembly made\n09-12-26 Equipment not in a position for mechanical assembly. no electrical parts have arrived\n"
     },
     {
       "id": "wa-1789536705329",
@@ -7395,5 +7395,5 @@
       "currentStatus": "equipment_handover"
     }
   ],
-  "lastUpdated": "2026-12-09T11:00:09.173Z"
+  "lastUpdated": "2026-12-09T11:01:38.219Z"
 }
