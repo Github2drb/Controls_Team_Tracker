@@ -150,7 +150,7 @@
       "ü",
       "ü",
       "ü",
-      "PC"
+      "ü"
     ],
     "proj-13": [
       "ü",
@@ -569,6 +569,101 @@
       "û",
       "û",
       "û"
+    ],
+    "live-3a-tc1-26039-te-46p-and-6p-assembly": [
+      "ü",
+      "ü",
+      "ü",
+      "ü",
+      "ü",
+      "ü",
+      "ü",
+      "ü",
+      "ü",
+      "ü",
+      "ü",
+      "ü",
+      "ü",
+      "ü",
+      "ü",
+      "ü",
+      "ü"
+    ],
+    "live-3a-jc2-26138-jcb-india-limited-3400011150-front-axle-facility-relayout": [
+      "ü",
+      "PS",
+      "PS",
+      "û",
+      "û",
+      "û",
+      "û",
+      "û",
+      "û",
+      "û",
+      "û",
+      "û",
+      "û",
+      "û",
+      "û",
+      "û",
+      "û"
+    ],
+    "live-3a-yi1-26117-horizontal-twisting-spm": [
+      "ü",
+      "PC",
+      "PC",
+      "PS",
+      "û",
+      "û",
+      "û",
+      "û",
+      "û",
+      "û",
+      "û",
+      "û",
+      "û",
+      "û",
+      "û",
+      "û",
+      "û"
+    ],
+    "live-pipe-shrinkage-fitting-machine": [
+      "ü",
+      "PS",
+      "PS",
+      "û",
+      "û",
+      "û",
+      "û",
+      "û",
+      "û",
+      "û",
+      "û",
+      "û",
+      "û",
+      "û",
+      "û",
+      "û",
+      "û"
+    ],
+    "live-tack-welding-machine": [
+      "ü",
+      "PS",
+      "PS",
+      "û",
+      "û",
+      "û",
+      "û",
+      "û",
+      "û",
+      "û",
+      "û",
+      "û",
+      "û",
+      "û",
+      "û",
+      "û",
+      "û"
     ]
   },
   "phases": [
@@ -697,6 +792,11 @@
       "engineer": "Swapnil Pradip Patil, Baskar"
     },
     {
+      "id": "live-3a-jc2-26138-jcb-india-limited-3400011150-front-axle-facility-relayout",
+      "name": "3A-JC2-26138- JCB INDIA LIMITED-3400011150_Front axle facility relayout",
+      "engineer": "Baskar"
+    },
+    {
       "id": "live-3a-s02-25054-surface-hinge-assembly",
       "name": "3A-S02-25054_Surface Hinge Assembly",
       "engineer": "Ramkumar Annamalai, Veeresh M, Indrakumar"
@@ -715,6 +815,16 @@
       "id": "live-3a-so1-25025-bailer-assembly",
       "name": "3A-SO1-25025_Bailer_Assembly",
       "engineer": "Praveen Kumar C"
+    },
+    {
+      "id": "live-3a-tc1-26039-te-46p-and-6p-assembly",
+      "name": "3A-TC1-26039_TE_46P and 6P Assembly",
+      "engineer": "Swapnil Pradip Patil, Dhanesh M, Santhosh N"
+    },
+    {
+      "id": "live-3a-yi1-26117-horizontal-twisting-spm",
+      "name": "3A-YI1-26117-Horizontal Twisting SPM",
+      "engineer": "Santhosh N"
     },
     {
       "id": "live-3a2409-glass-taping-and-o-cell-pick-place-station-pa23-phase-2",
@@ -737,10 +847,20 @@
       "engineer": "—"
     },
     {
+      "id": "live-pipe-shrinkage-fitting-machine",
+      "name": "Pipe shrinkage & Fitting machine",
+      "engineer": "Baskar"
+    },
+    {
+      "id": "live-tack-welding-machine",
+      "name": "Tack Welding Machine",
+      "engineer": "Baskar"
+    },
+    {
       "id": "live-trumpf-sheet-bending",
       "name": "Trumpf Sheet Bending",
       "engineer": "Dhanesh M"
     }
   ],
-  "lastUpdated": "2026-11-30T06:57:39.833Z"
+  "lastUpdated": "2026-12-09T11:06:26.244Z"
 }
