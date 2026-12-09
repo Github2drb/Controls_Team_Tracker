@@ -661,12 +661,12 @@
       "engineers": {
         "swapnil pradip patil": {
           "displayName": "Swapnil Pradip Patil",
-          "currentStatus": "equipment_handover",
+          "currentStatus": "completed",
           "resourceLockedFrom": "2026-08-21",
           "resourceLockedTill": "2026-12-09",
           "internalTarget": "2026-12-08",
           "customerTarget": "2026-12-09",
-          "updatedAt": "2026-12-09T04:56:16.404Z"
+          "updatedAt": "2026-12-09T11:02:39.012Z"
         },
         "dhanesh m": {
           "displayName": "Dhanesh M",
@@ -689,5 +689,5 @@
       }
     }
   },
-  "lastUpdated": "2026-12-09T11:02:31.129Z"
+  "lastUpdated": "2026-12-09T11:02:39.012Z"
 }
