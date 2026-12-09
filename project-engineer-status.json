@@ -655,7 +655,21 @@
           "updatedAt": "2026-12-07T05:18:53.304Z"
         }
       }
+    },
+    "3a-tc1-26039_te_46p and 6p assembly": {
+      "projectName": "3A-TC1-26039_TE_46P and 6P Assembly",
+      "engineers": {
+        "swapnil pradip patil": {
+          "displayName": "Swapnil Pradip Patil",
+          "currentStatus": "equipment_handover",
+          "resourceLockedFrom": "2026-08-21",
+          "resourceLockedTill": "2026-12-09",
+          "internalTarget": "2026-12-08",
+          "customerTarget": "2026-12-09",
+          "updatedAt": "2026-12-09T04:56:16.404Z"
+        }
+      }
     }
   },
-  "lastUpdated": "2026-12-09T04:45:41.034Z"
+  "lastUpdated": "2026-12-09T04:56:16.404Z"
 }
