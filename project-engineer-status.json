@@ -670,12 +670,12 @@
         },
         "dhanesh m": {
           "displayName": "Dhanesh M",
-          "currentStatus": "equipment_handover",
+          "currentStatus": "completed",
           "resourceLockedFrom": "2026-09-08",
           "resourceLockedTill": "2026-11-20",
           "internalTarget": "2026-11-18",
           "customerTarget": "2026-11-20",
-          "updatedAt": "2026-12-09T04:56:45.248Z"
+          "updatedAt": "2026-12-09T11:02:31.129Z"
         },
         "santhosh n": {
           "displayName": "Santhosh N",
@@ -689,5 +689,5 @@
       }
     }
   },
-  "lastUpdated": "2026-12-09T11:02:23.594Z"
+  "lastUpdated": "2026-12-09T11:02:31.129Z"
 }
