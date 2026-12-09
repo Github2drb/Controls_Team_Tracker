@@ -7337,7 +7337,29 @@
       ],
       "currentStatus": "not_started",
       "constraint": ""
+    },
+    {
+      "id": "wa-1796792035171",
+      "engineerName": "Ramkumar Annamalai",
+      "weekStart": "2026-12-07",
+      "projectName": "[3A-CC1-26040] Classified Cycling-7SP HUB ASSEMBLY & EO",
+      "resourceLockedFrom": "",
+      "resourceLockedTill": "",
+      "internalTarget": "",
+      "customerTarget": "",
+      "tasks": [
+        {
+          "id": "t-1796792025469",
+          "taskName": "Force Mode in station-3 Servo Press",
+          "type": "daily",
+          "assignedDate": "2026-12-09",
+          "status": "not_started",
+          "targetDate": "2026-12-09"
+        }
+      ],
+      "currentStatus": "not_started",
+      "constraint": ""
     }
   ],
-  "lastUpdated": "2026-12-09T04:53:34.636Z"
+  "lastUpdated": "2026-12-09T04:53:55.171Z"
 }
