@@ -615,7 +615,7 @@
           "electricalConstraint": "",
           "mechanicalConstraint": "",
           "trialTime": "4 days",
-          "status": "trials_in_progress",
+          "status": "completed",
           "notes": "",
           "images": []
         },
@@ -927,7 +927,7 @@
       ],
       "siteInchargeEmail": "rudramurthy.s@3dcad-global.com",
       "programManagerEmail": "",
-      "lastUpdated": "2026-12-04T06:47:11.464Z",
+      "lastUpdated": "2026-12-11T08:43:19.203Z",
       "updatedBy": "Admin"
     },
     "dk1-25110- odu assembly auto line": {
@@ -1379,5 +1379,5 @@
       "updatedBy": "Admin"
     }
   },
-  "lastUpdated": "2026-12-11T08:42:44.347Z"
+  "lastUpdated": "2026-12-11T08:43:19.203Z"
 }
