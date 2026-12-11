@@ -7272,8 +7272,9 @@
           "taskName": "Site support due to mechanical issue in Misumi",
           "type": "daily",
           "assignedDate": "2026-12-09",
-          "status": "not_started",
-          "targetDate": "2026-12-09"
+          "status": "completed",
+          "targetDate": "2026-12-09",
+          "completionDate": "2026-12-11"
         }
       ],
       "currentStatus": "in_progress",
