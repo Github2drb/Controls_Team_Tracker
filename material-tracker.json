@@ -447,7 +447,8 @@
           "scmCommittedDate": "2026-07-30",
           "actualReceipt": "2026-08-11",
           "hwIntegrationTarget": "2026-08-15",
-          "hwIntegrationDone": "2026-08-17"
+          "hwIntegrationDone": "2026-08-17",
+          "poCreated": "2026-07-22"
         },
         {
           "id": "mat-1785323360775-1-qgzb",
@@ -464,7 +465,8 @@
           "scmCommittedDate": "2026-08-18",
           "actualReceipt": "2026-08-10",
           "hwIntegrationTarget": "2026-08-14",
-          "hwIntegrationDone": "2026-08-17"
+          "hwIntegrationDone": "2026-08-17",
+          "poCreated": "2026-07-10"
         },
         {
           "id": "mat-1785323360775-2-x61l",
@@ -481,7 +483,8 @@
           "scmCommittedDate": "2026-07-24",
           "actualReceipt": "2026-08-05",
           "hwIntegrationTarget": "2026-08-09",
-          "hwIntegrationDone": "2026-08-17"
+          "hwIntegrationDone": "2026-08-17",
+          "poCreated": "2026-07-10"
         },
         {
           "id": "mat-1785323360775-3-w554",
@@ -498,10 +501,11 @@
           "scmCommittedDate": "2026-07-24",
           "actualReceipt": "2026-08-10",
           "hwIntegrationTarget": "2026-08-14",
-          "hwIntegrationDone": "2026-08-17"
+          "hwIntegrationDone": "2026-08-17",
+          "poCreated": "2026-07-09"
         }
       ]
     }
   },
-  "lastUpdated": "2026-11-27T10:25:10.343Z"
+  "lastUpdated": "2026-12-11T08:58:25.973Z"
 }
