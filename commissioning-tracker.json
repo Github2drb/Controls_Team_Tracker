@@ -1202,7 +1202,7 @@
           "electricalConstraint": "",
           "mechanicalConstraint": "",
           "trialTime": "1",
-          "status": "trials_in_progress",
+          "status": "completed",
           "notes": "",
           "images": []
         },
@@ -1213,7 +1213,7 @@
           "electricalConstraint": "",
           "mechanicalConstraint": "",
           "trialTime": "1/2",
-          "status": "trials_in_progress",
+          "status": "completed",
           "notes": "",
           "images": []
         },
@@ -1224,7 +1224,7 @@
           "electricalConstraint": "",
           "mechanicalConstraint": "",
           "trialTime": "1",
-          "status": "trials_in_progress",
+          "status": "completed",
           "notes": "",
           "images": []
         },
@@ -1235,7 +1235,7 @@
           "electricalConstraint": "",
           "mechanicalConstraint": "",
           "trialTime": "1",
-          "status": "ready_for_trials",
+          "status": "completed",
           "notes": "",
           "images": []
         }
@@ -1375,9 +1375,9 @@
       ],
       "siteInchargeEmail": "joel.quadros@3dcad-global.com",
       "programManagerEmail": "vijay.tv@3dcad-global.com",
-      "lastUpdated": "2026-10-15T13:16:46.012Z",
+      "lastUpdated": "2026-12-11T08:42:44.347Z",
       "updatedBy": "Admin"
     }
   },
-  "lastUpdated": "2026-12-11T08:42:07.154Z"
+  "lastUpdated": "2026-12-11T08:42:44.347Z"
 }
