@@ -7356,7 +7356,7 @@
           "taskName": "Force Mode in station-3 Servo Press",
           "type": "daily",
           "assignedDate": "2026-12-09",
-          "status": "not_started",
+          "status": "in_progress",
           "targetDate": "2026-12-09"
         }
       ],
