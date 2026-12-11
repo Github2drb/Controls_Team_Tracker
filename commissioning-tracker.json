@@ -499,7 +499,9 @@
             {
               "id": "mue2rh5k0xq1rq",
               "text": "Alarm on Safety IO fault",
-              "done": false
+              "done": true,
+              "doneBy": "Admin",
+              "doneAt": "2026-12-11T08:41:48.415Z"
             }
           ]
         },
@@ -525,14 +527,16 @@
             {
               "id": "mue2rnwznzn12q",
               "text": "Test Pause on Safety Fault",
-              "done": false
+              "done": true,
+              "doneBy": "Admin",
+              "doneAt": "2026-12-11T08:41:49.882Z"
             }
           ]
         }
       ],
       "siteInchargeEmail": "",
       "programManagerEmail": "",
-      "lastUpdated": "2026-10-07T08:47:08.417Z",
+      "lastUpdated": "2026-12-11T08:42:07.154Z",
       "updatedBy": "Admin"
     },
     "[3a-cc1-26040] classified cycling-7sp hub assembly & eo": {
@@ -1375,5 +1379,5 @@
       "updatedBy": "Admin"
     }
   },
-  "lastUpdated": "2026-12-04T06:47:11.464Z"
+  "lastUpdated": "2026-12-11T08:42:07.154Z"
 }
