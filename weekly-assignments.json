@@ -7245,8 +7245,9 @@
           "taskName": "Replacement Gantry Inclusion",
           "type": "weekly",
           "assignedDate": "2026-12-09",
-          "status": "not_started",
-          "targetDate": "2026-12-09"
+          "status": "completed",
+          "targetDate": "2026-12-09",
+          "completionDate": "2026-12-14"
         },
         {
           "id": "t-1796791892316",
