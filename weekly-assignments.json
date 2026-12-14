@@ -7213,7 +7213,8 @@
       "internalTarget": "2027-02-22",
       "customerTarget": "2027-02-25",
       "tasks": [],
-      "currentStatus": "not_started"
+      "currentStatus": "not_started",
+      "constraint": "14-12-26 Still now project number not yet created"
     },
     {
       "id": "wa-1796620776748",
@@ -7398,5 +7399,5 @@
       "currentStatus": "equipment_handover"
     }
   ],
-  "lastUpdated": "2026-12-14T04:18:51.379Z"
+  "lastUpdated": "2026-12-14T04:21:30.712Z"
 }
