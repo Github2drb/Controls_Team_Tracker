@@ -7121,8 +7121,9 @@
           "taskName": "Trial Support",
           "type": "weekly",
           "assignedDate": "2026-12-07",
-          "status": "in_progress",
-          "targetDate": "2026-12-07"
+          "status": "completed",
+          "targetDate": "2026-12-07",
+          "completionDate": "2026-12-14"
         }
       ],
       "currentStatus": "in_progress",
