@@ -6879,7 +6879,7 @@
       "customerTarget": "2027-02-26",
       "tasks": [],
       "currentStatus": "not_started",
-      "constraint": "04-12-26 PHD not available\n07-12-26 Electrical Designer not yet assigned - Baskar\n09-12-26 Delta Hardware Quote received by Baskar. Processing BOM"
+      "constraint": "04-12-26 PHD not available\n07-12-26 Electrical Designer not yet assigned - Baskar\n09-12-26 Delta Hardware Quote received by Baskar. Processing BOM\n14-12-26 Controls engineer not yet assigned"
     },
     {
       "id": "wa-1796280095390",
@@ -7400,5 +7400,5 @@
       "currentStatus": "equipment_handover"
     }
   ],
-  "lastUpdated": "2026-12-14T04:22:11.062Z"
+  "lastUpdated": "2026-12-14T04:22:49.008Z"
 }
