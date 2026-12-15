@@ -7463,7 +7463,29 @@
       ],
       "currentStatus": "in_progress",
       "constraint": ""
+    },
+    {
+      "id": "wa-1797309159687",
+      "engineerName": "Dhanesh M",
+      "weekStart": "2026-12-14",
+      "projectName": "3A-SS1-26012-Sartorius- Glass bead blasting automation",
+      "resourceLockedFrom": "",
+      "resourceLockedTill": "",
+      "internalTarget": "",
+      "customerTarget": "",
+      "tasks": [
+        {
+          "id": "t-1797309141855",
+          "taskName": "Biometric Sensor Inclusion in logic",
+          "type": "weekly",
+          "assignedDate": "2026-12-15",
+          "status": "not_started",
+          "targetDate": "2026-12-15"
+        }
+      ],
+      "currentStatus": "in_progress",
+      "constraint": ""
     }
   ],
-  "lastUpdated": "2026-12-15T04:32:15.948Z"
+  "lastUpdated": "2026-12-15T04:32:39.688Z"
 }
