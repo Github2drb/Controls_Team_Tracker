@@ -7507,7 +7507,29 @@
       ],
       "currentStatus": "in_progress",
       "constraint": ""
+    },
+    {
+      "id": "wa-1797309237431",
+      "engineerName": "Baskar",
+      "weekStart": "2026-12-14",
+      "projectName": "3A-YI1-26117-Horizontal Twisting SPM",
+      "resourceLockedFrom": "",
+      "resourceLockedTill": "",
+      "internalTarget": "",
+      "customerTarget": "",
+      "tasks": [
+        {
+          "id": "t-1797309219431",
+          "taskName": "Electrical Drawing completion",
+          "type": "weekly",
+          "assignedDate": "2026-12-15",
+          "status": "not_started",
+          "targetDate": "2026-12-15"
+        }
+      ],
+      "currentStatus": "in_progress",
+      "constraint": ""
     }
   ],
-  "lastUpdated": "2026-12-15T04:33:29.091Z"
+  "lastUpdated": "2026-12-15T04:33:57.431Z"
 }
