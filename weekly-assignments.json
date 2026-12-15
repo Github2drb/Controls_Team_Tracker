@@ -7403,7 +7403,45 @@
       "customerTarget": "2026-12-09",
       "tasks": [],
       "currentStatus": "equipment_handover"
+    },
+    {
+      "id": "wa-1797309116358",
+      "engineerName": "Harsha K",
+      "weekStart": "2026-12-14",
+      "projectName": "3A-SL1-26070 - Summit Laemchabang-New Vacuum Cold Press Machine",
+      "resourceLockedFrom": "",
+      "resourceLockedTill": "",
+      "internalTarget": "",
+      "customerTarget": "",
+      "tasks": [
+        {
+          "id": "t-1797309078986",
+          "taskName": "Offline PLC and HMI Completion",
+          "type": "weekly",
+          "assignedDate": "2026-12-15",
+          "status": "not_started",
+          "targetDate": "2026-12-15"
+        },
+        {
+          "id": "t-1797309092574",
+          "taskName": "Safety Logic Configuration",
+          "type": "weekly",
+          "assignedDate": "2026-12-15",
+          "status": "not_started",
+          "targetDate": "2026-12-15"
+        },
+        {
+          "id": "t-1797309098548",
+          "taskName": "Alarm generation",
+          "type": "weekly",
+          "assignedDate": "2026-12-15",
+          "status": "not_started",
+          "targetDate": "2026-12-15"
+        }
+      ],
+      "currentStatus": "in_progress",
+      "constraint": ""
     }
   ],
-  "lastUpdated": "2026-12-15T04:21:28.948Z"
+  "lastUpdated": "2026-12-15T04:31:56.359Z"
 }
