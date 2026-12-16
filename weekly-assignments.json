@@ -4231,8 +4231,9 @@
           "taskName": "Pirani Gauge Soldering Issue",
           "type": "daily",
           "assignedDate": "2026-09-22",
-          "status": "in_progress",
-          "targetDate": "2026-09-22"
+          "status": "completed",
+          "targetDate": "2026-09-22",
+          "completionDate": "2026-12-16"
         },
         {
           "id": "t-1790050920561",
