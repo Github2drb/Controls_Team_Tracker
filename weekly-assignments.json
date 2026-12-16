@@ -5331,8 +5331,9 @@
           "taskName": "Single Pallet Unloading Fail issue",
           "type": "weekly",
           "assignedDate": "2026-10-19",
-          "status": "in_progress",
-          "targetDate": "2026-10-19"
+          "status": "completed",
+          "targetDate": "2026-10-19",
+          "completionDate": "2026-12-16"
         },
         {
           "id": "t-1792383394027",
