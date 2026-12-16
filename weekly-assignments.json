@@ -161,8 +161,8 @@
           "id": "task-1775042989954",
           "taskName": "Auto Recipe Load based on Barcode scan",
           "targetDate": "2026-04-04",
-          "completionDate": "",
-          "status": "in_progress"
+          "completionDate": "2026-12-16",
+          "status": "completed"
         },
         {
           "id": "task-1775043013780",
