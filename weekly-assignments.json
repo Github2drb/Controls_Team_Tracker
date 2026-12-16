@@ -168,8 +168,8 @@
           "id": "task-1775043013780",
           "taskName": "Auto Pop up Cylinder down in Weighing station after checking weight",
           "targetDate": "2026-04-02",
-          "completionDate": "2026-04-02",
-          "status": "Completed"
+          "completionDate": "2026-12-16",
+          "status": "completed"
         }
       ],
       "currentStatus": "equipment_handover",
