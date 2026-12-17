@@ -7419,14 +7419,6 @@
       "customerTarget": "",
       "tasks": [
         {
-          "id": "t-1797309078986",
-          "taskName": "Offline PLC and HMI Completion",
-          "type": "weekly",
-          "assignedDate": "2026-12-15",
-          "status": "not_started",
-          "targetDate": "2026-12-15"
-        },
-        {
           "id": "t-1797309092574",
           "taskName": "Safety Logic Configuration",
           "type": "weekly",
