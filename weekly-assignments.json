@@ -7526,7 +7526,29 @@
       ],
       "currentStatus": "in_progress",
       "constraint": ""
+    },
+    {
+      "id": "wa-1797484711213",
+      "engineerName": "Harsha K",
+      "weekStart": "2026-12-14",
+      "projectName": "3A-SL1-26070 - Summit Laemchabang-New Vacuum Cold Press Machine",
+      "resourceLockedFrom": "",
+      "resourceLockedTill": "",
+      "internalTarget": "",
+      "customerTarget": "",
+      "tasks": [
+        {
+          "id": "t-1797484690073",
+          "taskName": "Offline PLC Programming and Safety Interlock Check",
+          "type": "weekly",
+          "assignedDate": "2026-12-17",
+          "status": "not_started",
+          "targetDate": "2026-12-17"
+        }
+      ],
+      "currentStatus": "in_progress",
+      "constraint": ""
     }
   ],
-  "lastUpdated": "2026-12-17T04:48:13.657Z"
+  "lastUpdated": "2026-12-17T05:18:31.214Z"
 }
