@@ -3,11 +3,11 @@
   "marks": {
     "Dyumith NV": {
       "2026-12-17": {
-        "onSite": true,
+        "onSite": false,
         "updatedBy": "admin",
-        "updatedAt": "2026-12-17T12:10:21.988Z"
+        "updatedAt": "2026-12-17T12:10:31.574Z"
       }
     }
   },
-  "lastUpdated": "2026-12-17T12:10:21.988Z"
+  "lastUpdated": "2026-12-17T12:10:31.574Z"
 }
