@@ -7548,7 +7548,29 @@
       ],
       "currentStatus": "in_progress",
       "constraint": ""
+    },
+    {
+      "id": "wa-1797484744234",
+      "engineerName": "Susanth K M",
+      "weekStart": "2026-12-14",
+      "projectName": "DK1-25110- ODU Assembly auto line",
+      "resourceLockedFrom": "",
+      "resourceLockedTill": "",
+      "internalTarget": "",
+      "customerTarget": "",
+      "tasks": [
+        {
+          "id": "t-1797484722999",
+          "taskName": "Prove Customer Trials with production parts",
+          "type": "daily",
+          "assignedDate": "2026-12-17",
+          "status": "not_started",
+          "targetDate": "2026-12-17"
+        }
+      ],
+      "currentStatus": "in_progress",
+      "constraint": ""
     }
   ],
-  "lastUpdated": "2026-12-17T05:18:31.214Z"
+  "lastUpdated": "2026-12-17T05:19:04.234Z"
 }
