@@ -1,5 +1,13 @@
 {
   "ratePerDay": 10000,
-  "marks": {},
-  "lastUpdated": "2026-12-17T12:10:14.585Z"
+  "marks": {
+    "Dyumith NV": {
+      "2026-12-17": {
+        "onSite": true,
+        "updatedBy": "admin",
+        "updatedAt": "2026-12-17T12:10:21.988Z"
+      }
+    }
+  },
+  "lastUpdated": "2026-12-17T12:10:21.988Z"
 }
