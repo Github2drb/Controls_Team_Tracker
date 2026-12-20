@@ -112,7 +112,7 @@
       "ü",
       "ü",
       "ü",
-      "PC"
+      "ü"
     ],
     "proj-10": [
       "ü",
@@ -188,7 +188,7 @@
       "ü",
       "ü",
       "ü",
-      "PC"
+      "ü"
     ],
     "proj-9": [
       "ü",
@@ -824,7 +824,7 @@
     {
       "id": "live-3a-yi1-26117-horizontal-twisting-spm",
       "name": "3A-YI1-26117-Horizontal Twisting SPM",
-      "engineer": "Santhosh N"
+      "engineer": "Baskar"
     },
     {
       "id": "live-3a2409-glass-taping-and-o-cell-pick-place-station-pa23-phase-2",
@@ -862,5 +862,5 @@
       "engineer": "Dhanesh M"
     }
   ],
-  "lastUpdated": "2026-12-11T07:27:27.959Z"
+  "lastUpdated": "2026-12-20T04:54:27.834Z"
 }
