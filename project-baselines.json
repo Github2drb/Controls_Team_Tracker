@@ -1,2902 +1,3005 @@
 {
- "projects": {
-  "3wsa125061yfgcell4": {
-   "projectName": "3W_SA1-25061_YFG_CELL4",
-   "firstSeenAt": "2026-01-03T08:35:44+05:30",
-   "source": "history",
-   "baseline": {
-    "resourceLockedFrom": "2026-01-05",
-    "resourceLockedTill": "2026-01-05",
-    "internalTarget": "2026-01-04",
-    "customerTarget": "2026-01-04"
-   },
-   "baselineAt": {
-    "resourceLockedFrom": "2026-01-03T08:35:44+05:30",
-    "resourceLockedTill": "2026-01-03T08:35:44+05:30",
-    "internalTarget": "2026-01-03T08:35:44+05:30",
-    "customerTarget": "2026-01-03T08:35:44+05:30"
-   },
-   "changes": [
-    {
-     "at": "2026-01-12T18:12:44+05:30",
-     "field": "resourceLockedTill",
-     "from": "2026-01-05",
-     "to": "2026-01-15"
+  "projects": {
+    "3wsa125061yfgcell4": {
+      "projectName": "3W_SA1-25061_YFG_CELL4",
+      "firstSeenAt": "2026-01-03T08:35:44+05:30",
+      "source": "history",
+      "baseline": {
+        "resourceLockedFrom": "2026-01-05",
+        "resourceLockedTill": "2026-01-05",
+        "internalTarget": "2026-01-04",
+        "customerTarget": "2026-01-04"
+      },
+      "baselineAt": {
+        "resourceLockedFrom": "2026-01-03T08:35:44+05:30",
+        "resourceLockedTill": "2026-01-03T08:35:44+05:30",
+        "internalTarget": "2026-01-03T08:35:44+05:30",
+        "customerTarget": "2026-01-03T08:35:44+05:30"
+      },
+      "changes": [
+        {
+          "at": "2026-01-12T18:12:44+05:30",
+          "field": "resourceLockedTill",
+          "from": "2026-01-05",
+          "to": "2026-01-15"
+        },
+        {
+          "at": "2026-01-12T18:12:44+05:30",
+          "field": "internalTarget",
+          "from": "2026-01-04",
+          "to": "2026-01-05"
+        },
+        {
+          "at": "2026-01-12T18:12:44+05:30",
+          "field": "customerTarget",
+          "from": "2026-01-04",
+          "to": "2026-01-08"
+        }
+      ]
     },
-    {
-     "at": "2026-01-12T18:12:44+05:30",
-     "field": "internalTarget",
-     "from": "2026-01-04",
-     "to": "2026-01-05"
+    "3W-SA1-25067": {
+      "projectName": "3W-SA1-25067_R2J1_CELL2",
+      "firstSeenAt": "2026-01-03T08:36:19+05:30",
+      "source": "history",
+      "baseline": {
+        "resourceLockedFrom": "2026-01-01",
+        "resourceLockedTill": "2026-01-07",
+        "internalTarget": "2026-01-04",
+        "customerTarget": "2026-01-05"
+      },
+      "baselineAt": {
+        "resourceLockedFrom": "2026-01-03T08:36:19+05:30",
+        "resourceLockedTill": "2026-01-03T08:36:19+05:30",
+        "internalTarget": "2026-01-03T08:36:19+05:30",
+        "customerTarget": "2026-01-03T08:36:19+05:30"
+      },
+      "changes": [
+        {
+          "at": "2026-01-12T18:13:54+05:30",
+          "field": "customerTarget",
+          "from": "2026-01-05",
+          "to": "2026-01-08"
+        },
+        {
+          "at": "2026-01-12T18:16:12+05:30",
+          "field": "resourceLockedFrom",
+          "from": "2026-01-01",
+          "to": "2026-01-09"
+        },
+        {
+          "at": "2026-01-12T18:16:12+05:30",
+          "field": "resourceLockedTill",
+          "from": "2026-01-07",
+          "to": "2026-01-11"
+        },
+        {
+          "at": "2026-01-12T18:16:12+05:30",
+          "field": "internalTarget",
+          "from": "2026-01-04",
+          "to": "2026-01-08"
+        },
+        {
+          "at": "2026-01-12T18:16:12+05:30",
+          "field": "customerTarget",
+          "from": "2026-01-08",
+          "to": "2026-01-12"
+        },
+        {
+          "at": "2026-01-12T18:36:17+05:30",
+          "field": "resourceLockedTill",
+          "from": "2026-01-11",
+          "to": "2026-01-15"
+        }
+      ]
     },
-    {
-     "at": "2026-01-12T18:12:44+05:30",
-     "field": "customerTarget",
-     "from": "2026-01-04",
-     "to": "2026-01-08"
+    "3wsa125061yfgcell2": {
+      "projectName": "3W_SA1-25061_YFG_CELL2",
+      "firstSeenAt": "2026-01-16T10:42:47+05:30",
+      "source": "history",
+      "baseline": {
+        "resourceLockedFrom": "2026-01-16",
+        "resourceLockedTill": "2026-01-16",
+        "internalTarget": "2026-01-15",
+        "customerTarget": "2026-01-18"
+      },
+      "baselineAt": {
+        "resourceLockedFrom": "2026-01-16T10:42:47+05:30",
+        "resourceLockedTill": "2026-01-16T10:42:47+05:30",
+        "internalTarget": "2026-01-16T10:42:47+05:30",
+        "customerTarget": "2026-01-16T10:42:47+05:30"
+      },
+      "changes": []
+    },
+    "3A-S02-25054": {
+      "projectName": "3A-S02-25054_Surface Hinge Assembly",
+      "firstSeenAt": "2026-01-16T10:45:40+05:30",
+      "source": "history",
+      "baseline": {
+        "resourceLockedFrom": "2026-01-05",
+        "resourceLockedTill": "2026-01-31",
+        "internalTarget": "2026-01-18",
+        "customerTarget": "2026-01-26"
+      },
+      "baselineAt": {
+        "resourceLockedFrom": "2026-01-16T10:45:40+05:30",
+        "resourceLockedTill": "2026-01-16T10:45:40+05:30",
+        "internalTarget": "2026-01-16T10:45:40+05:30",
+        "customerTarget": "2026-01-16T10:45:40+05:30"
+      },
+      "changes": [
+        {
+          "at": "2026-01-26T19:06:48+05:30",
+          "field": "resourceLockedTill",
+          "from": "2026-01-31",
+          "to": "2026-02-20"
+        },
+        {
+          "at": "2026-01-26T19:06:48+05:30",
+          "field": "customerTarget",
+          "from": "2026-01-26",
+          "to": "2026-02-21"
+        },
+        {
+          "at": "2026-03-21T09:04:37+05:30",
+          "field": "resourceLockedTill",
+          "from": "2026-02-20",
+          "to": "2026-04-30"
+        },
+        {
+          "at": "2026-03-21T09:04:37+05:30",
+          "field": "internalTarget",
+          "from": "2026-01-18",
+          "to": "2026-03-30"
+        },
+        {
+          "at": "2026-05-22T18:34:46+05:30",
+          "field": "resourceLockedFrom",
+          "from": "2026-01-05",
+          "to": "2025-12-09"
+        },
+        {
+          "at": "2026-05-22T18:34:46+05:30",
+          "field": "resourceLockedTill",
+          "from": "2026-04-30",
+          "to": "2026-07-31"
+        },
+        {
+          "at": "2026-05-22T18:34:46+05:30",
+          "field": "internalTarget",
+          "from": "2026-03-30",
+          "to": "2026-05-29"
+        },
+        {
+          "at": "2026-05-22T18:34:46+05:30",
+          "field": "customerTarget",
+          "from": "2026-02-21",
+          "to": "2026-06-05"
+        },
+        {
+          "at": "2026-08-28T19:23:45+05:30",
+          "field": "customerTarget",
+          "from": "2026-06-05",
+          "to": "2026-08-31"
+        },
+        {
+          "at": "2026-08-28T19:24:14+05:30",
+          "field": "resourceLockedTill",
+          "from": "2026-07-31",
+          "to": "2026-08-31"
+        },
+        {
+          "at": "2026-08-28T19:24:14+05:30",
+          "field": "customerTarget",
+          "from": "2026-08-31",
+          "to": "2026-08-22"
+        },
+        {
+          "at": "2026-09-04T09:55:23+05:30",
+          "field": "resourceLockedTill",
+          "from": "2026-08-31",
+          "to": "2026-09-30"
+        },
+        {
+          "at": "2026-09-04T09:55:23+05:30",
+          "field": "customerTarget",
+          "from": "2026-08-22",
+          "to": "2026-09-29"
+        },
+        {
+          "at": "2026-10-06T10:48:02+05:30",
+          "field": "resourceLockedTill",
+          "from": "2026-09-30",
+          "to": "2026-10-30"
+        },
+        {
+          "at": "2026-10-06T10:48:02+05:30",
+          "field": "internalTarget",
+          "from": "2026-05-29",
+          "to": "2026-10-13"
+        },
+        {
+          "at": "2026-10-06T10:48:02+05:30",
+          "field": "customerTarget",
+          "from": "2026-09-29",
+          "to": "2026-10-16"
+        },
+        {
+          "at": "2026-10-21T15:42:51+05:30",
+          "field": "internalTarget",
+          "from": "2026-10-13",
+          "to": "2026-10-26"
+        },
+        {
+          "at": "2026-10-21T15:42:51+05:30",
+          "field": "customerTarget",
+          "from": "2026-10-16",
+          "to": "2026-10-29"
+        },
+        {
+          "at": "2026-11-04T09:34:01+05:30",
+          "field": "resourceLockedTill",
+          "from": "2026-10-30",
+          "to": "2026-11-30"
+        },
+        {
+          "at": "2026-11-04T09:34:01+05:30",
+          "field": "internalTarget",
+          "from": "2026-10-26",
+          "to": "2026-11-10"
+        },
+        {
+          "at": "2026-11-04T09:34:01+05:30",
+          "field": "customerTarget",
+          "from": "2026-10-29",
+          "to": "2026-11-13"
+        },
+        {
+          "at": "2026-11-10T11:52:50+05:30",
+          "field": "internalTarget",
+          "from": "2026-11-10",
+          "to": "2026-11-23"
+        },
+        {
+          "at": "2026-11-10T11:52:50+05:30",
+          "field": "customerTarget",
+          "from": "2026-11-13",
+          "to": "2026-11-27"
+        },
+        {
+          "at": "2026-11-27T12:54:06+05:30",
+          "field": "resourceLockedTill",
+          "from": "2026-11-30",
+          "to": "2026-12-30"
+        },
+        {
+          "at": "2026-11-27T12:54:06+05:30",
+          "field": "internalTarget",
+          "from": "2026-11-23",
+          "to": "2026-12-21"
+        },
+        {
+          "at": "2026-11-27T12:54:06+05:30",
+          "field": "customerTarget",
+          "from": "2026-11-27",
+          "to": "2026-12-24"
+        }
+      ]
+    },
+    "3A-S01-25103": {
+      "projectName": "D8 Assembly line (3A-S01-25103)",
+      "firstSeenAt": "2026-01-16T10:48:25+05:30",
+      "source": "history",
+      "baseline": {
+        "resourceLockedFrom": "2025-12-29",
+        "resourceLockedTill": "2026-01-31",
+        "internalTarget": "2026-01-19",
+        "customerTarget": "2026-01-21"
+      },
+      "baselineAt": {
+        "resourceLockedFrom": "2026-01-16T10:48:25+05:30",
+        "resourceLockedTill": "2026-01-16T10:48:25+05:30",
+        "internalTarget": "2026-01-16T10:48:25+05:30",
+        "customerTarget": "2026-01-16T10:48:25+05:30"
+      },
+      "changes": [
+        {
+          "at": "2026-03-21T09:07:08+05:30",
+          "field": "resourceLockedTill",
+          "from": "2026-01-31",
+          "to": "2026-03-31"
+        },
+        {
+          "at": "2026-03-21T09:07:08+05:30",
+          "field": "internalTarget",
+          "from": "2026-01-19",
+          "to": "2026-03-30"
+        },
+        {
+          "at": "2026-03-21T17:06:01+05:30",
+          "field": "internalTarget",
+          "from": "2026-03-30",
+          "to": "2026-03-31"
+        },
+        {
+          "at": "2026-03-21T17:06:01+05:30",
+          "field": "customerTarget",
+          "from": "2026-01-21",
+          "to": "2026-05-01"
+        },
+        {
+          "at": "2026-04-01T12:49:52+05:30",
+          "field": "resourceLockedTill",
+          "from": "2026-03-31",
+          "to": "2026-04-30"
+        },
+        {
+          "at": "2026-04-01T12:49:52+05:30",
+          "field": "internalTarget",
+          "from": "2026-03-31",
+          "to": "2026-05-01"
+        }
+      ]
+    },
+    "3A-DK1-25077": {
+      "projectName": "3A-DK1-25077-Dehydration Project",
+      "firstSeenAt": "2026-01-16T10:57:32+05:30",
+      "source": "history",
+      "baseline": {
+        "resourceLockedFrom": "2026-01-06",
+        "resourceLockedTill": "2026-01-31",
+        "internalTarget": "2026-01-19",
+        "customerTarget": "2026-01-20"
+      },
+      "baselineAt": {
+        "resourceLockedFrom": "2026-01-16T10:57:32+05:30",
+        "resourceLockedTill": "2026-01-16T10:57:32+05:30",
+        "internalTarget": "2026-01-16T10:57:32+05:30",
+        "customerTarget": "2026-01-16T10:57:32+05:30"
+      },
+      "changes": [
+        {
+          "at": "2026-01-26T19:05:53+05:30",
+          "field": "resourceLockedTill",
+          "from": "2026-01-31",
+          "to": "2026-02-14"
+        },
+        {
+          "at": "2026-01-26T19:05:53+05:30",
+          "field": "customerTarget",
+          "from": "2026-01-20",
+          "to": "2026-02-14"
+        },
+        {
+          "at": "2026-03-21T09:03:58+05:30",
+          "field": "resourceLockedTill",
+          "from": "2026-02-14",
+          "to": "2026-03-31"
+        },
+        {
+          "at": "2026-03-21T09:03:58+05:30",
+          "field": "internalTarget",
+          "from": "2026-01-19",
+          "to": "2026-01-30"
+        },
+        {
+          "at": "2026-03-27T14:18:09+05:30",
+          "field": "resourceLockedTill",
+          "from": "2026-03-31",
+          "to": "2026-04-30"
+        },
+        {
+          "at": "2026-03-27T14:18:09+05:30",
+          "field": "internalTarget",
+          "from": "2026-01-30",
+          "to": "2026-03-30"
+        },
+        {
+          "at": "2026-03-27T14:18:09+05:30",
+          "field": "customerTarget",
+          "from": "2026-02-14",
+          "to": "2026-03-31"
+        },
+        {
+          "at": "2026-04-01T14:37:23+05:30",
+          "field": "internalTarget",
+          "from": "2026-03-30",
+          "to": "2026-04-16"
+        },
+        {
+          "at": "2026-04-01T14:37:23+05:30",
+          "field": "customerTarget",
+          "from": "2026-03-31",
+          "to": "2026-04-03"
+        },
+        {
+          "at": "2026-04-01T17:01:17+05:30",
+          "field": "resourceLockedFrom",
+          "from": "2026-01-06",
+          "to": "2026-01-05"
+        },
+        {
+          "at": "2026-04-01T17:01:17+05:30",
+          "field": "internalTarget",
+          "from": "2026-04-16",
+          "to": "2026-04-09"
+        },
+        {
+          "at": "2026-04-01T17:01:17+05:30",
+          "field": "customerTarget",
+          "from": "2026-04-03",
+          "to": "2026-04-11"
+        },
+        {
+          "at": "2026-04-28T13:01:00+05:30",
+          "field": "resourceLockedTill",
+          "from": "2026-04-30",
+          "to": "2026-06-10"
+        },
+        {
+          "at": "2026-04-28T13:01:00+05:30",
+          "field": "customerTarget",
+          "from": "2026-04-11",
+          "to": "2026-04-29"
+        },
+        {
+          "at": "2026-06-24T11:00:24+05:30",
+          "field": "resourceLockedTill",
+          "from": "2026-06-10",
+          "to": "2026-06-30"
+        },
+        {
+          "at": "2026-06-24T11:00:24+05:30",
+          "field": "internalTarget",
+          "from": "2026-04-09",
+          "to": "2026-06-28"
+        },
+        {
+          "at": "2026-06-24T11:00:24+05:30",
+          "field": "customerTarget",
+          "from": "2026-04-29",
+          "to": "2026-06-29"
+        },
+        {
+          "at": "2026-06-30T13:31:14+05:30",
+          "field": "resourceLockedTill",
+          "from": "2026-06-30",
+          "to": "2026-07-10"
+        },
+        {
+          "at": "2026-06-30T13:31:14+05:30",
+          "field": "internalTarget",
+          "from": "2026-06-28",
+          "to": "2026-07-03"
+        },
+        {
+          "at": "2026-06-30T13:31:14+05:30",
+          "field": "customerTarget",
+          "from": "2026-06-29",
+          "to": "2026-07-03"
+        },
+        {
+          "at": "2026-07-10T17:35:13+05:30",
+          "field": "resourceLockedTill",
+          "from": "2026-07-10",
+          "to": "2026-07-15"
+        },
+        {
+          "at": "2026-08-21T11:44:03+05:30",
+          "field": "resourceLockedFrom",
+          "from": "2026-01-05",
+          "to": "2026-02-23"
+        },
+        {
+          "at": "2026-08-21T11:44:03+05:30",
+          "field": "resourceLockedTill",
+          "from": "2026-07-15",
+          "to": "2026-08-21"
+        },
+        {
+          "at": "2026-08-21T11:44:03+05:30",
+          "field": "internalTarget",
+          "from": "2026-07-03",
+          "to": "2026-08-19"
+        },
+        {
+          "at": "2026-08-21T11:44:03+05:30",
+          "field": "customerTarget",
+          "from": "2026-07-03",
+          "to": "2026-08-20"
+        }
+      ]
+    },
+    "dk125110oduassemblyautoline": {
+      "projectName": "DK1-25110- ODU Assembly auto line",
+      "firstSeenAt": "2026-01-26T19:04:31+05:30",
+      "source": "history",
+      "baseline": {
+        "resourceLockedFrom": "2026-01-01",
+        "resourceLockedTill": "2026-03-30",
+        "internalTarget": "2026-02-14",
+        "customerTarget": "2026-02-18"
+      },
+      "baselineAt": {
+        "resourceLockedFrom": "2026-01-26T19:04:31+05:30",
+        "resourceLockedTill": "2026-01-26T19:04:31+05:30",
+        "internalTarget": "2026-01-26T19:04:31+05:30",
+        "customerTarget": "2026-01-26T19:04:31+05:30"
+      },
+      "changes": [
+        {
+          "at": "2026-03-21T16:58:02+05:30",
+          "field": "resourceLockedTill",
+          "from": "2026-03-30",
+          "to": "2026-05-31"
+        },
+        {
+          "at": "2026-03-21T16:58:02+05:30",
+          "field": "internalTarget",
+          "from": "2026-02-14",
+          "to": "2026-04-15"
+        },
+        {
+          "at": "2026-03-21T16:58:02+05:30",
+          "field": "customerTarget",
+          "from": "2026-02-18",
+          "to": "2026-04-30"
+        },
+        {
+          "at": "2026-04-01T12:52:01+05:30",
+          "field": "resourceLockedFrom",
+          "from": "2026-01-01",
+          "to": "2026-03-16"
+        },
+        {
+          "at": "2026-04-01T12:52:01+05:30",
+          "field": "internalTarget",
+          "from": "2026-04-15",
+          "to": "2026-04-30"
+        },
+        {
+          "at": "2026-04-01T12:52:01+05:30",
+          "field": "customerTarget",
+          "from": "2026-04-30",
+          "to": "2026-05-04"
+        },
+        {
+          "at": "2026-04-01T14:39:44+05:30",
+          "field": "customerTarget",
+          "from": "2026-05-04",
+          "to": "2026-05-31"
+        },
+        {
+          "at": "2026-04-01T16:01:05+05:30",
+          "field": "resourceLockedFrom",
+          "from": "2026-03-16",
+          "to": "2026-03-30"
+        },
+        {
+          "at": "2026-04-01T16:01:05+05:30",
+          "field": "resourceLockedTill",
+          "from": "2026-05-31",
+          "to": "2026-06-30"
+        },
+        {
+          "at": "2026-04-01T16:01:05+05:30",
+          "field": "internalTarget",
+          "from": "2026-04-30",
+          "to": "2026-05-20"
+        },
+        {
+          "at": "2026-04-01T16:01:05+05:30",
+          "field": "customerTarget",
+          "from": "2026-05-31",
+          "to": "2026-05-28"
+        },
+        {
+          "at": "2026-06-24T10:58:34+05:30",
+          "field": "resourceLockedTill",
+          "from": "2026-06-30",
+          "to": "2026-08-30"
+        },
+        {
+          "at": "2026-06-24T10:58:34+05:30",
+          "field": "internalTarget",
+          "from": "2026-05-20",
+          "to": "2026-07-15"
+        },
+        {
+          "at": "2026-06-24T10:58:34+05:30",
+          "field": "customerTarget",
+          "from": "2026-05-28",
+          "to": "2026-07-28"
+        },
+        {
+          "at": "2026-08-03T10:03:38+05:30",
+          "field": "internalTarget",
+          "from": "2026-07-15",
+          "to": "2026-08-05"
+        },
+        {
+          "at": "2026-08-03T10:03:38+05:30",
+          "field": "customerTarget",
+          "from": "2026-07-28",
+          "to": "2026-08-08"
+        },
+        {
+          "at": "2026-08-03T10:04:27+05:30",
+          "field": "resourceLockedFrom",
+          "from": "2026-03-30",
+          "to": "2026-08-03"
+        },
+        {
+          "at": "2026-08-03T10:04:27+05:30",
+          "field": "resourceLockedTill",
+          "from": "2026-08-30",
+          "to": "2026-08-31"
+        },
+        {
+          "at": "2026-08-18T16:36:37+05:30",
+          "field": "resourceLockedTill",
+          "from": "2026-08-31",
+          "to": "2026-09-15"
+        },
+        {
+          "at": "2026-08-18T16:36:37+05:30",
+          "field": "internalTarget",
+          "from": "2026-08-05",
+          "to": "2026-08-31"
+        },
+        {
+          "at": "2026-08-18T16:36:37+05:30",
+          "field": "customerTarget",
+          "from": "2026-08-08",
+          "to": "2026-09-04"
+        },
+        {
+          "at": "2026-09-01T12:54:40+05:30",
+          "field": "resourceLockedFrom",
+          "from": "2026-08-03",
+          "to": "2026-08-28"
+        },
+        {
+          "at": "2026-09-01T12:54:40+05:30",
+          "field": "internalTarget",
+          "from": "2026-08-31",
+          "to": "2026-09-03"
+        },
+        {
+          "at": "2026-09-21T12:37:35+05:30",
+          "field": "resourceLockedTill",
+          "from": "2026-09-15",
+          "to": "2026-09-30"
+        },
+        {
+          "at": "2026-09-21T12:37:35+05:30",
+          "field": "customerTarget",
+          "from": "2026-09-04",
+          "to": "2026-09-24"
+        },
+        {
+          "at": "2026-10-15T09:49:22+05:30",
+          "field": "resourceLockedTill",
+          "from": "2026-09-30",
+          "to": "2026-10-22"
+        },
+        {
+          "at": "2026-10-15T09:49:22+05:30",
+          "field": "internalTarget",
+          "from": "2026-09-03",
+          "to": "2026-10-17"
+        },
+        {
+          "at": "2026-10-15T09:49:22+05:30",
+          "field": "customerTarget",
+          "from": "2026-09-24",
+          "to": "2026-10-19"
+        },
+        {
+          "at": "2026-10-26T11:26:47+05:30",
+          "field": "internalTarget",
+          "from": "2026-10-17",
+          "to": "2026-10-28"
+        },
+        {
+          "at": "2026-10-26T11:26:47+05:30",
+          "field": "customerTarget",
+          "from": "2026-10-19",
+          "to": "2026-10-30"
+        },
+        {
+          "at": "2026-11-03T13:27:14+05:30",
+          "field": "resourceLockedTill",
+          "from": "2026-10-22",
+          "to": "2026-11-14"
+        },
+        {
+          "at": "2026-11-03T13:27:14+05:30",
+          "field": "internalTarget",
+          "from": "2026-10-28",
+          "to": "2026-11-10"
+        },
+        {
+          "at": "2026-11-03T13:27:14+05:30",
+          "field": "customerTarget",
+          "from": "2026-10-30",
+          "to": "2026-11-13"
+        },
+        {
+          "at": "2026-11-10T11:54:37+05:30",
+          "field": "resourceLockedTill",
+          "from": "2026-11-14",
+          "to": "2026-11-30"
+        },
+        {
+          "at": "2026-11-10T11:54:37+05:30",
+          "field": "internalTarget",
+          "from": "2026-11-10",
+          "to": "2026-11-16"
+        },
+        {
+          "at": "2026-11-10T11:54:37+05:30",
+          "field": "customerTarget",
+          "from": "2026-11-13",
+          "to": "2026-11-20"
+        },
+        {
+          "at": "2026-11-24T17:17:27+05:30",
+          "field": "internalTarget",
+          "from": "2026-11-16",
+          "to": "2026-11-26"
+        },
+        {
+          "at": "2026-11-24T17:17:27+05:30",
+          "field": "customerTarget",
+          "from": "2026-11-20",
+          "to": "2026-11-27"
+        },
+        {
+          "at": "2026-11-27T12:54:44+05:30",
+          "field": "resourceLockedTill",
+          "from": "2026-11-30",
+          "to": "2026-12-18"
+        },
+        {
+          "at": "2026-11-27T12:54:44+05:30",
+          "field": "internalTarget",
+          "from": "2026-11-26",
+          "to": "2026-12-14"
+        },
+        {
+          "at": "2026-11-27T12:54:44+05:30",
+          "field": "customerTarget",
+          "from": "2026-11-27",
+          "to": "2026-12-17"
+        }
+      ]
+    },
+    "3dbtt202ttia582dprojectweldingfixturecells": {
+      "projectName": "3DBTT202-TTIA-582D PROJECT WELDING FIXTURE & CELLS",
+      "firstSeenAt": "2026-01-29T08:35:20+05:30",
+      "source": "history",
+      "baseline": {
+        "resourceLockedFrom": "2026-01-01",
+        "resourceLockedTill": "2026-01-28",
+        "internalTarget": "2026-02-14",
+        "customerTarget": "2026-02-14"
+      },
+      "baselineAt": {
+        "resourceLockedFrom": "2026-01-29T08:35:20+05:30",
+        "resourceLockedTill": "2026-01-29T08:35:20+05:30",
+        "internalTarget": "2026-01-29T08:35:20+05:30",
+        "customerTarget": "2026-01-29T08:35:20+05:30"
+      },
+      "changes": []
+    },
+    "3W-TT4-25093": {
+      "projectName": "3W-TT4-25093-ARC WELDING JIG & R1J2 ROBOTIC ARC WELDING CELL - 48605.6-KK040",
+      "firstSeenAt": "2026-01-29T12:34:56+05:30",
+      "source": "history",
+      "baseline": {
+        "resourceLockedFrom": "2026-01-01",
+        "resourceLockedTill": "2026-02-28",
+        "internalTarget": "2026-02-14",
+        "customerTarget": "2026-02-18"
+      },
+      "baselineAt": {
+        "resourceLockedFrom": "2026-01-29T12:34:56+05:30",
+        "resourceLockedTill": "2026-01-29T12:34:56+05:30",
+        "internalTarget": "2026-01-29T12:34:56+05:30",
+        "customerTarget": "2026-01-29T12:34:56+05:30"
+      },
+      "changes": []
+    },
+    "3W-TK1-25135": {
+      "projectName": "3W-TK1-25135-TI Metal Robot Cell Integration",
+      "firstSeenAt": "2026-01-29T13:04:22+05:30",
+      "source": "history",
+      "baseline": {
+        "resourceLockedFrom": "2026-01-01",
+        "resourceLockedTill": "2026-03-30",
+        "internalTarget": "2026-02-14",
+        "customerTarget": "2026-02-10"
+      },
+      "baselineAt": {
+        "resourceLockedFrom": "2026-01-29T13:04:22+05:30",
+        "resourceLockedTill": "2026-01-29T13:04:22+05:30",
+        "internalTarget": "2026-01-29T13:04:22+05:30",
+        "customerTarget": "2026-01-29T13:04:22+05:30"
+      },
+      "changes": [
+        {
+          "at": "2026-03-21T09:06:12+05:30",
+          "field": "resourceLockedTill",
+          "from": "2026-03-30",
+          "to": "2026-03-31"
+        },
+        {
+          "at": "2026-03-21T09:06:12+05:30",
+          "field": "internalTarget",
+          "from": "2026-02-14",
+          "to": "2026-03-20"
+        },
+        {
+          "at": "2026-03-21T09:06:12+05:30",
+          "field": "customerTarget",
+          "from": "2026-02-10",
+          "to": "2026-03-20"
+        },
+        {
+          "at": "2026-04-01T12:50:29+05:30",
+          "field": "resourceLockedTill",
+          "from": "2026-03-31",
+          "to": "2026-05-31"
+        },
+        {
+          "at": "2026-04-01T12:50:29+05:30",
+          "field": "customerTarget",
+          "from": "2026-03-20",
+          "to": "2026-05-14"
+        },
+        {
+          "at": "2026-05-27T11:52:21+05:30",
+          "field": "resourceLockedFrom",
+          "from": "2026-01-01",
+          "to": "2026-05-06"
+        },
+        {
+          "at": "2026-05-27T11:52:21+05:30",
+          "field": "resourceLockedTill",
+          "from": "2026-05-31",
+          "to": "2026-07-31"
+        },
+        {
+          "at": "2026-05-27T11:52:21+05:30",
+          "field": "internalTarget",
+          "from": "2026-03-20",
+          "to": "2026-07-14"
+        },
+        {
+          "at": "2026-05-27T11:52:21+05:30",
+          "field": "customerTarget",
+          "from": "2026-05-14",
+          "to": "2026-07-25"
+        },
+        {
+          "at": "2026-07-10T17:41:05+05:30",
+          "field": "customerTarget",
+          "from": "2026-07-25",
+          "to": "2026-08-25"
+        }
+      ]
+    },
+    "3A-BO1-25113": {
+      "projectName": "3A-BO1-25113 & 25114-CDM & Face error inspection unit with Robot system",
+      "firstSeenAt": "2026-01-29T13:05:34+05:30",
+      "source": "history",
+      "baseline": {
+        "resourceLockedFrom": "2026-12-01",
+        "resourceLockedTill": "2026-02-14",
+        "internalTarget": "2026-01-07",
+        "customerTarget": "2026-01-07"
+      },
+      "baselineAt": {
+        "resourceLockedFrom": "2026-01-29T13:05:34+05:30",
+        "resourceLockedTill": "2026-01-29T13:05:34+05:30",
+        "internalTarget": "2026-01-29T13:05:34+05:30",
+        "customerTarget": "2026-01-29T13:05:34+05:30"
+      },
+      "changes": []
+    },
+    "3w2401560bprojectmraroofspotweldinglinetkm": {
+      "projectName": "3W2401 -560B Project MRA Roof spot welding line TKM",
+      "firstSeenAt": "2026-01-29T13:46:11+05:30",
+      "source": "history",
+      "baseline": {
+        "resourceLockedFrom": "2025-06-06",
+        "resourceLockedTill": "2026-02-28",
+        "internalTarget": "2026-02-21",
+        "customerTarget": "2026-02-21"
+      },
+      "baselineAt": {
+        "resourceLockedFrom": "2026-01-29T13:46:11+05:30",
+        "resourceLockedTill": "2026-01-29T13:46:11+05:30",
+        "internalTarget": "2026-01-29T13:46:11+05:30",
+        "customerTarget": "2026-01-29T13:46:11+05:30"
+      },
+      "changes": [
+        {
+          "at": "2026-03-21T09:06:44+05:30",
+          "field": "resourceLockedTill",
+          "from": "2026-02-28",
+          "to": "2026-03-31"
+        },
+        {
+          "at": "2026-03-21T09:06:44+05:30",
+          "field": "internalTarget",
+          "from": "2026-02-21",
+          "to": "2026-03-27"
+        },
+        {
+          "at": "2026-03-21T09:06:44+05:30",
+          "field": "customerTarget",
+          "from": "2026-02-21",
+          "to": "2026-03-27"
+        }
+      ]
+    },
+    "3W-TK1-25102": {
+      "projectName": "3W-TK1-25102_27 MC SENSOR ADDITION & LOGIC MODIFICATION",
+      "firstSeenAt": "2026-01-29T14:34:07+05:30",
+      "source": "history",
+      "baseline": {
+        "resourceLockedFrom": "2026-12-26",
+        "resourceLockedTill": "2026-02-28",
+        "internalTarget": "2026-02-14",
+        "customerTarget": "2026-02-18"
+      },
+      "baselineAt": {
+        "resourceLockedFrom": "2026-01-29T14:34:07+05:30",
+        "resourceLockedTill": "2026-01-29T14:34:07+05:30",
+        "internalTarget": "2026-01-29T14:34:07+05:30",
+        "customerTarget": "2026-01-29T14:34:07+05:30"
+      },
+      "changes": [
+        {
+          "at": "2026-03-21T09:09:49+05:30",
+          "field": "resourceLockedTill",
+          "from": "2026-02-28",
+          "to": "2026-03-31"
+        },
+        {
+          "at": "2026-03-21T09:09:49+05:30",
+          "field": "internalTarget",
+          "from": "2026-02-14",
+          "to": "2026-03-23"
+        },
+        {
+          "at": "2026-03-21T09:09:49+05:30",
+          "field": "customerTarget",
+          "from": "2026-02-18",
+          "to": "2026-03-21"
+        },
+        {
+          "at": "2026-03-25T12:34:17+05:30",
+          "field": "resourceLockedTill",
+          "from": "2026-03-31",
+          "to": "2026-04-06"
+        }
+      ]
+    },
+    "3A-SS1-26012": {
+      "projectName": "3A-SS1-26012-Sartorius- Glass bead blasting automation",
+      "firstSeenAt": "2026-03-25T06:25:38+05:30",
+      "source": "history",
+      "baseline": {
+        "resourceLockedFrom": "2026-03-02",
+        "resourceLockedTill": "2026-05-31",
+        "internalTarget": "2026-04-30",
+        "customerTarget": "2026-05-06"
+      },
+      "baselineAt": {
+        "resourceLockedFrom": "2026-03-25T06:25:38+05:30",
+        "resourceLockedTill": "2026-03-25T06:25:38+05:30",
+        "internalTarget": "2026-03-25T06:25:38+05:30",
+        "customerTarget": "2026-03-25T06:25:38+05:30"
+      },
+      "changes": [
+        {
+          "at": "2026-04-01T16:09:42+05:30",
+          "field": "resourceLockedFrom",
+          "from": "2026-03-02",
+          "to": "2026-03-17"
+        },
+        {
+          "at": "2026-04-01T16:09:42+05:30",
+          "field": "resourceLockedTill",
+          "from": "2026-05-31",
+          "to": "2026-06-30"
+        },
+        {
+          "at": "2026-04-01T16:09:42+05:30",
+          "field": "customerTarget",
+          "from": "2026-05-06",
+          "to": "2026-05-14"
+        },
+        {
+          "at": "2026-08-03T10:15:38+05:30",
+          "field": "resourceLockedTill",
+          "from": "2026-06-30",
+          "to": "2026-08-31"
+        },
+        {
+          "at": "2026-08-03T10:15:38+05:30",
+          "field": "internalTarget",
+          "from": "2026-04-30",
+          "to": "2026-04-11"
+        },
+        {
+          "at": "2026-08-03T10:15:38+05:30",
+          "field": "customerTarget",
+          "from": "2026-05-14",
+          "to": "2026-08-22"
+        },
+        {
+          "at": "2026-08-18T16:39:08+05:30",
+          "field": "internalTarget",
+          "from": "2026-04-11",
+          "to": "2026-08-24"
+        },
+        {
+          "at": "2026-08-18T16:39:08+05:30",
+          "field": "customerTarget",
+          "from": "2026-08-22",
+          "to": "2026-08-28"
+        },
+        {
+          "at": "2026-09-01T12:38:43+05:30",
+          "field": "resourceLockedTill",
+          "from": "2026-08-31",
+          "to": "2026-09-30"
+        },
+        {
+          "at": "2026-09-01T12:38:43+05:30",
+          "field": "internalTarget",
+          "from": "2026-08-24",
+          "to": "2026-09-21"
+        },
+        {
+          "at": "2026-09-01T12:38:43+05:30",
+          "field": "customerTarget",
+          "from": "2026-08-28",
+          "to": "2026-09-24"
+        },
+        {
+          "at": "2026-10-26T17:43:01+05:30",
+          "field": "resourceLockedTill",
+          "from": "2026-09-30",
+          "to": "2026-10-30"
+        },
+        {
+          "at": "2026-10-26T17:43:01+05:30",
+          "field": "internalTarget",
+          "from": "2026-09-21",
+          "to": "2026-10-27"
+        },
+        {
+          "at": "2026-10-26T17:43:01+05:30",
+          "field": "customerTarget",
+          "from": "2026-09-24",
+          "to": "2026-10-29"
+        },
+        {
+          "at": "2026-11-03T13:26:25+05:30",
+          "field": "resourceLockedTill",
+          "from": "2026-10-30",
+          "to": "2026-11-30"
+        },
+        {
+          "at": "2026-11-03T13:26:25+05:30",
+          "field": "internalTarget",
+          "from": "2026-10-27",
+          "to": "2026-11-16"
+        },
+        {
+          "at": "2026-11-03T13:26:25+05:30",
+          "field": "customerTarget",
+          "from": "2026-10-29",
+          "to": "2026-11-20"
+        },
+        {
+          "at": "2026-11-24T17:16:47+05:30",
+          "field": "resourceLockedTill",
+          "from": "2026-11-30",
+          "to": "2026-12-25"
+        },
+        {
+          "at": "2026-11-24T17:16:47+05:30",
+          "field": "internalTarget",
+          "from": "2026-11-16",
+          "to": "2026-12-14"
+        },
+        {
+          "at": "2026-11-24T17:16:47+05:30",
+          "field": "customerTarget",
+          "from": "2026-11-20",
+          "to": "2026-12-18"
+        }
+      ]
+    },
+    "3S-SO1-26025": {
+      "projectName": "3S-SO1-26025_Gen6 EV Charge Port E-Lock Assembly Machine",
+      "firstSeenAt": "2026-03-25T06:27:31+05:30",
+      "source": "history",
+      "baseline": {
+        "resourceLockedFrom": "2026-03-24",
+        "resourceLockedTill": "2026-05-31",
+        "internalTarget": "2026-04-30",
+        "customerTarget": "2026-05-13"
+      },
+      "baselineAt": {
+        "resourceLockedFrom": "2026-03-25T06:27:31+05:30",
+        "resourceLockedTill": "2026-03-25T06:27:31+05:30",
+        "internalTarget": "2026-03-25T06:27:31+05:30",
+        "customerTarget": "2026-03-25T06:27:31+05:30"
+      },
+      "changes": [
+        {
+          "at": "2026-04-01T12:49:26+05:30",
+          "field": "resourceLockedTill",
+          "from": "2026-05-31",
+          "to": "2026-07-31"
+        },
+        {
+          "at": "2026-04-01T15:58:48+05:30",
+          "field": "resourceLockedFrom",
+          "from": "2026-03-24",
+          "to": "2026-03-25"
+        },
+        {
+          "at": "2026-04-01T15:58:48+05:30",
+          "field": "internalTarget",
+          "from": "2026-04-30",
+          "to": "2026-05-28"
+        },
+        {
+          "at": "2026-04-01T15:58:48+05:30",
+          "field": "customerTarget",
+          "from": "2026-05-13",
+          "to": "2026-06-01"
+        },
+        {
+          "at": "2026-08-02T18:33:19+05:30",
+          "field": "internalTarget",
+          "from": "2026-05-28",
+          "to": "2026-08-28"
+        },
+        {
+          "at": "2026-08-02T18:33:19+05:30",
+          "field": "customerTarget",
+          "from": "2026-06-01",
+          "to": "2026-09-01"
+        }
+      ]
+    },
+    "step4dehydrationhardwareconfiguration": {
+      "projectName": "Step4 Dehydration Hardware Configuration",
+      "firstSeenAt": "2026-03-25T12:33:31+05:30",
+      "source": "history",
+      "baseline": {
+        "resourceLockedFrom": "2026-03-16",
+        "resourceLockedTill": "2026-05-31",
+        "internalTarget": "2026-04-30",
+        "customerTarget": "2026-05-04"
+      },
+      "baselineAt": {
+        "resourceLockedFrom": "2026-03-25T12:33:31+05:30",
+        "resourceLockedTill": "2026-03-25T12:33:31+05:30",
+        "internalTarget": "2026-03-25T12:33:31+05:30",
+        "customerTarget": "2026-03-25T12:33:31+05:30"
+      },
+      "changes": []
+    },
+    "3A-DK2-25142": {
+      "projectName": "3A-DK2-25142_STEP 4 - Dehydration",
+      "firstSeenAt": "2026-04-01T12:51:39+05:30",
+      "source": "history",
+      "baseline": {
+        "resourceLockedFrom": "2026-03-23",
+        "resourceLockedTill": "2026-07-31",
+        "internalTarget": "2026-06-19",
+        "customerTarget": "2026-06-30"
+      },
+      "baselineAt": {
+        "resourceLockedFrom": "2026-04-01T12:51:39+05:30",
+        "resourceLockedTill": "2026-04-01T12:51:39+05:30",
+        "internalTarget": "2026-04-01T12:51:39+05:30",
+        "customerTarget": "2026-04-01T12:51:39+05:30"
+      },
+      "changes": [
+        {
+          "at": "2026-04-01T16:34:13+05:30",
+          "field": "resourceLockedFrom",
+          "from": "2026-03-23",
+          "to": "2026-03-30"
+        },
+        {
+          "at": "2026-04-01T16:34:13+05:30",
+          "field": "internalTarget",
+          "from": "2026-06-19",
+          "to": "2026-06-10"
+        },
+        {
+          "at": "2026-04-01T16:34:13+05:30",
+          "field": "customerTarget",
+          "from": "2026-06-30",
+          "to": "2026-06-25"
+        },
+        {
+          "at": "2026-04-01T16:36:06+05:30",
+          "field": "resourceLockedTill",
+          "from": "2026-07-31",
+          "to": "2026-08-14"
+        },
+        {
+          "at": "2026-04-01T16:36:06+05:30",
+          "field": "internalTarget",
+          "from": "2026-06-10",
+          "to": "2026-07-20"
+        },
+        {
+          "at": "2026-04-01T16:36:06+05:30",
+          "field": "customerTarget",
+          "from": "2026-06-25",
+          "to": "2026-07-29"
+        },
+        {
+          "at": "2026-05-22T18:35:40+05:30",
+          "field": "resourceLockedFrom",
+          "from": "2026-03-30",
+          "to": "2026-03-02"
+        },
+        {
+          "at": "2026-05-22T18:35:40+05:30",
+          "field": "resourceLockedTill",
+          "from": "2026-08-14",
+          "to": "2026-08-31"
+        },
+        {
+          "at": "2026-05-22T18:35:40+05:30",
+          "field": "internalTarget",
+          "from": "2026-07-20",
+          "to": "2026-07-21"
+        },
+        {
+          "at": "2026-05-22T18:35:40+05:30",
+          "field": "customerTarget",
+          "from": "2026-07-29",
+          "to": "2026-08-11"
+        },
+        {
+          "at": "2026-08-25T12:38:57+05:30",
+          "field": "resourceLockedFrom",
+          "from": "2026-03-02",
+          "to": "2026-05-04"
+        },
+        {
+          "at": "2026-08-25T12:38:57+05:30",
+          "field": "internalTarget",
+          "from": "2026-07-21",
+          "to": "2026-08-31"
+        },
+        {
+          "at": "2026-08-25T12:38:57+05:30",
+          "field": "customerTarget",
+          "from": "2026-08-11",
+          "to": "2026-09-15"
+        },
+        {
+          "at": "2026-08-28T12:42:32+05:30",
+          "field": "resourceLockedTill",
+          "from": "2026-08-31",
+          "to": "2026-10-31"
+        },
+        {
+          "at": "2026-08-28T12:42:32+05:30",
+          "field": "internalTarget",
+          "from": "2026-08-31",
+          "to": "2026-09-18"
+        },
+        {
+          "at": "2026-08-28T12:42:32+05:30",
+          "field": "customerTarget",
+          "from": "2026-09-15",
+          "to": "2026-09-29"
+        },
+        {
+          "at": "2026-10-21T15:39:19+05:30",
+          "field": "resourceLockedTill",
+          "from": "2026-10-31",
+          "to": "2026-11-30"
+        },
+        {
+          "at": "2026-10-21T15:39:36+05:30",
+          "field": "internalTarget",
+          "from": "2026-09-18",
+          "to": "2026-11-23"
+        },
+        {
+          "at": "2026-10-21T15:39:36+05:30",
+          "field": "customerTarget",
+          "from": "2026-09-29",
+          "to": "2026-11-25"
+        },
+        {
+          "at": "2026-11-26T12:03:32+05:30",
+          "field": "resourceLockedTill",
+          "from": "2026-11-30",
+          "to": "2026-12-31"
+        },
+        {
+          "at": "2026-11-26T12:03:32+05:30",
+          "field": "internalTarget",
+          "from": "2026-11-23",
+          "to": "2026-12-28"
+        },
+        {
+          "at": "2026-11-26T12:03:32+05:30",
+          "field": "customerTarget",
+          "from": "2026-11-25",
+          "to": "2026-12-31"
+        }
+      ]
+    },
+    "3A-DK2-25143": {
+      "projectName": "3A-DK2-25143_STEP 4-Leak Testing Machine",
+      "firstSeenAt": "2026-04-01T12:53:41+05:30",
+      "source": "history",
+      "baseline": {
+        "resourceLockedFrom": "2026-03-24",
+        "resourceLockedTill": "2026-06-30",
+        "internalTarget": "2026-06-10",
+        "customerTarget": "2026-06-30"
+      },
+      "baselineAt": {
+        "resourceLockedFrom": "2026-04-01T12:53:41+05:30",
+        "resourceLockedTill": "2026-04-01T12:53:41+05:30",
+        "internalTarget": "2026-04-01T12:53:41+05:30",
+        "customerTarget": "2026-04-01T12:53:41+05:30"
+      },
+      "changes": [
+        {
+          "at": "2026-04-01T16:06:17+05:30",
+          "field": "resourceLockedFrom",
+          "from": "2026-03-24",
+          "to": "2026-03-23"
+        },
+        {
+          "at": "2026-04-01T16:06:17+05:30",
+          "field": "internalTarget",
+          "from": "2026-06-10",
+          "to": "2026-06-09"
+        },
+        {
+          "at": "2026-04-01T16:06:17+05:30",
+          "field": "customerTarget",
+          "from": "2026-06-30",
+          "to": "2026-06-29"
+        },
+        {
+          "at": "2026-04-01T16:35:26+05:30",
+          "field": "resourceLockedTill",
+          "from": "2026-06-30",
+          "to": "2026-08-08"
+        },
+        {
+          "at": "2026-04-01T16:35:26+05:30",
+          "field": "internalTarget",
+          "from": "2026-06-09",
+          "to": "2026-07-30"
+        },
+        {
+          "at": "2026-04-01T16:35:26+05:30",
+          "field": "customerTarget",
+          "from": "2026-06-29",
+          "to": "2026-08-05"
+        },
+        {
+          "at": "2026-08-12T09:58:16+05:30",
+          "field": "resourceLockedTill",
+          "from": "2026-08-08",
+          "to": "2026-09-30"
+        },
+        {
+          "at": "2026-08-12T09:58:16+05:30",
+          "field": "internalTarget",
+          "from": "2026-07-30",
+          "to": "2026-08-31"
+        },
+        {
+          "at": "2026-08-12T09:58:16+05:30",
+          "field": "customerTarget",
+          "from": "2026-08-05",
+          "to": "2026-09-15"
+        },
+        {
+          "at": "2026-08-28T12:41:33+05:30",
+          "field": "resourceLockedTill",
+          "from": "2026-09-30",
+          "to": "2026-10-31"
+        },
+        {
+          "at": "2026-08-28T12:41:33+05:30",
+          "field": "customerTarget",
+          "from": "2026-09-15",
+          "to": "2026-10-02"
+        },
+        {
+          "at": "2026-08-28T12:41:44+05:30",
+          "field": "internalTarget",
+          "from": "2026-08-31",
+          "to": "2026-09-30"
+        },
+        {
+          "at": "2026-08-28T12:42:03+05:30",
+          "field": "resourceLockedFrom",
+          "from": "2026-03-23",
+          "to": "2026-08-03"
+        },
+        {
+          "at": "2026-10-21T15:40:20+05:30",
+          "field": "internalTarget",
+          "from": "2026-09-30",
+          "to": "2026-10-26"
+        },
+        {
+          "at": "2026-10-21T15:40:20+05:30",
+          "field": "customerTarget",
+          "from": "2026-10-02",
+          "to": "2026-10-29"
+        },
+        {
+          "at": "2026-11-03T10:00:40+05:30",
+          "field": "resourceLockedTill",
+          "from": "2026-10-31",
+          "to": "2026-11-30"
+        },
+        {
+          "at": "2026-11-03T10:00:40+05:30",
+          "field": "customerTarget",
+          "from": "2026-10-29",
+          "to": "2026-11-30"
+        },
+        {
+          "at": "2026-11-27T12:53:14+05:30",
+          "field": "resourceLockedTill",
+          "from": "2026-11-30",
+          "to": "2026-12-30"
+        },
+        {
+          "at": "2026-11-27T12:53:14+05:30",
+          "field": "internalTarget",
+          "from": "2026-10-26",
+          "to": "2026-12-28"
+        },
+        {
+          "at": "2026-11-27T12:53:14+05:30",
+          "field": "customerTarget",
+          "from": "2026-11-30",
+          "to": "2026-12-30"
+        }
+      ]
+    },
+    "3A-VA1-26035": {
+      "projectName": "3A-VA1-26035-Varroc-Stator Housing Shrink Fitting",
+      "firstSeenAt": "2026-04-01T14:49:11+05:30",
+      "source": "history",
+      "baseline": {
+        "resourceLockedFrom": "2026-04-02",
+        "resourceLockedTill": "2026-06-30",
+        "internalTarget": "2026-05-31",
+        "customerTarget": "2026-05-28"
+      },
+      "baselineAt": {
+        "resourceLockedFrom": "2026-04-01T14:49:11+05:30",
+        "resourceLockedTill": "2026-04-01T14:49:11+05:30",
+        "internalTarget": "2026-04-01T14:49:11+05:30",
+        "customerTarget": "2026-04-01T14:49:11+05:30"
+      },
+      "changes": [
+        {
+          "at": "2026-04-01T16:30:02+05:30",
+          "field": "resourceLockedFrom",
+          "from": "2026-04-02",
+          "to": "2026-03-30"
+        },
+        {
+          "at": "2026-04-01T16:30:02+05:30",
+          "field": "internalTarget",
+          "from": "2026-05-31",
+          "to": "2026-05-20"
+        },
+        {
+          "at": "2026-04-01T16:30:02+05:30",
+          "field": "customerTarget",
+          "from": "2026-05-28",
+          "to": "2026-06-10"
+        },
+        {
+          "at": "2026-04-24T13:25:51+05:30",
+          "field": "resourceLockedFrom",
+          "from": "2026-03-30",
+          "to": "2026-05-01"
+        },
+        {
+          "at": "2026-04-24T13:25:51+05:30",
+          "field": "resourceLockedTill",
+          "from": "2026-06-30",
+          "to": "2026-07-31"
+        },
+        {
+          "at": "2026-04-24T13:25:51+05:30",
+          "field": "internalTarget",
+          "from": "2026-05-20",
+          "to": "2026-06-17"
+        },
+        {
+          "at": "2026-04-24T13:25:51+05:30",
+          "field": "customerTarget",
+          "from": "2026-06-10",
+          "to": "2026-06-26"
+        }
+      ]
+    },
+    "3A-GB1-26007": {
+      "projectName": "3A-GB1-26007_GE_Pressure Tester",
+      "firstSeenAt": "2026-04-01T16:05:54+05:30",
+      "source": "history",
+      "baseline": {
+        "resourceLockedFrom": "2026-03-30",
+        "resourceLockedTill": "2026-05-20",
+        "internalTarget": "2026-05-06",
+        "customerTarget": "2026-05-11"
+      },
+      "baselineAt": {
+        "resourceLockedFrom": "2026-04-01T16:05:54+05:30",
+        "resourceLockedTill": "2026-04-01T16:05:54+05:30",
+        "internalTarget": "2026-04-01T16:05:54+05:30",
+        "customerTarget": "2026-04-01T16:05:54+05:30"
+      },
+      "changes": [
+        {
+          "at": "2026-04-28T13:01:18+05:30",
+          "field": "resourceLockedTill",
+          "from": "2026-05-20",
+          "to": "2026-05-31"
+        },
+        {
+          "at": "2026-08-25T12:49:48+05:30",
+          "field": "resourceLockedFrom",
+          "from": "2026-03-30",
+          "to": "2026-08-25"
+        },
+        {
+          "at": "2026-08-25T12:49:48+05:30",
+          "field": "resourceLockedTill",
+          "from": "2026-05-31",
+          "to": "2026-09-30"
+        },
+        {
+          "at": "2026-08-25T12:49:48+05:30",
+          "field": "internalTarget",
+          "from": "2026-05-06",
+          "to": "2026-09-15"
+        },
+        {
+          "at": "2026-08-25T12:49:48+05:30",
+          "field": "customerTarget",
+          "from": "2026-05-11",
+          "to": "2026-09-14"
+        },
+        {
+          "at": "2026-10-05T22:26:37+05:30",
+          "field": "resourceLockedTill",
+          "from": "2026-09-30",
+          "to": "2026-10-09"
+        },
+        {
+          "at": "2026-10-05T22:26:37+05:30",
+          "field": "internalTarget",
+          "from": "2026-09-15",
+          "to": "2026-10-07"
+        },
+        {
+          "at": "2026-10-05T22:26:37+05:30",
+          "field": "customerTarget",
+          "from": "2026-09-14",
+          "to": "2026-10-08"
+        },
+        {
+          "at": "2026-10-21T15:41:30+05:30",
+          "field": "resourceLockedTill",
+          "from": "2026-10-09",
+          "to": "2026-10-30"
+        },
+        {
+          "at": "2026-10-21T15:41:30+05:30",
+          "field": "internalTarget",
+          "from": "2026-10-07",
+          "to": "2026-10-26"
+        },
+        {
+          "at": "2026-10-21T15:41:30+05:30",
+          "field": "customerTarget",
+          "from": "2026-10-08",
+          "to": "2026-10-28"
+        },
+        {
+          "at": "2026-10-30T16:40:29+05:30",
+          "field": "resourceLockedFrom",
+          "from": "2026-08-25",
+          "to": "2026-10-05"
+        },
+        {
+          "at": "2026-10-30T16:40:29+05:30",
+          "field": "resourceLockedTill",
+          "from": "2026-10-30",
+          "to": "2026-12-11"
+        },
+        {
+          "at": "2026-10-30T16:40:29+05:30",
+          "field": "internalTarget",
+          "from": "2026-10-26",
+          "to": "2026-12-07"
+        },
+        {
+          "at": "2026-10-30T16:40:29+05:30",
+          "field": "customerTarget",
+          "from": "2026-10-28",
+          "to": "2026-11-06"
+        },
+        {
+          "at": "2026-11-03T13:24:19+05:30",
+          "field": "customerTarget",
+          "from": "2026-11-06",
+          "to": "2026-11-30"
+        },
+        {
+          "at": "2026-11-27T12:53:33+05:30",
+          "field": "resourceLockedTill",
+          "from": "2026-12-11",
+          "to": "2026-12-12"
+        },
+        {
+          "at": "2026-11-27T12:53:33+05:30",
+          "field": "customerTarget",
+          "from": "2026-11-30",
+          "to": "2026-12-11"
+        }
+      ]
+    },
+    "3A-TC-26039": {
+      "projectName": "3A-TC-26039_Assy_Stn_for_46P_and_6P_Connector",
+      "firstSeenAt": "2026-04-07T13:07:11+05:30",
+      "source": "history",
+      "baseline": {
+        "resourceLockedFrom": "2026-04-08",
+        "resourceLockedTill": "2026-06-30",
+        "internalTarget": "2026-05-20",
+        "customerTarget": "2026-06-01"
+      },
+      "baselineAt": {
+        "resourceLockedFrom": "2026-04-07T13:07:11+05:30",
+        "resourceLockedTill": "2026-04-07T13:07:11+05:30",
+        "internalTarget": "2026-04-07T13:07:11+05:30",
+        "customerTarget": "2026-04-07T13:07:11+05:30"
+      },
+      "changes": [
+        {
+          "at": "2026-07-10T17:43:21+05:30",
+          "field": "resourceLockedTill",
+          "from": "2026-06-30",
+          "to": "2026-08-30"
+        },
+        {
+          "at": "2026-07-10T17:43:21+05:30",
+          "field": "internalTarget",
+          "from": "2026-05-20",
+          "to": "2026-07-25"
+        },
+        {
+          "at": "2026-07-10T17:43:21+05:30",
+          "field": "customerTarget",
+          "from": "2026-06-01",
+          "to": "2026-07-28"
+        },
+        {
+          "at": "2026-08-02T18:34:30+05:30",
+          "field": "internalTarget",
+          "from": "2026-07-25",
+          "to": "2026-08-11"
+        },
+        {
+          "at": "2026-08-02T18:34:30+05:30",
+          "field": "customerTarget",
+          "from": "2026-07-28",
+          "to": "2026-08-15"
+        },
+        {
+          "at": "2026-08-18T16:38:21+05:30",
+          "field": "resourceLockedTill",
+          "from": "2026-08-30",
+          "to": "2026-08-31"
+        },
+        {
+          "at": "2026-08-18T16:38:21+05:30",
+          "field": "internalTarget",
+          "from": "2026-08-11",
+          "to": "2026-08-18"
+        },
+        {
+          "at": "2026-08-18T16:38:21+05:30",
+          "field": "customerTarget",
+          "from": "2026-08-15",
+          "to": "2026-08-21"
+        },
+        {
+          "at": "2026-08-29T16:10:39+05:30",
+          "field": "resourceLockedTill",
+          "from": "2026-08-31",
+          "to": "2026-09-04"
+        },
+        {
+          "at": "2026-08-29T16:10:39+05:30",
+          "field": "customerTarget",
+          "from": "2026-08-21",
+          "to": "2026-08-29"
+        },
+        {
+          "at": "2026-09-01T13:01:13+05:30",
+          "field": "internalTarget",
+          "from": "2026-08-18",
+          "to": "2026-09-03"
+        },
+        {
+          "at": "2026-09-01T13:01:13+05:30",
+          "field": "customerTarget",
+          "from": "2026-08-29",
+          "to": "2026-09-03"
+        },
+        {
+          "at": "2026-09-04T09:56:28+05:30",
+          "field": "resourceLockedTill",
+          "from": "2026-09-04",
+          "to": "2026-09-11"
+        },
+        {
+          "at": "2026-09-04T09:56:28+05:30",
+          "field": "customerTarget",
+          "from": "2026-09-03",
+          "to": "2026-09-08"
+        },
+        {
+          "at": "2026-10-26T17:43:35+05:30",
+          "field": "resourceLockedTill",
+          "from": "2026-09-11",
+          "to": "2026-10-30"
+        },
+        {
+          "at": "2026-10-26T17:43:35+05:30",
+          "field": "internalTarget",
+          "from": "2026-09-03",
+          "to": "2026-10-27"
+        },
+        {
+          "at": "2026-10-26T17:43:35+05:30",
+          "field": "customerTarget",
+          "from": "2026-09-08",
+          "to": "2026-10-29"
+        },
+        {
+          "at": "2026-11-03T13:26:49+05:30",
+          "field": "resourceLockedTill",
+          "from": "2026-10-30",
+          "to": "2026-11-20"
+        },
+        {
+          "at": "2026-11-03T13:26:49+05:30",
+          "field": "internalTarget",
+          "from": "2026-10-27",
+          "to": "2026-11-16"
+        },
+        {
+          "at": "2026-11-03T13:26:49+05:30",
+          "field": "customerTarget",
+          "from": "2026-10-29",
+          "to": "2026-11-20"
+        },
+        {
+          "at": "2026-11-24T17:17:12+05:30",
+          "field": "resourceLockedTill",
+          "from": "2026-11-20",
+          "to": "2026-12-18"
+        },
+        {
+          "at": "2026-11-24T17:17:12+05:30",
+          "field": "internalTarget",
+          "from": "2026-11-16",
+          "to": "2026-12-14"
+        },
+        {
+          "at": "2026-11-24T17:17:12+05:30",
+          "field": "customerTarget",
+          "from": "2026-11-20",
+          "to": "2026-12-17"
+        }
+      ]
+    },
+    "3A-TC1-26039": {
+      "projectName": "3A-TC1-26039_TE_46P and 6P Assembly",
+      "firstSeenAt": "2026-04-08T09:59:01+05:30",
+      "source": "history",
+      "baseline": {
+        "resourceLockedFrom": "2026-04-07",
+        "resourceLockedTill": "2026-06-30",
+        "internalTarget": "2026-05-20",
+        "customerTarget": "2026-06-16"
+      },
+      "baselineAt": {
+        "resourceLockedFrom": "2026-04-08T09:59:01+05:30",
+        "resourceLockedTill": "2026-04-08T09:59:01+05:30",
+        "internalTarget": "2026-04-08T09:59:01+05:30",
+        "customerTarget": "2026-04-08T09:59:01+05:30"
+      },
+      "changes": [
+        {
+          "at": "2026-04-21T21:43:25+05:30",
+          "field": "resourceLockedFrom",
+          "from": "2026-04-07",
+          "to": "2026-04-16"
+        },
+        {
+          "at": "2026-04-21T21:43:25+05:30",
+          "field": "internalTarget",
+          "from": "2026-05-20",
+          "to": "2026-06-30"
+        },
+        {
+          "at": "2026-04-21T21:43:25+05:30",
+          "field": "customerTarget",
+          "from": "2026-06-16",
+          "to": "2026-06-30"
+        },
+        {
+          "at": "2026-12-09T10:25:42+05:30",
+          "field": "resourceLockedFrom",
+          "from": "2026-04-16",
+          "to": "2026-03-09"
+        },
+        {
+          "at": "2026-12-09T10:25:42+05:30",
+          "field": "resourceLockedTill",
+          "from": "2026-06-30",
+          "to": "2026-12-10"
+        },
+        {
+          "at": "2026-12-09T10:25:42+05:30",
+          "field": "internalTarget",
+          "from": "2026-06-30",
+          "to": "2026-12-08"
+        },
+        {
+          "at": "2026-12-09T10:25:42+05:30",
+          "field": "customerTarget",
+          "from": "2026-06-30",
+          "to": "2026-12-09"
+        }
+      ]
+    },
+    "3A-AD1-26046": {
+      "projectName": "3A-AD1-26046-ASAHI DENSO-Switch Endurance Testing Station",
+      "firstSeenAt": "2026-04-21T21:38:02+05:30",
+      "source": "history",
+      "baseline": {
+        "resourceLockedFrom": "2026-04-21",
+        "resourceLockedTill": "2026-06-30",
+        "internalTarget": "2026-05-28",
+        "customerTarget": "2026-05-31"
+      },
+      "baselineAt": {
+        "resourceLockedFrom": "2026-04-21T21:38:02+05:30",
+        "resourceLockedTill": "2026-04-21T21:38:02+05:30",
+        "internalTarget": "2026-04-21T21:38:02+05:30",
+        "customerTarget": "2026-04-21T21:38:02+05:30"
+      },
+      "changes": [
+        {
+          "at": "2026-06-17T10:53:27+05:30",
+          "field": "resourceLockedTill",
+          "from": "2026-06-30",
+          "to": "2026-07-30"
+        },
+        {
+          "at": "2026-06-17T10:53:27+05:30",
+          "field": "internalTarget",
+          "from": "2026-05-28",
+          "to": "2026-07-15"
+        },
+        {
+          "at": "2026-06-17T10:53:27+05:30",
+          "field": "customerTarget",
+          "from": "2026-05-31",
+          "to": "2026-07-28"
+        },
+        {
+          "at": "2026-06-18T09:57:56+05:30",
+          "field": "resourceLockedFrom",
+          "from": "2026-04-21",
+          "to": "2026-06-16"
+        },
+        {
+          "at": "2026-08-03T11:37:38+05:30",
+          "field": "resourceLockedFrom",
+          "from": "2026-06-16",
+          "to": "2026-07-20"
+        },
+        {
+          "at": "2026-08-03T11:37:38+05:30",
+          "field": "resourceLockedTill",
+          "from": "2026-07-30",
+          "to": "2026-08-14"
+        },
+        {
+          "at": "2026-08-03T11:37:38+05:30",
+          "field": "internalTarget",
+          "from": "2026-07-15",
+          "to": "2026-08-06"
+        },
+        {
+          "at": "2026-08-03T11:37:38+05:30",
+          "field": "customerTarget",
+          "from": "2026-07-28",
+          "to": "2026-07-31"
+        },
+        {
+          "at": "2026-09-01T12:37:30+05:30",
+          "field": "resourceLockedTill",
+          "from": "2026-08-14",
+          "to": "2026-09-02"
+        },
+        {
+          "at": "2026-09-02T10:55:59+05:30",
+          "field": "resourceLockedTill",
+          "from": "2026-09-02",
+          "to": "2026-09-11"
+        }
+      ]
+    },
+    "3A-VA1-26001": {
+      "projectName": "3A-VA1-26001-LN2 Shrink fitting & Stator housing assembly new variant addition - AE110E",
+      "firstSeenAt": "2026-04-24T13:24:35+05:30",
+      "source": "history",
+      "baseline": {
+        "resourceLockedFrom": "2026-04-09",
+        "resourceLockedTill": "2026-07-30",
+        "internalTarget": "2026-06-10",
+        "customerTarget": "2026-06-30"
+      },
+      "baselineAt": {
+        "resourceLockedFrom": "2026-04-24T13:24:35+05:30",
+        "resourceLockedTill": "2026-04-24T13:24:35+05:30",
+        "internalTarget": "2026-04-24T13:24:35+05:30",
+        "customerTarget": "2026-04-24T13:24:35+05:30"
+      },
+      "changes": []
+    },
+    "3A-S03-25066": {
+      "projectName": "3A-S03-25066 - D8 Press-in Blind Hole Receptacle - Auto Assembly - SouthCo",
+      "firstSeenAt": "2026-04-28T13:02:05+05:30",
+      "source": "history",
+      "baseline": {
+        "resourceLockedFrom": "2025-11-01",
+        "resourceLockedTill": "2026-04-30",
+        "internalTarget": "2026-04-29",
+        "customerTarget": "2026-04-30"
+      },
+      "baselineAt": {
+        "resourceLockedFrom": "2026-04-28T13:02:05+05:30",
+        "resourceLockedTill": "2026-04-28T13:02:05+05:30",
+        "internalTarget": "2026-04-28T13:02:05+05:30",
+        "customerTarget": "2026-04-28T13:02:05+05:30"
+      },
+      "changes": [
+        {
+          "at": "2026-08-18T16:39:46+05:30",
+          "field": "resourceLockedTill",
+          "from": "2026-04-30",
+          "to": "2026-09-30"
+        },
+        {
+          "at": "2026-08-18T16:39:46+05:30",
+          "field": "internalTarget",
+          "from": "2026-04-29",
+          "to": "2026-08-28"
+        },
+        {
+          "at": "2026-08-18T16:39:46+05:30",
+          "field": "customerTarget",
+          "from": "2026-04-30",
+          "to": "2026-08-31"
+        },
+        {
+          "at": "2026-10-06T10:48:30+05:30",
+          "field": "resourceLockedTill",
+          "from": "2026-09-30",
+          "to": "2026-10-16"
+        },
+        {
+          "at": "2026-10-06T10:48:30+05:30",
+          "field": "internalTarget",
+          "from": "2026-08-28",
+          "to": "2026-10-12"
+        },
+        {
+          "at": "2026-10-06T10:48:30+05:30",
+          "field": "customerTarget",
+          "from": "2026-08-31",
+          "to": "2026-10-14"
+        },
+        {
+          "at": "2026-10-26T17:44:10+05:30",
+          "field": "internalTarget",
+          "from": "2026-10-12",
+          "to": "2026-10-27"
+        },
+        {
+          "at": "2026-10-26T17:44:10+05:30",
+          "field": "customerTarget",
+          "from": "2026-10-14",
+          "to": "2026-10-30"
+        },
+        {
+          "at": "2026-11-03T13:26:03+05:30",
+          "field": "resourceLockedTill",
+          "from": "2026-10-16",
+          "to": "2026-11-30"
+        },
+        {
+          "at": "2026-11-03T13:26:03+05:30",
+          "field": "internalTarget",
+          "from": "2026-10-27",
+          "to": "2026-11-22"
+        },
+        {
+          "at": "2026-11-03T13:26:03+05:30",
+          "field": "customerTarget",
+          "from": "2026-10-30",
+          "to": "2026-11-27"
+        },
+        {
+          "at": "2026-11-24T17:14:21+05:30",
+          "field": "resourceLockedTill",
+          "from": "2026-11-30",
+          "to": "2026-12-18"
+        },
+        {
+          "at": "2026-11-24T17:14:21+05:30",
+          "field": "internalTarget",
+          "from": "2026-11-22",
+          "to": "2026-12-07"
+        },
+        {
+          "at": "2026-11-24T17:14:21+05:30",
+          "field": "customerTarget",
+          "from": "2026-11-27",
+          "to": "2026-12-11"
+        }
+      ]
+    },
+    "3A-IS1-26051": {
+      "projectName": "3A-IS1-26051 Final Line Filling Equipment Interlinking with Conveyor.",
+      "firstSeenAt": "2026-05-04T20:54:23+05:30",
+      "source": "history",
+      "baseline": {
+        "resourceLockedFrom": "2026-05-01",
+        "resourceLockedTill": "2026-05-31",
+        "internalTarget": "2026-05-23",
+        "customerTarget": "2026-05-23"
+      },
+      "baselineAt": {
+        "resourceLockedFrom": "2026-05-04T20:54:23+05:30",
+        "resourceLockedTill": "2026-05-04T20:54:23+05:30",
+        "internalTarget": "2026-05-04T20:54:23+05:30",
+        "customerTarget": "2026-05-04T20:54:23+05:30"
+      },
+      "changes": [
+        {
+          "at": "2026-05-07T17:10:48+05:30",
+          "field": "internalTarget",
+          "from": "2026-05-23",
+          "to": "2026-05-25"
+        },
+        {
+          "at": "2026-05-07T17:10:48+05:30",
+          "field": "customerTarget",
+          "from": "2026-05-23",
+          "to": "2026-05-28"
+        },
+        {
+          "at": "2026-05-08T19:01:15+05:30",
+          "field": "internalTarget",
+          "from": "2026-05-25",
+          "to": "2026-05-23"
+        },
+        {
+          "at": "2026-05-08T19:01:15+05:30",
+          "field": "customerTarget",
+          "from": "2026-05-28",
+          "to": "2026-05-23"
+        },
+        {
+          "at": "2026-05-27T11:51:20+05:30",
+          "field": "resourceLockedFrom",
+          "from": "2026-05-01",
+          "to": "2026-05-18"
+        },
+        {
+          "at": "2026-05-27T11:51:20+05:30",
+          "field": "resourceLockedTill",
+          "from": "2026-05-31",
+          "to": "2026-06-29"
+        },
+        {
+          "at": "2026-05-27T11:51:20+05:30",
+          "field": "internalTarget",
+          "from": "2026-05-23",
+          "to": "2026-06-19"
+        },
+        {
+          "at": "2026-05-27T11:51:20+05:30",
+          "field": "customerTarget",
+          "from": "2026-05-23",
+          "to": "2026-06-30"
+        },
+        {
+          "at": "2026-07-10T17:44:58+05:30",
+          "field": "resourceLockedFrom",
+          "from": "2026-05-18",
+          "to": "2026-06-01"
+        },
+        {
+          "at": "2026-07-10T17:44:58+05:30",
+          "field": "resourceLockedTill",
+          "from": "2026-06-29",
+          "to": "2026-06-30"
+        },
+        {
+          "at": "2026-07-10T17:44:58+05:30",
+          "field": "internalTarget",
+          "from": "2026-06-19",
+          "to": "2026-06-28"
+        }
+      ]
+    },
+    "3A-AV1-25120": {
+      "projectName": "3A-AV1-25120-Eddy Current Testing Equipment",
+      "firstSeenAt": "2026-05-07T16:58:26+05:30",
+      "source": "history",
+      "baseline": {
+        "resourceLockedFrom": "2026-05-01",
+        "resourceLockedTill": "2026-08-30",
+        "internalTarget": "2026-06-15",
+        "customerTarget": "2026-06-28"
+      },
+      "baselineAt": {
+        "resourceLockedFrom": "2026-05-07T16:58:26+05:30",
+        "resourceLockedTill": "2026-05-07T16:58:26+05:30",
+        "internalTarget": "2026-05-07T16:58:26+05:30",
+        "customerTarget": "2026-05-07T16:58:26+05:30"
+      },
+      "changes": [
+        {
+          "at": "2026-06-17T10:52:12+05:30",
+          "field": "internalTarget",
+          "from": "2026-06-15",
+          "to": "2026-07-15"
+        },
+        {
+          "at": "2026-06-17T10:52:12+05:30",
+          "field": "customerTarget",
+          "from": "2026-06-28",
+          "to": "2026-07-28"
+        },
+        {
+          "at": "2026-06-17T10:52:36+05:30",
+          "field": "resourceLockedTill",
+          "from": "2026-08-30",
+          "to": "2026-07-30"
+        },
+        {
+          "at": "2026-07-16T11:04:20+05:30",
+          "field": "resourceLockedFrom",
+          "from": "2026-05-01",
+          "to": "2026-05-13"
+        },
+        {
+          "at": "2026-07-16T11:04:20+05:30",
+          "field": "resourceLockedTill",
+          "from": "2026-07-30",
+          "to": "2026-07-31"
+        },
+        {
+          "at": "2026-07-16T11:04:20+05:30",
+          "field": "internalTarget",
+          "from": "2026-07-15",
+          "to": "2026-07-21"
+        },
+        {
+          "at": "2026-08-04T05:56:58+05:30",
+          "field": "internalTarget",
+          "from": "2026-07-21",
+          "to": "2026-08-08"
+        },
+        {
+          "at": "2026-08-04T05:56:58+05:30",
+          "field": "customerTarget",
+          "from": "2026-07-28",
+          "to": "2026-08-10"
+        },
+        {
+          "at": "2026-08-24T13:27:20+05:30",
+          "field": "resourceLockedFrom",
+          "from": "2026-05-13",
+          "to": "2026-07-01"
+        },
+        {
+          "at": "2026-08-24T13:27:20+05:30",
+          "field": "resourceLockedTill",
+          "from": "2026-07-31",
+          "to": "2026-08-22"
+        },
+        {
+          "at": "2026-08-24T13:27:20+05:30",
+          "field": "internalTarget",
+          "from": "2026-08-08",
+          "to": "2026-08-18"
+        },
+        {
+          "at": "2026-08-24T13:27:20+05:30",
+          "field": "customerTarget",
+          "from": "2026-08-10",
+          "to": "2026-08-21"
+        },
+        {
+          "at": "2026-08-24T16:29:39+05:30",
+          "field": "resourceLockedFrom",
+          "from": "2026-07-01",
+          "to": "2026-08-01"
+        },
+        {
+          "at": "2026-08-24T16:39:52+05:30",
+          "field": "resourceLockedFrom",
+          "from": "2026-08-01",
+          "to": "2026-08-19"
+        },
+        {
+          "at": "2026-08-24T16:39:52+05:30",
+          "field": "internalTarget",
+          "from": "2026-08-18",
+          "to": "2026-08-19"
+        },
+        {
+          "at": "2026-08-24T16:42:05+05:30",
+          "field": "resourceLockedFrom",
+          "from": "2026-08-19",
+          "to": "2026-08-10"
+        }
+      ]
+    },
+    "3A-IE1-26042": {
+      "projectName": "3A-IE1-26042 & 3A-IE1-26043 -INDIC-Wave Soldering Machine Conveyor Assembly -Misumi & Bosch",
+      "firstSeenAt": "2026-05-12T10:44:26+05:30",
+      "source": "history",
+      "baseline": {
+        "resourceLockedFrom": "2026-05-01",
+        "resourceLockedTill": "2026-07-31",
+        "internalTarget": "2026-06-30",
+        "customerTarget": "2026-07-02"
+      },
+      "baselineAt": {
+        "resourceLockedFrom": "2026-05-12T10:44:26+05:30",
+        "resourceLockedTill": "2026-05-12T10:44:26+05:30",
+        "internalTarget": "2026-05-12T10:44:26+05:30",
+        "customerTarget": "2026-05-12T10:44:26+05:30"
+      },
+      "changes": []
+    },
+    "3A-CC1-26040": {
+      "projectName": "[3A-CC1-26040] Classified Cycling-7SP HUB ASSEMBLY & EO",
+      "firstSeenAt": "2026-05-27T11:50:16+05:30",
+      "source": "history",
+      "baseline": {
+        "resourceLockedFrom": "2026-05-26",
+        "resourceLockedTill": "2026-07-31",
+        "internalTarget": "2026-06-30",
+        "customerTarget": "2026-06-26"
+      },
+      "baselineAt": {
+        "resourceLockedFrom": "2026-05-27T11:50:16+05:30",
+        "resourceLockedTill": "2026-05-27T11:50:16+05:30",
+        "internalTarget": "2026-05-27T11:50:16+05:30",
+        "customerTarget": "2026-05-27T11:50:16+05:30"
+      },
+      "changes": [
+        {
+          "at": "2026-08-03T11:35:56+05:30",
+          "field": "resourceLockedTill",
+          "from": "2026-07-31",
+          "to": "2026-09-30"
+        },
+        {
+          "at": "2026-08-03T11:35:56+05:30",
+          "field": "internalTarget",
+          "from": "2026-06-30",
+          "to": "2026-09-23"
+        },
+        {
+          "at": "2026-08-03T11:35:56+05:30",
+          "field": "customerTarget",
+          "from": "2026-06-26",
+          "to": "2026-09-26"
+        },
+        {
+          "at": "2026-08-18T10:59:06+05:30",
+          "field": "resourceLockedFrom",
+          "from": "2026-05-26",
+          "to": "2026-08-03"
+        },
+        {
+          "at": "2026-09-21T12:15:43+05:30",
+          "field": "resourceLockedTill",
+          "from": "2026-09-30",
+          "to": "2026-10-30"
+        },
+        {
+          "at": "2026-09-21T12:15:43+05:30",
+          "field": "internalTarget",
+          "from": "2026-09-23",
+          "to": "2026-09-30"
+        },
+        {
+          "at": "2026-09-21T12:15:43+05:30",
+          "field": "customerTarget",
+          "from": "2026-09-26",
+          "to": "2026-10-08"
+        },
+        {
+          "at": "2026-10-14T13:54:37+05:30",
+          "field": "resourceLockedFrom",
+          "from": "2026-08-03",
+          "to": "2026-09-08"
+        },
+        {
+          "at": "2026-10-14T13:54:37+05:30",
+          "field": "resourceLockedTill",
+          "from": "2026-10-30",
+          "to": "2026-11-30"
+        },
+        {
+          "at": "2026-10-14T13:54:37+05:30",
+          "field": "internalTarget",
+          "from": "2026-09-30",
+          "to": "2026-10-28"
+        },
+        {
+          "at": "2026-10-14T13:54:37+05:30",
+          "field": "customerTarget",
+          "from": "2026-10-08",
+          "to": "2026-10-30"
+        },
+        {
+          "at": "2026-10-26T17:47:10+05:30",
+          "field": "internalTarget",
+          "from": "2026-10-28",
+          "to": "2026-11-16"
+        },
+        {
+          "at": "2026-10-26T17:47:10+05:30",
+          "field": "customerTarget",
+          "from": "2026-10-30",
+          "to": "2026-11-20"
+        },
+        {
+          "at": "2026-11-18T10:22:30+05:30",
+          "field": "internalTarget",
+          "from": "2026-11-16",
+          "to": "2026-11-19"
+        },
+        {
+          "at": "2026-11-24T17:10:22+05:30",
+          "field": "resourceLockedFrom",
+          "from": "2026-09-08",
+          "to": "2026-11-16"
+        },
+        {
+          "at": "2026-11-24T17:10:22+05:30",
+          "field": "internalTarget",
+          "from": "2026-11-19",
+          "to": "2026-11-25"
+        },
+        {
+          "at": "2026-11-24T17:10:22+05:30",
+          "field": "customerTarget",
+          "from": "2026-11-20",
+          "to": "2026-11-27"
+        },
+        {
+          "at": "2026-11-24T17:18:13+05:30",
+          "field": "internalTarget",
+          "from": "2026-11-25",
+          "to": "2026-11-27"
+        },
+        {
+          "at": "2026-11-24T17:18:13+05:30",
+          "field": "customerTarget",
+          "from": "2026-11-27",
+          "to": "2026-11-30"
+        },
+        {
+          "at": "2026-11-27T12:55:28+05:30",
+          "field": "resourceLockedTill",
+          "from": "2026-11-30",
+          "to": "2026-12-18"
+        },
+        {
+          "at": "2026-11-27T12:55:28+05:30",
+          "field": "internalTarget",
+          "from": "2026-11-27",
+          "to": "2026-12-14"
+        },
+        {
+          "at": "2026-11-27T12:55:28+05:30",
+          "field": "customerTarget",
+          "from": "2026-11-30",
+          "to": "2026-12-18"
+        },
+        {
+          "at": "2026-12-01T09:54:12+05:30",
+          "field": "resourceLockedTill",
+          "from": "2026-12-18",
+          "to": "2026-12-12"
+        },
+        {
+          "at": "2026-12-01T09:54:12+05:30",
+          "field": "internalTarget",
+          "from": "2026-12-14",
+          "to": "2026-12-07"
+        },
+        {
+          "at": "2026-12-01T09:54:12+05:30",
+          "field": "customerTarget",
+          "from": "2026-12-18",
+          "to": "2026-12-10"
+        },
+        {
+          "at": "2026-12-20T10:13:52+05:30",
+          "field": "resourceLockedTill",
+          "from": "2026-12-12",
+          "to": "2026-12-25"
+        },
+        {
+          "at": "2026-12-20T10:13:52+05:30",
+          "field": "internalTarget",
+          "from": "2026-12-07",
+          "to": "2026-12-21"
+        },
+        {
+          "at": "2026-12-20T10:13:52+05:30",
+          "field": "customerTarget",
+          "from": "2026-12-10",
+          "to": "2026-12-24"
+        }
+      ]
+    },
+    "3A-SO1-25025": {
+      "projectName": "3A-SO1-25025_Bailer_Assembly",
+      "firstSeenAt": "2026-06-30T13:32:41+05:30",
+      "source": "history",
+      "baseline": {
+        "resourceLockedFrom": "2025-06-04",
+        "resourceLockedTill": "2026-07-31",
+        "internalTarget": "2026-07-17",
+        "customerTarget": "2026-07-20"
+      },
+      "baselineAt": {
+        "resourceLockedFrom": "2026-06-30T13:32:41+05:30",
+        "resourceLockedTill": "2026-06-30T13:32:41+05:30",
+        "internalTarget": "2026-06-30T13:32:41+05:30",
+        "customerTarget": "2026-06-30T13:32:41+05:30"
+      },
+      "changes": [
+        {
+          "at": "2026-08-18T17:02:55+05:30",
+          "field": "resourceLockedTill",
+          "from": "2026-07-31",
+          "to": "2026-08-31"
+        },
+        {
+          "at": "2026-08-18T17:02:55+05:30",
+          "field": "customerTarget",
+          "from": "2026-07-20",
+          "to": "2026-08-31"
+        },
+        {
+          "at": "2026-08-20T13:05:46+05:30",
+          "field": "resourceLockedFrom",
+          "from": "2025-06-04",
+          "to": "2025-08-04"
+        },
+        {
+          "at": "2026-08-20T13:05:46+05:30",
+          "field": "internalTarget",
+          "from": "2026-07-17",
+          "to": "2026-08-28"
+        },
+        {
+          "at": "2026-09-02T11:03:28+05:30",
+          "field": "resourceLockedTill",
+          "from": "2026-08-31",
+          "to": "2026-09-18"
+        },
+        {
+          "at": "2026-09-02T11:03:28+05:30",
+          "field": "customerTarget",
+          "from": "2026-08-31",
+          "to": "2026-09-10"
+        },
+        {
+          "at": "2026-11-04T09:38:48+05:30",
+          "field": "resourceLockedTill",
+          "from": "2026-09-18",
+          "to": "2026-11-30"
+        },
+        {
+          "at": "2026-11-04T09:38:48+05:30",
+          "field": "internalTarget",
+          "from": "2026-08-28",
+          "to": "2026-11-23"
+        },
+        {
+          "at": "2026-11-04T09:38:48+05:30",
+          "field": "customerTarget",
+          "from": "2026-09-10",
+          "to": "2026-11-27"
+        },
+        {
+          "at": "2026-11-27T12:54:24+05:30",
+          "field": "resourceLockedTill",
+          "from": "2026-11-30",
+          "to": "2026-12-30"
+        },
+        {
+          "at": "2026-11-27T12:54:24+05:30",
+          "field": "internalTarget",
+          "from": "2026-11-23",
+          "to": "2026-12-21"
+        },
+        {
+          "at": "2026-11-27T12:54:24+05:30",
+          "field": "customerTarget",
+          "from": "2026-11-27",
+          "to": "2026-12-24"
+        }
+      ]
+    },
+    "trumpfsheetbending": {
+      "projectName": "Trumpf Sheet Bending",
+      "firstSeenAt": "2026-07-27T16:49:17+05:30",
+      "source": "history",
+      "baseline": {
+        "resourceLockedFrom": "2026-07-27",
+        "resourceLockedTill": "2026-07-29",
+        "internalTarget": "2026-07-27",
+        "customerTarget": "2026-07-27"
+      },
+      "baselineAt": {
+        "resourceLockedFrom": "2026-07-27T16:49:17+05:30",
+        "resourceLockedTill": "2026-07-27T16:49:17+05:30",
+        "internalTarget": "2026-07-27T16:49:17+05:30",
+        "customerTarget": "2026-07-27T16:49:17+05:30"
+      },
+      "changes": []
+    },
+    "3A-JC2-26110": {
+      "projectName": "3A-JC2-26110-JCB India Limited-Drop Box Assembly Line",
+      "firstSeenAt": "2026-09-09T13:03:40+05:30",
+      "source": "history",
+      "baseline": {
+        "resourceLockedFrom": "2026-09-07",
+        "resourceLockedTill": "2026-11-30",
+        "internalTarget": "2026-10-20",
+        "customerTarget": "2026-10-23"
+      },
+      "baselineAt": {
+        "resourceLockedFrom": "2026-09-09T13:03:40+05:30",
+        "resourceLockedTill": "2026-09-09T13:03:40+05:30",
+        "internalTarget": "2026-09-09T13:03:40+05:30",
+        "customerTarget": "2026-09-09T13:03:40+05:30"
+      },
+      "changes": [
+        {
+          "at": "2026-10-26T17:45:03+05:30",
+          "field": "internalTarget",
+          "from": "2026-10-20",
+          "to": "2026-10-27"
+        },
+        {
+          "at": "2026-10-26T17:45:03+05:30",
+          "field": "customerTarget",
+          "from": "2026-10-23",
+          "to": "2026-10-29"
+        },
+        {
+          "at": "2026-11-03T13:25:31+05:30",
+          "field": "internalTarget",
+          "from": "2026-10-27",
+          "to": "2026-11-23"
+        },
+        {
+          "at": "2026-11-03T13:25:31+05:30",
+          "field": "customerTarget",
+          "from": "2026-10-29",
+          "to": "2026-11-27"
+        },
+        {
+          "at": "2026-11-27T12:53:50+05:30",
+          "field": "resourceLockedTill",
+          "from": "2026-11-30",
+          "to": "2026-12-30"
+        },
+        {
+          "at": "2026-11-27T12:53:50+05:30",
+          "field": "internalTarget",
+          "from": "2026-11-23",
+          "to": "2026-12-21"
+        },
+        {
+          "at": "2026-11-27T12:53:50+05:30",
+          "field": "customerTarget",
+          "from": "2026-11-27",
+          "to": "2026-12-25"
+        }
+      ]
+    },
+    "3A-CC1-26100": {
+      "projectName": "3A-CC1-26100 – Classified Cycling-Calibration Test Bench",
+      "firstSeenAt": "2026-09-16T10:06:25+05:30",
+      "source": "history",
+      "baseline": {
+        "resourceLockedFrom": "2026-09-11",
+        "resourceLockedTill": "2026-11-30",
+        "internalTarget": "2026-10-16",
+        "customerTarget": "2026-09-30"
+      },
+      "baselineAt": {
+        "resourceLockedFrom": "2026-09-16T10:06:25+05:30",
+        "resourceLockedTill": "2026-09-16T10:06:25+05:30",
+        "internalTarget": "2026-09-16T10:06:25+05:30",
+        "customerTarget": "2026-09-16T10:06:25+05:30"
+      },
+      "changes": [
+        {
+          "at": "2026-09-21T12:32:38+05:30",
+          "field": "customerTarget",
+          "from": "2026-09-30",
+          "to": "2026-10-28"
+        },
+        {
+          "at": "2026-11-03T13:22:34+05:30",
+          "field": "internalTarget",
+          "from": "2026-10-16",
+          "to": "2026-11-26"
+        },
+        {
+          "at": "2026-11-03T13:22:34+05:30",
+          "field": "customerTarget",
+          "from": "2026-10-28",
+          "to": "2026-11-30"
+        },
+        {
+          "at": "2026-11-27T12:55:07+05:30",
+          "field": "resourceLockedTill",
+          "from": "2026-11-30",
+          "to": "2026-12-31"
+        },
+        {
+          "at": "2026-11-27T12:55:07+05:30",
+          "field": "internalTarget",
+          "from": "2026-11-26",
+          "to": "2026-12-28"
+        },
+        {
+          "at": "2026-11-27T12:55:07+05:30",
+          "field": "customerTarget",
+          "from": "2026-11-30",
+          "to": "2026-12-30"
+        }
+      ]
+    },
+    "3A-RS1-26111": {
+      "projectName": "3A-RS1-26111 R-STAHL SHEET FOLLOWER PROJECT",
+      "firstSeenAt": "2026-09-21T12:20:13+05:30",
+      "source": "history",
+      "baseline": {
+        "resourceLockedFrom": "2026-09-21",
+        "resourceLockedTill": "2026-10-31",
+        "internalTarget": "2026-10-21",
+        "customerTarget": "2026-10-22"
+      },
+      "baselineAt": {
+        "resourceLockedFrom": "2026-09-21T12:20:13+05:30",
+        "resourceLockedTill": "2026-09-21T12:20:13+05:30",
+        "internalTarget": "2026-09-21T12:20:13+05:30",
+        "customerTarget": "2026-09-21T12:20:13+05:30"
+      },
+      "changes": []
+    },
+    "3A-GB1-25038": {
+      "projectName": "13) 3A-GB1-25038_(Type-1) Pressure Tester Machine for Ultrasound Probes",
+      "firstSeenAt": "2026-10-03T12:19:04+05:30",
+      "source": "history",
+      "baseline": {
+        "resourceLockedFrom": "2026-09-08",
+        "resourceLockedTill": "2026-10-16",
+        "internalTarget": "2026-10-07",
+        "customerTarget": "2026-10-09"
+      },
+      "baselineAt": {
+        "resourceLockedFrom": "2026-10-03T12:19:04+05:30",
+        "resourceLockedTill": "2026-10-03T12:19:04+05:30",
+        "internalTarget": "2026-10-03T12:19:04+05:30",
+        "customerTarget": "2026-10-03T12:19:04+05:30"
+      },
+      "changes": []
+    },
+    "3A-SL1-26070": {
+      "projectName": "3A-SL1-26070 - Summit Laemchabang-New Vacuum Cold Press Machine",
+      "firstSeenAt": "2026-11-10T11:48:24+05:30",
+      "source": "history",
+      "baseline": {
+        "resourceLockedFrom": "2026-11-06",
+        "resourceLockedTill": "2026-12-31",
+        "internalTarget": "2026-12-07",
+        "customerTarget": "2026-12-11"
+      },
+      "baselineAt": {
+        "resourceLockedFrom": "2026-11-10T11:48:24+05:30",
+        "resourceLockedTill": "2026-11-10T11:48:24+05:30",
+        "internalTarget": "2026-11-10T11:48:24+05:30",
+        "customerTarget": "2026-11-10T11:48:24+05:30"
+      },
+      "changes": []
+    },
+    "3A-JC2-26138": {
+      "projectName": "3A-JC2-26138- JCB INDIA LIMITED-3400011150_Front axle facility relayout",
+      "firstSeenAt": "2026-12-03T10:04:06+05:30",
+      "source": "history",
+      "baseline": {
+        "resourceLockedFrom": "2026-12-02",
+        "resourceLockedTill": "2027-01-31",
+        "internalTarget": "2027-01-26",
+        "customerTarget": "2027-01-29"
+      },
+      "baselineAt": {
+        "resourceLockedFrom": "2026-12-03T10:04:06+05:30",
+        "resourceLockedTill": "2026-12-03T10:04:06+05:30",
+        "internalTarget": "2026-12-03T10:04:06+05:30",
+        "customerTarget": "2026-12-03T10:04:06+05:30"
+      },
+      "changes": []
+    },
+    "3A-YI1-26117": {
+      "projectName": "3A-YI1-26117-Horizontal Twisting SPM",
+      "firstSeenAt": "2026-12-03T10:24:19+05:30",
+      "source": "history",
+      "baseline": {
+        "resourceLockedFrom": "2026-12-02",
+        "resourceLockedTill": "2027-01-31",
+        "internalTarget": "2027-01-26",
+        "customerTarget": "2027-01-29"
+      },
+      "baselineAt": {
+        "resourceLockedFrom": "2026-12-03T10:24:19+05:30",
+        "resourceLockedTill": "2026-12-03T10:24:19+05:30",
+        "internalTarget": "2026-12-03T10:24:19+05:30",
+        "customerTarget": "2026-12-03T10:24:19+05:30"
+      },
+      "changes": [
+        {
+          "at": "2026-12-09T16:33:59+05:30",
+          "field": "resourceLockedTill",
+          "from": "2027-01-31",
+          "to": "2027-02-28"
+        },
+        {
+          "at": "2026-12-09T16:33:59+05:30",
+          "field": "internalTarget",
+          "from": "2027-01-26",
+          "to": "2027-02-24"
+        },
+        {
+          "at": "2026-12-09T16:33:59+05:30",
+          "field": "customerTarget",
+          "from": "2027-01-29",
+          "to": "2027-02-26"
+        }
+      ]
+    },
+    "pipeshrinkagefittingmachine": {
+      "projectName": "Pipe shrinkage & Fitting machine",
+      "firstSeenAt": "2026-12-04T12:55:19+05:30",
+      "source": "history",
+      "baseline": {
+        "resourceLockedFrom": "2026-12-02",
+        "resourceLockedTill": "2027-02-28",
+        "internalTarget": "2027-02-15",
+        "customerTarget": "2027-02-18"
+      },
+      "baselineAt": {
+        "resourceLockedFrom": "2026-12-04T12:55:19+05:30",
+        "resourceLockedTill": "2026-12-04T12:55:19+05:30",
+        "internalTarget": "2026-12-04T12:55:19+05:30",
+        "customerTarget": "2026-12-04T12:55:19+05:30"
+      },
+      "changes": [
+        {
+          "at": "2026-12-07T10:48:16+05:30",
+          "field": "resourceLockedFrom",
+          "from": "2026-12-02",
+          "to": "2026-12-07"
+        },
+        {
+          "at": "2026-12-07T10:48:16+05:30",
+          "field": "internalTarget",
+          "from": "2027-02-15",
+          "to": "2027-02-22"
+        },
+        {
+          "at": "2026-12-07T10:48:16+05:30",
+          "field": "customerTarget",
+          "from": "2027-02-18",
+          "to": "2027-02-25"
+        }
+      ]
+    },
+    "tackweldingmachine": {
+      "projectName": "Tack Welding Machine",
+      "firstSeenAt": "2026-12-04T12:56:16+05:30",
+      "source": "history",
+      "baseline": {
+        "resourceLockedFrom": "2026-12-03",
+        "resourceLockedTill": "2027-02-28",
+        "internalTarget": "2027-02-22",
+        "customerTarget": "2027-02-25"
+      },
+      "baselineAt": {
+        "resourceLockedFrom": "2026-12-04T12:56:16+05:30",
+        "resourceLockedTill": "2026-12-04T12:56:16+05:30",
+        "internalTarget": "2026-12-04T12:56:16+05:30",
+        "customerTarget": "2026-12-04T12:56:16+05:30"
+      },
+      "changes": [
+        {
+          "at": "2026-12-07T10:49:37+05:30",
+          "field": "resourceLockedFrom",
+          "from": "2026-12-03",
+          "to": "2026-12-07"
+        }
+      ]
     }
-   ]
   },
-  "3W-SA1-25067": {
-   "projectName": "3W-SA1-25067_R2J1_CELL2",
-   "firstSeenAt": "2026-01-03T08:36:19+05:30",
-   "source": "history",
-   "baseline": {
-    "resourceLockedFrom": "2026-01-01",
-    "resourceLockedTill": "2026-01-07",
-    "internalTarget": "2026-01-04",
-    "customerTarget": "2026-01-05"
-   },
-   "baselineAt": {
-    "resourceLockedFrom": "2026-01-03T08:36:19+05:30",
-    "resourceLockedTill": "2026-01-03T08:36:19+05:30",
-    "internalTarget": "2026-01-03T08:36:19+05:30",
-    "customerTarget": "2026-01-03T08:36:19+05:30"
-   },
-   "changes": [
-    {
-     "at": "2026-01-12T18:13:54+05:30",
-     "field": "customerTarget",
-     "from": "2026-01-05",
-     "to": "2026-01-08"
+  "alerts": {
+    "dk125110oduassemblyautoline": {
+      "notifId": "delay-dk125110oduassemblyautoline",
+      "lastLossDays": 117.5,
+      "lastNotifiedLossDays": 117.5,
+      "updatedAt": "2026-12-20T05:45:00.082Z"
     },
-    {
-     "at": "2026-01-12T18:16:12+05:30",
-     "field": "resourceLockedFrom",
-     "from": "2026-01-01",
-     "to": "2026-01-09"
+    "3A-CC1-26040": {
+      "notifId": "delay-3A-CC1-26040",
+      "lastLossDays": 113,
+      "lastNotifiedLossDays": 113,
+      "updatedAt": "2026-12-20T05:45:00.082Z"
     },
-    {
-     "at": "2026-01-12T18:16:12+05:30",
-     "field": "resourceLockedTill",
-     "from": "2026-01-07",
-     "to": "2026-01-11"
+    "3A-DK1-25077": {
+      "notifId": "delay-3A-DK1-25077",
+      "lastLossDays": 95,
+      "lastNotifiedLossDays": 95,
+      "updatedAt": "2026-12-20T05:45:00.082Z"
     },
-    {
-     "at": "2026-01-12T18:16:12+05:30",
-     "field": "internalTarget",
-     "from": "2026-01-04",
-     "to": "2026-01-08"
+    "3A-S03-25066": {
+      "notifId": "delay-3A-S03-25066",
+      "lastLossDays": 59,
+      "lastNotifiedLossDays": 59,
+      "updatedAt": "2026-12-20T05:45:00.082Z"
     },
-    {
-     "at": "2026-01-12T18:16:12+05:30",
-     "field": "customerTarget",
-     "from": "2026-01-08",
-     "to": "2026-01-12"
+    "3A-S02-25054": {
+      "notifId": "delay-3A-S02-25054",
+      "lastLossDays": 56,
+      "lastNotifiedLossDays": 56,
+      "updatedAt": "2026-12-20T05:45:00.082Z"
     },
-    {
-     "at": "2026-01-12T18:36:17+05:30",
-     "field": "resourceLockedTill",
-     "from": "2026-01-11",
-     "to": "2026-01-15"
+    "3A-SS1-26012": {
+      "notifId": "delay-3A-SS1-26012",
+      "lastLossDays": 37.5,
+      "lastNotifiedLossDays": 37.5,
+      "updatedAt": "2026-12-20T05:45:00.082Z"
+    },
+    "3A-TC-26039": {
+      "notifId": "delay-3A-TC-26039",
+      "lastLossDays": 37,
+      "lastNotifiedLossDays": 37,
+      "updatedAt": "2026-12-20T05:45:00.082Z"
+    },
+    "3A-AV1-25120": {
+      "notifId": "delay-3A-AV1-25120",
+      "lastLossDays": 33.5,
+      "lastNotifiedLossDays": 33.5,
+      "updatedAt": "2026-12-20T05:45:00.082Z"
+    },
+    "3A-AD1-26046": {
+      "notifId": "delay-3A-AD1-26046",
+      "lastLossDays": 32,
+      "lastNotifiedLossDays": 32,
+      "updatedAt": "2026-12-20T05:45:00.082Z"
+    },
+    "3A-IE1-26042": {
+      "notifId": "delay-3A-IE1-26042",
+      "lastLossDays": 25,
+      "lastNotifiedLossDays": 25,
+      "updatedAt": "2026-12-20T05:45:00.082Z"
+    },
+    "3A-TC1-26039": {
+      "notifId": "delay-3A-TC1-26039",
+      "lastLossDays": 12.5,
+      "lastNotifiedLossDays": 12.5,
+      "updatedAt": "2026-12-20T05:45:00.082Z"
+    },
+    "3A-CC1-26100": {
+      "notifId": "delay-3A-CC1-26100",
+      "lastLossDays": 10,
+      "lastNotifiedLossDays": 10,
+      "updatedAt": "2026-12-20T05:45:00.082Z"
+    },
+    "3A-DK2-25143": {
+      "notifId": "delay-3A-DK2-25143",
+      "lastLossDays": 7.5,
+      "lastNotifiedLossDays": 7.5,
+      "updatedAt": "2026-12-20T05:45:00.082Z"
+    },
+    "3A-GB1-26007": {
+      "notifId": "delay-3A-GB1-26007",
+      "lastLossDays": 5,
+      "lastNotifiedLossDays": 5,
+      "updatedAt": "2026-12-20T05:45:00.082Z"
+    },
+    "3A-SO1-25025": {
+      "notifId": "delay-3A-SO1-25025",
+      "lastLossDays": 5,
+      "lastNotifiedLossDays": 5,
+      "updatedAt": "2026-12-20T05:45:00.082Z"
+    },
+    "3A-SL1-26070": {
+      "notifId": "delay-3A-SL1-26070",
+      "lastLossDays": 5,
+      "lastNotifiedLossDays": 5,
+      "updatedAt": "2026-12-20T05:45:00.082Z"
+    },
+    "3A-DK2-25142": {
+      "notifId": "delay-3A-DK2-25142",
+      "lastLossDays": 2.5,
+      "lastNotifiedLossDays": 2.5,
+      "updatedAt": "2026-12-20T05:45:00.082Z"
     }
-   ]
   },
-  "3wsa125061yfgcell2": {
-   "projectName": "3W_SA1-25061_YFG_CELL2",
-   "firstSeenAt": "2026-01-16T10:42:47+05:30",
-   "source": "history",
-   "baseline": {
-    "resourceLockedFrom": "2026-01-16",
-    "resourceLockedTill": "2026-01-16",
-    "internalTarget": "2026-01-15",
-    "customerTarget": "2026-01-18"
-   },
-   "baselineAt": {
-    "resourceLockedFrom": "2026-01-16T10:42:47+05:30",
-    "resourceLockedTill": "2026-01-16T10:42:47+05:30",
-    "internalTarget": "2026-01-16T10:42:47+05:30",
-    "customerTarget": "2026-01-16T10:42:47+05:30"
-   },
-   "changes": []
-  },
-  "3A-S02-25054": {
-   "projectName": "3A-S02-25054_Surface Hinge Assembly",
-   "firstSeenAt": "2026-01-16T10:45:40+05:30",
-   "source": "history",
-   "baseline": {
-    "resourceLockedFrom": "2026-01-05",
-    "resourceLockedTill": "2026-01-31",
-    "internalTarget": "2026-01-18",
-    "customerTarget": "2026-01-26"
-   },
-   "baselineAt": {
-    "resourceLockedFrom": "2026-01-16T10:45:40+05:30",
-    "resourceLockedTill": "2026-01-16T10:45:40+05:30",
-    "internalTarget": "2026-01-16T10:45:40+05:30",
-    "customerTarget": "2026-01-16T10:45:40+05:30"
-   },
-   "changes": [
-    {
-     "at": "2026-01-26T19:06:48+05:30",
-     "field": "resourceLockedTill",
-     "from": "2026-01-31",
-     "to": "2026-02-20"
-    },
-    {
-     "at": "2026-01-26T19:06:48+05:30",
-     "field": "customerTarget",
-     "from": "2026-01-26",
-     "to": "2026-02-21"
-    },
-    {
-     "at": "2026-03-21T09:04:37+05:30",
-     "field": "resourceLockedTill",
-     "from": "2026-02-20",
-     "to": "2026-04-30"
-    },
-    {
-     "at": "2026-03-21T09:04:37+05:30",
-     "field": "internalTarget",
-     "from": "2026-01-18",
-     "to": "2026-03-30"
-    },
-    {
-     "at": "2026-05-22T18:34:46+05:30",
-     "field": "resourceLockedFrom",
-     "from": "2026-01-05",
-     "to": "2025-12-09"
-    },
-    {
-     "at": "2026-05-22T18:34:46+05:30",
-     "field": "resourceLockedTill",
-     "from": "2026-04-30",
-     "to": "2026-07-31"
-    },
-    {
-     "at": "2026-05-22T18:34:46+05:30",
-     "field": "internalTarget",
-     "from": "2026-03-30",
-     "to": "2026-05-29"
-    },
-    {
-     "at": "2026-05-22T18:34:46+05:30",
-     "field": "customerTarget",
-     "from": "2026-02-21",
-     "to": "2026-06-05"
-    },
-    {
-     "at": "2026-08-28T19:23:45+05:30",
-     "field": "customerTarget",
-     "from": "2026-06-05",
-     "to": "2026-08-31"
-    },
-    {
-     "at": "2026-08-28T19:24:14+05:30",
-     "field": "resourceLockedTill",
-     "from": "2026-07-31",
-     "to": "2026-08-31"
-    },
-    {
-     "at": "2026-08-28T19:24:14+05:30",
-     "field": "customerTarget",
-     "from": "2026-08-31",
-     "to": "2026-08-22"
-    },
-    {
-     "at": "2026-09-04T09:55:23+05:30",
-     "field": "resourceLockedTill",
-     "from": "2026-08-31",
-     "to": "2026-09-30"
-    },
-    {
-     "at": "2026-09-04T09:55:23+05:30",
-     "field": "customerTarget",
-     "from": "2026-08-22",
-     "to": "2026-09-29"
-    },
-    {
-     "at": "2026-10-06T10:48:02+05:30",
-     "field": "resourceLockedTill",
-     "from": "2026-09-30",
-     "to": "2026-10-30"
-    },
-    {
-     "at": "2026-10-06T10:48:02+05:30",
-     "field": "internalTarget",
-     "from": "2026-05-29",
-     "to": "2026-10-13"
-    },
-    {
-     "at": "2026-10-06T10:48:02+05:30",
-     "field": "customerTarget",
-     "from": "2026-09-29",
-     "to": "2026-10-16"
-    },
-    {
-     "at": "2026-10-21T15:42:51+05:30",
-     "field": "internalTarget",
-     "from": "2026-10-13",
-     "to": "2026-10-26"
-    },
-    {
-     "at": "2026-10-21T15:42:51+05:30",
-     "field": "customerTarget",
-     "from": "2026-10-16",
-     "to": "2026-10-29"
-    },
-    {
-     "at": "2026-11-04T09:34:01+05:30",
-     "field": "resourceLockedTill",
-     "from": "2026-10-30",
-     "to": "2026-11-30"
-    },
-    {
-     "at": "2026-11-04T09:34:01+05:30",
-     "field": "internalTarget",
-     "from": "2026-10-26",
-     "to": "2026-11-10"
-    },
-    {
-     "at": "2026-11-04T09:34:01+05:30",
-     "field": "customerTarget",
-     "from": "2026-10-29",
-     "to": "2026-11-13"
-    },
-    {
-     "at": "2026-11-10T11:52:50+05:30",
-     "field": "internalTarget",
-     "from": "2026-11-10",
-     "to": "2026-11-23"
-    },
-    {
-     "at": "2026-11-10T11:52:50+05:30",
-     "field": "customerTarget",
-     "from": "2026-11-13",
-     "to": "2026-11-27"
-    },
-    {
-     "at": "2026-11-27T12:54:06+05:30",
-     "field": "resourceLockedTill",
-     "from": "2026-11-30",
-     "to": "2026-12-30"
-    },
-    {
-     "at": "2026-11-27T12:54:06+05:30",
-     "field": "internalTarget",
-     "from": "2026-11-23",
-     "to": "2026-12-21"
-    },
-    {
-     "at": "2026-11-27T12:54:06+05:30",
-     "field": "customerTarget",
-     "from": "2026-11-27",
-     "to": "2026-12-24"
-    }
-   ]
-  },
-  "3A-S01-25103": {
-   "projectName": "D8 Assembly line (3A-S01-25103)",
-   "firstSeenAt": "2026-01-16T10:48:25+05:30",
-   "source": "history",
-   "baseline": {
-    "resourceLockedFrom": "2025-12-29",
-    "resourceLockedTill": "2026-01-31",
-    "internalTarget": "2026-01-19",
-    "customerTarget": "2026-01-21"
-   },
-   "baselineAt": {
-    "resourceLockedFrom": "2026-01-16T10:48:25+05:30",
-    "resourceLockedTill": "2026-01-16T10:48:25+05:30",
-    "internalTarget": "2026-01-16T10:48:25+05:30",
-    "customerTarget": "2026-01-16T10:48:25+05:30"
-   },
-   "changes": [
-    {
-     "at": "2026-03-21T09:07:08+05:30",
-     "field": "resourceLockedTill",
-     "from": "2026-01-31",
-     "to": "2026-03-31"
-    },
-    {
-     "at": "2026-03-21T09:07:08+05:30",
-     "field": "internalTarget",
-     "from": "2026-01-19",
-     "to": "2026-03-30"
-    },
-    {
-     "at": "2026-03-21T17:06:01+05:30",
-     "field": "internalTarget",
-     "from": "2026-03-30",
-     "to": "2026-03-31"
-    },
-    {
-     "at": "2026-03-21T17:06:01+05:30",
-     "field": "customerTarget",
-     "from": "2026-01-21",
-     "to": "2026-05-01"
-    },
-    {
-     "at": "2026-04-01T12:49:52+05:30",
-     "field": "resourceLockedTill",
-     "from": "2026-03-31",
-     "to": "2026-04-30"
-    },
-    {
-     "at": "2026-04-01T12:49:52+05:30",
-     "field": "internalTarget",
-     "from": "2026-03-31",
-     "to": "2026-05-01"
-    }
-   ]
-  },
-  "3A-DK1-25077": {
-   "projectName": "3A-DK1-25077-Dehydration Project",
-   "firstSeenAt": "2026-01-16T10:57:32+05:30",
-   "source": "history",
-   "baseline": {
-    "resourceLockedFrom": "2026-01-06",
-    "resourceLockedTill": "2026-01-31",
-    "internalTarget": "2026-01-19",
-    "customerTarget": "2026-01-20"
-   },
-   "baselineAt": {
-    "resourceLockedFrom": "2026-01-16T10:57:32+05:30",
-    "resourceLockedTill": "2026-01-16T10:57:32+05:30",
-    "internalTarget": "2026-01-16T10:57:32+05:30",
-    "customerTarget": "2026-01-16T10:57:32+05:30"
-   },
-   "changes": [
-    {
-     "at": "2026-01-26T19:05:53+05:30",
-     "field": "resourceLockedTill",
-     "from": "2026-01-31",
-     "to": "2026-02-14"
-    },
-    {
-     "at": "2026-01-26T19:05:53+05:30",
-     "field": "customerTarget",
-     "from": "2026-01-20",
-     "to": "2026-02-14"
-    },
-    {
-     "at": "2026-03-21T09:03:58+05:30",
-     "field": "resourceLockedTill",
-     "from": "2026-02-14",
-     "to": "2026-03-31"
-    },
-    {
-     "at": "2026-03-21T09:03:58+05:30",
-     "field": "internalTarget",
-     "from": "2026-01-19",
-     "to": "2026-01-30"
-    },
-    {
-     "at": "2026-03-27T14:18:09+05:30",
-     "field": "resourceLockedTill",
-     "from": "2026-03-31",
-     "to": "2026-04-30"
-    },
-    {
-     "at": "2026-03-27T14:18:09+05:30",
-     "field": "internalTarget",
-     "from": "2026-01-30",
-     "to": "2026-03-30"
-    },
-    {
-     "at": "2026-03-27T14:18:09+05:30",
-     "field": "customerTarget",
-     "from": "2026-02-14",
-     "to": "2026-03-31"
-    },
-    {
-     "at": "2026-04-01T14:37:23+05:30",
-     "field": "internalTarget",
-     "from": "2026-03-30",
-     "to": "2026-04-16"
-    },
-    {
-     "at": "2026-04-01T14:37:23+05:30",
-     "field": "customerTarget",
-     "from": "2026-03-31",
-     "to": "2026-04-03"
-    },
-    {
-     "at": "2026-04-01T17:01:17+05:30",
-     "field": "resourceLockedFrom",
-     "from": "2026-01-06",
-     "to": "2026-01-05"
-    },
-    {
-     "at": "2026-04-01T17:01:17+05:30",
-     "field": "internalTarget",
-     "from": "2026-04-16",
-     "to": "2026-04-09"
-    },
-    {
-     "at": "2026-04-01T17:01:17+05:30",
-     "field": "customerTarget",
-     "from": "2026-04-03",
-     "to": "2026-04-11"
-    },
-    {
-     "at": "2026-04-28T13:01:00+05:30",
-     "field": "resourceLockedTill",
-     "from": "2026-04-30",
-     "to": "2026-06-10"
-    },
-    {
-     "at": "2026-04-28T13:01:00+05:30",
-     "field": "customerTarget",
-     "from": "2026-04-11",
-     "to": "2026-04-29"
-    },
-    {
-     "at": "2026-06-24T11:00:24+05:30",
-     "field": "resourceLockedTill",
-     "from": "2026-06-10",
-     "to": "2026-06-30"
-    },
-    {
-     "at": "2026-06-24T11:00:24+05:30",
-     "field": "internalTarget",
-     "from": "2026-04-09",
-     "to": "2026-06-28"
-    },
-    {
-     "at": "2026-06-24T11:00:24+05:30",
-     "field": "customerTarget",
-     "from": "2026-04-29",
-     "to": "2026-06-29"
-    },
-    {
-     "at": "2026-06-30T13:31:14+05:30",
-     "field": "resourceLockedTill",
-     "from": "2026-06-30",
-     "to": "2026-07-10"
-    },
-    {
-     "at": "2026-06-30T13:31:14+05:30",
-     "field": "internalTarget",
-     "from": "2026-06-28",
-     "to": "2026-07-03"
-    },
-    {
-     "at": "2026-06-30T13:31:14+05:30",
-     "field": "customerTarget",
-     "from": "2026-06-29",
-     "to": "2026-07-03"
-    },
-    {
-     "at": "2026-07-10T17:35:13+05:30",
-     "field": "resourceLockedTill",
-     "from": "2026-07-10",
-     "to": "2026-07-15"
-    },
-    {
-     "at": "2026-08-21T11:44:03+05:30",
-     "field": "resourceLockedFrom",
-     "from": "2026-01-05",
-     "to": "2026-02-23"
-    },
-    {
-     "at": "2026-08-21T11:44:03+05:30",
-     "field": "resourceLockedTill",
-     "from": "2026-07-15",
-     "to": "2026-08-21"
-    },
-    {
-     "at": "2026-08-21T11:44:03+05:30",
-     "field": "internalTarget",
-     "from": "2026-07-03",
-     "to": "2026-08-19"
-    },
-    {
-     "at": "2026-08-21T11:44:03+05:30",
-     "field": "customerTarget",
-     "from": "2026-07-03",
-     "to": "2026-08-20"
-    }
-   ]
-  },
-  "dk125110oduassemblyautoline": {
-   "projectName": "DK1-25110- ODU Assembly auto line",
-   "firstSeenAt": "2026-01-26T19:04:31+05:30",
-   "source": "history",
-   "baseline": {
-    "resourceLockedFrom": "2026-01-01",
-    "resourceLockedTill": "2026-03-30",
-    "internalTarget": "2026-02-14",
-    "customerTarget": "2026-02-18"
-   },
-   "baselineAt": {
-    "resourceLockedFrom": "2026-01-26T19:04:31+05:30",
-    "resourceLockedTill": "2026-01-26T19:04:31+05:30",
-    "internalTarget": "2026-01-26T19:04:31+05:30",
-    "customerTarget": "2026-01-26T19:04:31+05:30"
-   },
-   "changes": [
-    {
-     "at": "2026-03-21T16:58:02+05:30",
-     "field": "resourceLockedTill",
-     "from": "2026-03-30",
-     "to": "2026-05-31"
-    },
-    {
-     "at": "2026-03-21T16:58:02+05:30",
-     "field": "internalTarget",
-     "from": "2026-02-14",
-     "to": "2026-04-15"
-    },
-    {
-     "at": "2026-03-21T16:58:02+05:30",
-     "field": "customerTarget",
-     "from": "2026-02-18",
-     "to": "2026-04-30"
-    },
-    {
-     "at": "2026-04-01T12:52:01+05:30",
-     "field": "resourceLockedFrom",
-     "from": "2026-01-01",
-     "to": "2026-03-16"
-    },
-    {
-     "at": "2026-04-01T12:52:01+05:30",
-     "field": "internalTarget",
-     "from": "2026-04-15",
-     "to": "2026-04-30"
-    },
-    {
-     "at": "2026-04-01T12:52:01+05:30",
-     "field": "customerTarget",
-     "from": "2026-04-30",
-     "to": "2026-05-04"
-    },
-    {
-     "at": "2026-04-01T14:39:44+05:30",
-     "field": "customerTarget",
-     "from": "2026-05-04",
-     "to": "2026-05-31"
-    },
-    {
-     "at": "2026-04-01T16:01:05+05:30",
-     "field": "resourceLockedFrom",
-     "from": "2026-03-16",
-     "to": "2026-03-30"
-    },
-    {
-     "at": "2026-04-01T16:01:05+05:30",
-     "field": "resourceLockedTill",
-     "from": "2026-05-31",
-     "to": "2026-06-30"
-    },
-    {
-     "at": "2026-04-01T16:01:05+05:30",
-     "field": "internalTarget",
-     "from": "2026-04-30",
-     "to": "2026-05-20"
-    },
-    {
-     "at": "2026-04-01T16:01:05+05:30",
-     "field": "customerTarget",
-     "from": "2026-05-31",
-     "to": "2026-05-28"
-    },
-    {
-     "at": "2026-06-24T10:58:34+05:30",
-     "field": "resourceLockedTill",
-     "from": "2026-06-30",
-     "to": "2026-08-30"
-    },
-    {
-     "at": "2026-06-24T10:58:34+05:30",
-     "field": "internalTarget",
-     "from": "2026-05-20",
-     "to": "2026-07-15"
-    },
-    {
-     "at": "2026-06-24T10:58:34+05:30",
-     "field": "customerTarget",
-     "from": "2026-05-28",
-     "to": "2026-07-28"
-    },
-    {
-     "at": "2026-08-03T10:03:38+05:30",
-     "field": "internalTarget",
-     "from": "2026-07-15",
-     "to": "2026-08-05"
-    },
-    {
-     "at": "2026-08-03T10:03:38+05:30",
-     "field": "customerTarget",
-     "from": "2026-07-28",
-     "to": "2026-08-08"
-    },
-    {
-     "at": "2026-08-03T10:04:27+05:30",
-     "field": "resourceLockedFrom",
-     "from": "2026-03-30",
-     "to": "2026-08-03"
-    },
-    {
-     "at": "2026-08-03T10:04:27+05:30",
-     "field": "resourceLockedTill",
-     "from": "2026-08-30",
-     "to": "2026-08-31"
-    },
-    {
-     "at": "2026-08-18T16:36:37+05:30",
-     "field": "resourceLockedTill",
-     "from": "2026-08-31",
-     "to": "2026-09-15"
-    },
-    {
-     "at": "2026-08-18T16:36:37+05:30",
-     "field": "internalTarget",
-     "from": "2026-08-05",
-     "to": "2026-08-31"
-    },
-    {
-     "at": "2026-08-18T16:36:37+05:30",
-     "field": "customerTarget",
-     "from": "2026-08-08",
-     "to": "2026-09-04"
-    },
-    {
-     "at": "2026-09-01T12:54:40+05:30",
-     "field": "resourceLockedFrom",
-     "from": "2026-08-03",
-     "to": "2026-08-28"
-    },
-    {
-     "at": "2026-09-01T12:54:40+05:30",
-     "field": "internalTarget",
-     "from": "2026-08-31",
-     "to": "2026-09-03"
-    },
-    {
-     "at": "2026-09-21T12:37:35+05:30",
-     "field": "resourceLockedTill",
-     "from": "2026-09-15",
-     "to": "2026-09-30"
-    },
-    {
-     "at": "2026-09-21T12:37:35+05:30",
-     "field": "customerTarget",
-     "from": "2026-09-04",
-     "to": "2026-09-24"
-    },
-    {
-     "at": "2026-10-15T09:49:22+05:30",
-     "field": "resourceLockedTill",
-     "from": "2026-09-30",
-     "to": "2026-10-22"
-    },
-    {
-     "at": "2026-10-15T09:49:22+05:30",
-     "field": "internalTarget",
-     "from": "2026-09-03",
-     "to": "2026-10-17"
-    },
-    {
-     "at": "2026-10-15T09:49:22+05:30",
-     "field": "customerTarget",
-     "from": "2026-09-24",
-     "to": "2026-10-19"
-    },
-    {
-     "at": "2026-10-26T11:26:47+05:30",
-     "field": "internalTarget",
-     "from": "2026-10-17",
-     "to": "2026-10-28"
-    },
-    {
-     "at": "2026-10-26T11:26:47+05:30",
-     "field": "customerTarget",
-     "from": "2026-10-19",
-     "to": "2026-10-30"
-    },
-    {
-     "at": "2026-11-03T13:27:14+05:30",
-     "field": "resourceLockedTill",
-     "from": "2026-10-22",
-     "to": "2026-11-14"
-    },
-    {
-     "at": "2026-11-03T13:27:14+05:30",
-     "field": "internalTarget",
-     "from": "2026-10-28",
-     "to": "2026-11-10"
-    },
-    {
-     "at": "2026-11-03T13:27:14+05:30",
-     "field": "customerTarget",
-     "from": "2026-10-30",
-     "to": "2026-11-13"
-    },
-    {
-     "at": "2026-11-10T11:54:37+05:30",
-     "field": "resourceLockedTill",
-     "from": "2026-11-14",
-     "to": "2026-11-30"
-    },
-    {
-     "at": "2026-11-10T11:54:37+05:30",
-     "field": "internalTarget",
-     "from": "2026-11-10",
-     "to": "2026-11-16"
-    },
-    {
-     "at": "2026-11-10T11:54:37+05:30",
-     "field": "customerTarget",
-     "from": "2026-11-13",
-     "to": "2026-11-20"
-    },
-    {
-     "at": "2026-11-24T17:17:27+05:30",
-     "field": "internalTarget",
-     "from": "2026-11-16",
-     "to": "2026-11-26"
-    },
-    {
-     "at": "2026-11-24T17:17:27+05:30",
-     "field": "customerTarget",
-     "from": "2026-11-20",
-     "to": "2026-11-27"
-    },
-    {
-     "at": "2026-11-27T12:54:44+05:30",
-     "field": "resourceLockedTill",
-     "from": "2026-11-30",
-     "to": "2026-12-18"
-    },
-    {
-     "at": "2026-11-27T12:54:44+05:30",
-     "field": "internalTarget",
-     "from": "2026-11-26",
-     "to": "2026-12-14"
-    },
-    {
-     "at": "2026-11-27T12:54:44+05:30",
-     "field": "customerTarget",
-     "from": "2026-11-27",
-     "to": "2026-12-17"
-    }
-   ]
-  },
-  "3dbtt202ttia582dprojectweldingfixturecells": {
-   "projectName": "3DBTT202-TTIA-582D PROJECT WELDING FIXTURE & CELLS",
-   "firstSeenAt": "2026-01-29T08:35:20+05:30",
-   "source": "history",
-   "baseline": {
-    "resourceLockedFrom": "2026-01-01",
-    "resourceLockedTill": "2026-01-28",
-    "internalTarget": "2026-02-14",
-    "customerTarget": "2026-02-14"
-   },
-   "baselineAt": {
-    "resourceLockedFrom": "2026-01-29T08:35:20+05:30",
-    "resourceLockedTill": "2026-01-29T08:35:20+05:30",
-    "internalTarget": "2026-01-29T08:35:20+05:30",
-    "customerTarget": "2026-01-29T08:35:20+05:30"
-   },
-   "changes": []
-  },
-  "3W-TT4-25093": {
-   "projectName": "3W-TT4-25093-ARC WELDING JIG & R1J2 ROBOTIC ARC WELDING CELL - 48605.6-KK040",
-   "firstSeenAt": "2026-01-29T12:34:56+05:30",
-   "source": "history",
-   "baseline": {
-    "resourceLockedFrom": "2026-01-01",
-    "resourceLockedTill": "2026-02-28",
-    "internalTarget": "2026-02-14",
-    "customerTarget": "2026-02-18"
-   },
-   "baselineAt": {
-    "resourceLockedFrom": "2026-01-29T12:34:56+05:30",
-    "resourceLockedTill": "2026-01-29T12:34:56+05:30",
-    "internalTarget": "2026-01-29T12:34:56+05:30",
-    "customerTarget": "2026-01-29T12:34:56+05:30"
-   },
-   "changes": []
-  },
-  "3W-TK1-25135": {
-   "projectName": "3W-TK1-25135-TI Metal Robot Cell Integration",
-   "firstSeenAt": "2026-01-29T13:04:22+05:30",
-   "source": "history",
-   "baseline": {
-    "resourceLockedFrom": "2026-01-01",
-    "resourceLockedTill": "2026-03-30",
-    "internalTarget": "2026-02-14",
-    "customerTarget": "2026-02-10"
-   },
-   "baselineAt": {
-    "resourceLockedFrom": "2026-01-29T13:04:22+05:30",
-    "resourceLockedTill": "2026-01-29T13:04:22+05:30",
-    "internalTarget": "2026-01-29T13:04:22+05:30",
-    "customerTarget": "2026-01-29T13:04:22+05:30"
-   },
-   "changes": [
-    {
-     "at": "2026-03-21T09:06:12+05:30",
-     "field": "resourceLockedTill",
-     "from": "2026-03-30",
-     "to": "2026-03-31"
-    },
-    {
-     "at": "2026-03-21T09:06:12+05:30",
-     "field": "internalTarget",
-     "from": "2026-02-14",
-     "to": "2026-03-20"
-    },
-    {
-     "at": "2026-03-21T09:06:12+05:30",
-     "field": "customerTarget",
-     "from": "2026-02-10",
-     "to": "2026-03-20"
-    },
-    {
-     "at": "2026-04-01T12:50:29+05:30",
-     "field": "resourceLockedTill",
-     "from": "2026-03-31",
-     "to": "2026-05-31"
-    },
-    {
-     "at": "2026-04-01T12:50:29+05:30",
-     "field": "customerTarget",
-     "from": "2026-03-20",
-     "to": "2026-05-14"
-    },
-    {
-     "at": "2026-05-27T11:52:21+05:30",
-     "field": "resourceLockedFrom",
-     "from": "2026-01-01",
-     "to": "2026-05-06"
-    },
-    {
-     "at": "2026-05-27T11:52:21+05:30",
-     "field": "resourceLockedTill",
-     "from": "2026-05-31",
-     "to": "2026-07-31"
-    },
-    {
-     "at": "2026-05-27T11:52:21+05:30",
-     "field": "internalTarget",
-     "from": "2026-03-20",
-     "to": "2026-07-14"
-    },
-    {
-     "at": "2026-05-27T11:52:21+05:30",
-     "field": "customerTarget",
-     "from": "2026-05-14",
-     "to": "2026-07-25"
-    },
-    {
-     "at": "2026-07-10T17:41:05+05:30",
-     "field": "customerTarget",
-     "from": "2026-07-25",
-     "to": "2026-08-25"
-    }
-   ]
-  },
-  "3A-BO1-25113": {
-   "projectName": "3A-BO1-25113 & 25114-CDM & Face error inspection unit with Robot system",
-   "firstSeenAt": "2026-01-29T13:05:34+05:30",
-   "source": "history",
-   "baseline": {
-    "resourceLockedFrom": "2026-12-01",
-    "resourceLockedTill": "2026-02-14",
-    "internalTarget": "2026-01-07",
-    "customerTarget": "2026-01-07"
-   },
-   "baselineAt": {
-    "resourceLockedFrom": "2026-01-29T13:05:34+05:30",
-    "resourceLockedTill": "2026-01-29T13:05:34+05:30",
-    "internalTarget": "2026-01-29T13:05:34+05:30",
-    "customerTarget": "2026-01-29T13:05:34+05:30"
-   },
-   "changes": []
-  },
-  "3w2401560bprojectmraroofspotweldinglinetkm": {
-   "projectName": "3W2401 -560B Project MRA Roof spot welding line TKM",
-   "firstSeenAt": "2026-01-29T13:46:11+05:30",
-   "source": "history",
-   "baseline": {
-    "resourceLockedFrom": "2025-06-06",
-    "resourceLockedTill": "2026-02-28",
-    "internalTarget": "2026-02-21",
-    "customerTarget": "2026-02-21"
-   },
-   "baselineAt": {
-    "resourceLockedFrom": "2026-01-29T13:46:11+05:30",
-    "resourceLockedTill": "2026-01-29T13:46:11+05:30",
-    "internalTarget": "2026-01-29T13:46:11+05:30",
-    "customerTarget": "2026-01-29T13:46:11+05:30"
-   },
-   "changes": [
-    {
-     "at": "2026-03-21T09:06:44+05:30",
-     "field": "resourceLockedTill",
-     "from": "2026-02-28",
-     "to": "2026-03-31"
-    },
-    {
-     "at": "2026-03-21T09:06:44+05:30",
-     "field": "internalTarget",
-     "from": "2026-02-21",
-     "to": "2026-03-27"
-    },
-    {
-     "at": "2026-03-21T09:06:44+05:30",
-     "field": "customerTarget",
-     "from": "2026-02-21",
-     "to": "2026-03-27"
-    }
-   ]
-  },
-  "3W-TK1-25102": {
-   "projectName": "3W-TK1-25102_27 MC SENSOR ADDITION & LOGIC MODIFICATION",
-   "firstSeenAt": "2026-01-29T14:34:07+05:30",
-   "source": "history",
-   "baseline": {
-    "resourceLockedFrom": "2026-12-26",
-    "resourceLockedTill": "2026-02-28",
-    "internalTarget": "2026-02-14",
-    "customerTarget": "2026-02-18"
-   },
-   "baselineAt": {
-    "resourceLockedFrom": "2026-01-29T14:34:07+05:30",
-    "resourceLockedTill": "2026-01-29T14:34:07+05:30",
-    "internalTarget": "2026-01-29T14:34:07+05:30",
-    "customerTarget": "2026-01-29T14:34:07+05:30"
-   },
-   "changes": [
-    {
-     "at": "2026-03-21T09:09:49+05:30",
-     "field": "resourceLockedTill",
-     "from": "2026-02-28",
-     "to": "2026-03-31"
-    },
-    {
-     "at": "2026-03-21T09:09:49+05:30",
-     "field": "internalTarget",
-     "from": "2026-02-14",
-     "to": "2026-03-23"
-    },
-    {
-     "at": "2026-03-21T09:09:49+05:30",
-     "field": "customerTarget",
-     "from": "2026-02-18",
-     "to": "2026-03-21"
-    },
-    {
-     "at": "2026-03-25T12:34:17+05:30",
-     "field": "resourceLockedTill",
-     "from": "2026-03-31",
-     "to": "2026-04-06"
-    }
-   ]
-  },
-  "3A-SS1-26012": {
-   "projectName": "3A-SS1-26012-Sartorius- Glass bead blasting automation",
-   "firstSeenAt": "2026-03-25T06:25:38+05:30",
-   "source": "history",
-   "baseline": {
-    "resourceLockedFrom": "2026-03-02",
-    "resourceLockedTill": "2026-05-31",
-    "internalTarget": "2026-04-30",
-    "customerTarget": "2026-05-06"
-   },
-   "baselineAt": {
-    "resourceLockedFrom": "2026-03-25T06:25:38+05:30",
-    "resourceLockedTill": "2026-03-25T06:25:38+05:30",
-    "internalTarget": "2026-03-25T06:25:38+05:30",
-    "customerTarget": "2026-03-25T06:25:38+05:30"
-   },
-   "changes": [
-    {
-     "at": "2026-04-01T16:09:42+05:30",
-     "field": "resourceLockedFrom",
-     "from": "2026-03-02",
-     "to": "2026-03-17"
-    },
-    {
-     "at": "2026-04-01T16:09:42+05:30",
-     "field": "resourceLockedTill",
-     "from": "2026-05-31",
-     "to": "2026-06-30"
-    },
-    {
-     "at": "2026-04-01T16:09:42+05:30",
-     "field": "customerTarget",
-     "from": "2026-05-06",
-     "to": "2026-05-14"
-    },
-    {
-     "at": "2026-08-03T10:15:38+05:30",
-     "field": "resourceLockedTill",
-     "from": "2026-06-30",
-     "to": "2026-08-31"
-    },
-    {
-     "at": "2026-08-03T10:15:38+05:30",
-     "field": "internalTarget",
-     "from": "2026-04-30",
-     "to": "2026-04-11"
-    },
-    {
-     "at": "2026-08-03T10:15:38+05:30",
-     "field": "customerTarget",
-     "from": "2026-05-14",
-     "to": "2026-08-22"
-    },
-    {
-     "at": "2026-08-18T16:39:08+05:30",
-     "field": "internalTarget",
-     "from": "2026-04-11",
-     "to": "2026-08-24"
-    },
-    {
-     "at": "2026-08-18T16:39:08+05:30",
-     "field": "customerTarget",
-     "from": "2026-08-22",
-     "to": "2026-08-28"
-    },
-    {
-     "at": "2026-09-01T12:38:43+05:30",
-     "field": "resourceLockedTill",
-     "from": "2026-08-31",
-     "to": "2026-09-30"
-    },
-    {
-     "at": "2026-09-01T12:38:43+05:30",
-     "field": "internalTarget",
-     "from": "2026-08-24",
-     "to": "2026-09-21"
-    },
-    {
-     "at": "2026-09-01T12:38:43+05:30",
-     "field": "customerTarget",
-     "from": "2026-08-28",
-     "to": "2026-09-24"
-    },
-    {
-     "at": "2026-10-26T17:43:01+05:30",
-     "field": "resourceLockedTill",
-     "from": "2026-09-30",
-     "to": "2026-10-30"
-    },
-    {
-     "at": "2026-10-26T17:43:01+05:30",
-     "field": "internalTarget",
-     "from": "2026-09-21",
-     "to": "2026-10-27"
-    },
-    {
-     "at": "2026-10-26T17:43:01+05:30",
-     "field": "customerTarget",
-     "from": "2026-09-24",
-     "to": "2026-10-29"
-    },
-    {
-     "at": "2026-11-03T13:26:25+05:30",
-     "field": "resourceLockedTill",
-     "from": "2026-10-30",
-     "to": "2026-11-30"
-    },
-    {
-     "at": "2026-11-03T13:26:25+05:30",
-     "field": "internalTarget",
-     "from": "2026-10-27",
-     "to": "2026-11-16"
-    },
-    {
-     "at": "2026-11-03T13:26:25+05:30",
-     "field": "customerTarget",
-     "from": "2026-10-29",
-     "to": "2026-11-20"
-    },
-    {
-     "at": "2026-11-24T17:16:47+05:30",
-     "field": "resourceLockedTill",
-     "from": "2026-11-30",
-     "to": "2026-12-25"
-    },
-    {
-     "at": "2026-11-24T17:16:47+05:30",
-     "field": "internalTarget",
-     "from": "2026-11-16",
-     "to": "2026-12-14"
-    },
-    {
-     "at": "2026-11-24T17:16:47+05:30",
-     "field": "customerTarget",
-     "from": "2026-11-20",
-     "to": "2026-12-18"
-    }
-   ]
-  },
-  "3S-SO1-26025": {
-   "projectName": "3S-SO1-26025_Gen6 EV Charge Port E-Lock Assembly Machine",
-   "firstSeenAt": "2026-03-25T06:27:31+05:30",
-   "source": "history",
-   "baseline": {
-    "resourceLockedFrom": "2026-03-24",
-    "resourceLockedTill": "2026-05-31",
-    "internalTarget": "2026-04-30",
-    "customerTarget": "2026-05-13"
-   },
-   "baselineAt": {
-    "resourceLockedFrom": "2026-03-25T06:27:31+05:30",
-    "resourceLockedTill": "2026-03-25T06:27:31+05:30",
-    "internalTarget": "2026-03-25T06:27:31+05:30",
-    "customerTarget": "2026-03-25T06:27:31+05:30"
-   },
-   "changes": [
-    {
-     "at": "2026-04-01T12:49:26+05:30",
-     "field": "resourceLockedTill",
-     "from": "2026-05-31",
-     "to": "2026-07-31"
-    },
-    {
-     "at": "2026-04-01T15:58:48+05:30",
-     "field": "resourceLockedFrom",
-     "from": "2026-03-24",
-     "to": "2026-03-25"
-    },
-    {
-     "at": "2026-04-01T15:58:48+05:30",
-     "field": "internalTarget",
-     "from": "2026-04-30",
-     "to": "2026-05-28"
-    },
-    {
-     "at": "2026-04-01T15:58:48+05:30",
-     "field": "customerTarget",
-     "from": "2026-05-13",
-     "to": "2026-06-01"
-    },
-    {
-     "at": "2026-08-02T18:33:19+05:30",
-     "field": "internalTarget",
-     "from": "2026-05-28",
-     "to": "2026-08-28"
-    },
-    {
-     "at": "2026-08-02T18:33:19+05:30",
-     "field": "customerTarget",
-     "from": "2026-06-01",
-     "to": "2026-09-01"
-    }
-   ]
-  },
-  "step4dehydrationhardwareconfiguration": {
-   "projectName": "Step4 Dehydration Hardware Configuration",
-   "firstSeenAt": "2026-03-25T12:33:31+05:30",
-   "source": "history",
-   "baseline": {
-    "resourceLockedFrom": "2026-03-16",
-    "resourceLockedTill": "2026-05-31",
-    "internalTarget": "2026-04-30",
-    "customerTarget": "2026-05-04"
-   },
-   "baselineAt": {
-    "resourceLockedFrom": "2026-03-25T12:33:31+05:30",
-    "resourceLockedTill": "2026-03-25T12:33:31+05:30",
-    "internalTarget": "2026-03-25T12:33:31+05:30",
-    "customerTarget": "2026-03-25T12:33:31+05:30"
-   },
-   "changes": []
-  },
-  "3A-DK2-25142": {
-   "projectName": "3A-DK2-25142_STEP 4 - Dehydration",
-   "firstSeenAt": "2026-04-01T12:51:39+05:30",
-   "source": "history",
-   "baseline": {
-    "resourceLockedFrom": "2026-03-23",
-    "resourceLockedTill": "2026-07-31",
-    "internalTarget": "2026-06-19",
-    "customerTarget": "2026-06-30"
-   },
-   "baselineAt": {
-    "resourceLockedFrom": "2026-04-01T12:51:39+05:30",
-    "resourceLockedTill": "2026-04-01T12:51:39+05:30",
-    "internalTarget": "2026-04-01T12:51:39+05:30",
-    "customerTarget": "2026-04-01T12:51:39+05:30"
-   },
-   "changes": [
-    {
-     "at": "2026-04-01T16:34:13+05:30",
-     "field": "resourceLockedFrom",
-     "from": "2026-03-23",
-     "to": "2026-03-30"
-    },
-    {
-     "at": "2026-04-01T16:34:13+05:30",
-     "field": "internalTarget",
-     "from": "2026-06-19",
-     "to": "2026-06-10"
-    },
-    {
-     "at": "2026-04-01T16:34:13+05:30",
-     "field": "customerTarget",
-     "from": "2026-06-30",
-     "to": "2026-06-25"
-    },
-    {
-     "at": "2026-04-01T16:36:06+05:30",
-     "field": "resourceLockedTill",
-     "from": "2026-07-31",
-     "to": "2026-08-14"
-    },
-    {
-     "at": "2026-04-01T16:36:06+05:30",
-     "field": "internalTarget",
-     "from": "2026-06-10",
-     "to": "2026-07-20"
-    },
-    {
-     "at": "2026-04-01T16:36:06+05:30",
-     "field": "customerTarget",
-     "from": "2026-06-25",
-     "to": "2026-07-29"
-    },
-    {
-     "at": "2026-05-22T18:35:40+05:30",
-     "field": "resourceLockedFrom",
-     "from": "2026-03-30",
-     "to": "2026-03-02"
-    },
-    {
-     "at": "2026-05-22T18:35:40+05:30",
-     "field": "resourceLockedTill",
-     "from": "2026-08-14",
-     "to": "2026-08-31"
-    },
-    {
-     "at": "2026-05-22T18:35:40+05:30",
-     "field": "internalTarget",
-     "from": "2026-07-20",
-     "to": "2026-07-21"
-    },
-    {
-     "at": "2026-05-22T18:35:40+05:30",
-     "field": "customerTarget",
-     "from": "2026-07-29",
-     "to": "2026-08-11"
-    },
-    {
-     "at": "2026-08-25T12:38:57+05:30",
-     "field": "resourceLockedFrom",
-     "from": "2026-03-02",
-     "to": "2026-05-04"
-    },
-    {
-     "at": "2026-08-25T12:38:57+05:30",
-     "field": "internalTarget",
-     "from": "2026-07-21",
-     "to": "2026-08-31"
-    },
-    {
-     "at": "2026-08-25T12:38:57+05:30",
-     "field": "customerTarget",
-     "from": "2026-08-11",
-     "to": "2026-09-15"
-    },
-    {
-     "at": "2026-08-28T12:42:32+05:30",
-     "field": "resourceLockedTill",
-     "from": "2026-08-31",
-     "to": "2026-10-31"
-    },
-    {
-     "at": "2026-08-28T12:42:32+05:30",
-     "field": "internalTarget",
-     "from": "2026-08-31",
-     "to": "2026-09-18"
-    },
-    {
-     "at": "2026-08-28T12:42:32+05:30",
-     "field": "customerTarget",
-     "from": "2026-09-15",
-     "to": "2026-09-29"
-    },
-    {
-     "at": "2026-10-21T15:39:19+05:30",
-     "field": "resourceLockedTill",
-     "from": "2026-10-31",
-     "to": "2026-11-30"
-    },
-    {
-     "at": "2026-10-21T15:39:36+05:30",
-     "field": "internalTarget",
-     "from": "2026-09-18",
-     "to": "2026-11-23"
-    },
-    {
-     "at": "2026-10-21T15:39:36+05:30",
-     "field": "customerTarget",
-     "from": "2026-09-29",
-     "to": "2026-11-25"
-    },
-    {
-     "at": "2026-11-26T12:03:32+05:30",
-     "field": "resourceLockedTill",
-     "from": "2026-11-30",
-     "to": "2026-12-31"
-    },
-    {
-     "at": "2026-11-26T12:03:32+05:30",
-     "field": "internalTarget",
-     "from": "2026-11-23",
-     "to": "2026-12-28"
-    },
-    {
-     "at": "2026-11-26T12:03:32+05:30",
-     "field": "customerTarget",
-     "from": "2026-11-25",
-     "to": "2026-12-31"
-    }
-   ]
-  },
-  "3A-DK2-25143": {
-   "projectName": "3A-DK2-25143_STEP 4-Leak Testing Machine",
-   "firstSeenAt": "2026-04-01T12:53:41+05:30",
-   "source": "history",
-   "baseline": {
-    "resourceLockedFrom": "2026-03-24",
-    "resourceLockedTill": "2026-06-30",
-    "internalTarget": "2026-06-10",
-    "customerTarget": "2026-06-30"
-   },
-   "baselineAt": {
-    "resourceLockedFrom": "2026-04-01T12:53:41+05:30",
-    "resourceLockedTill": "2026-04-01T12:53:41+05:30",
-    "internalTarget": "2026-04-01T12:53:41+05:30",
-    "customerTarget": "2026-04-01T12:53:41+05:30"
-   },
-   "changes": [
-    {
-     "at": "2026-04-01T16:06:17+05:30",
-     "field": "resourceLockedFrom",
-     "from": "2026-03-24",
-     "to": "2026-03-23"
-    },
-    {
-     "at": "2026-04-01T16:06:17+05:30",
-     "field": "internalTarget",
-     "from": "2026-06-10",
-     "to": "2026-06-09"
-    },
-    {
-     "at": "2026-04-01T16:06:17+05:30",
-     "field": "customerTarget",
-     "from": "2026-06-30",
-     "to": "2026-06-29"
-    },
-    {
-     "at": "2026-04-01T16:35:26+05:30",
-     "field": "resourceLockedTill",
-     "from": "2026-06-30",
-     "to": "2026-08-08"
-    },
-    {
-     "at": "2026-04-01T16:35:26+05:30",
-     "field": "internalTarget",
-     "from": "2026-06-09",
-     "to": "2026-07-30"
-    },
-    {
-     "at": "2026-04-01T16:35:26+05:30",
-     "field": "customerTarget",
-     "from": "2026-06-29",
-     "to": "2026-08-05"
-    },
-    {
-     "at": "2026-08-12T09:58:16+05:30",
-     "field": "resourceLockedTill",
-     "from": "2026-08-08",
-     "to": "2026-09-30"
-    },
-    {
-     "at": "2026-08-12T09:58:16+05:30",
-     "field": "internalTarget",
-     "from": "2026-07-30",
-     "to": "2026-08-31"
-    },
-    {
-     "at": "2026-08-12T09:58:16+05:30",
-     "field": "customerTarget",
-     "from": "2026-08-05",
-     "to": "2026-09-15"
-    },
-    {
-     "at": "2026-08-28T12:41:33+05:30",
-     "field": "resourceLockedTill",
-     "from": "2026-09-30",
-     "to": "2026-10-31"
-    },
-    {
-     "at": "2026-08-28T12:41:33+05:30",
-     "field": "customerTarget",
-     "from": "2026-09-15",
-     "to": "2026-10-02"
-    },
-    {
-     "at": "2026-08-28T12:41:44+05:30",
-     "field": "internalTarget",
-     "from": "2026-08-31",
-     "to": "2026-09-30"
-    },
-    {
-     "at": "2026-08-28T12:42:03+05:30",
-     "field": "resourceLockedFrom",
-     "from": "2026-03-23",
-     "to": "2026-08-03"
-    },
-    {
-     "at": "2026-10-21T15:40:20+05:30",
-     "field": "internalTarget",
-     "from": "2026-09-30",
-     "to": "2026-10-26"
-    },
-    {
-     "at": "2026-10-21T15:40:20+05:30",
-     "field": "customerTarget",
-     "from": "2026-10-02",
-     "to": "2026-10-29"
-    },
-    {
-     "at": "2026-11-03T10:00:40+05:30",
-     "field": "resourceLockedTill",
-     "from": "2026-10-31",
-     "to": "2026-11-30"
-    },
-    {
-     "at": "2026-11-03T10:00:40+05:30",
-     "field": "customerTarget",
-     "from": "2026-10-29",
-     "to": "2026-11-30"
-    },
-    {
-     "at": "2026-11-27T12:53:14+05:30",
-     "field": "resourceLockedTill",
-     "from": "2026-11-30",
-     "to": "2026-12-30"
-    },
-    {
-     "at": "2026-11-27T12:53:14+05:30",
-     "field": "internalTarget",
-     "from": "2026-10-26",
-     "to": "2026-12-28"
-    },
-    {
-     "at": "2026-11-27T12:53:14+05:30",
-     "field": "customerTarget",
-     "from": "2026-11-30",
-     "to": "2026-12-30"
-    }
-   ]
-  },
-  "3A-VA1-26035": {
-   "projectName": "3A-VA1-26035-Varroc-Stator Housing Shrink Fitting",
-   "firstSeenAt": "2026-04-01T14:49:11+05:30",
-   "source": "history",
-   "baseline": {
-    "resourceLockedFrom": "2026-04-02",
-    "resourceLockedTill": "2026-06-30",
-    "internalTarget": "2026-05-31",
-    "customerTarget": "2026-05-28"
-   },
-   "baselineAt": {
-    "resourceLockedFrom": "2026-04-01T14:49:11+05:30",
-    "resourceLockedTill": "2026-04-01T14:49:11+05:30",
-    "internalTarget": "2026-04-01T14:49:11+05:30",
-    "customerTarget": "2026-04-01T14:49:11+05:30"
-   },
-   "changes": [
-    {
-     "at": "2026-04-01T16:30:02+05:30",
-     "field": "resourceLockedFrom",
-     "from": "2026-04-02",
-     "to": "2026-03-30"
-    },
-    {
-     "at": "2026-04-01T16:30:02+05:30",
-     "field": "internalTarget",
-     "from": "2026-05-31",
-     "to": "2026-05-20"
-    },
-    {
-     "at": "2026-04-01T16:30:02+05:30",
-     "field": "customerTarget",
-     "from": "2026-05-28",
-     "to": "2026-06-10"
-    },
-    {
-     "at": "2026-04-24T13:25:51+05:30",
-     "field": "resourceLockedFrom",
-     "from": "2026-03-30",
-     "to": "2026-05-01"
-    },
-    {
-     "at": "2026-04-24T13:25:51+05:30",
-     "field": "resourceLockedTill",
-     "from": "2026-06-30",
-     "to": "2026-07-31"
-    },
-    {
-     "at": "2026-04-24T13:25:51+05:30",
-     "field": "internalTarget",
-     "from": "2026-05-20",
-     "to": "2026-06-17"
-    },
-    {
-     "at": "2026-04-24T13:25:51+05:30",
-     "field": "customerTarget",
-     "from": "2026-06-10",
-     "to": "2026-06-26"
-    }
-   ]
-  },
-  "3A-GB1-26007": {
-   "projectName": "3A-GB1-26007_GE_Pressure Tester",
-   "firstSeenAt": "2026-04-01T16:05:54+05:30",
-   "source": "history",
-   "baseline": {
-    "resourceLockedFrom": "2026-03-30",
-    "resourceLockedTill": "2026-05-20",
-    "internalTarget": "2026-05-06",
-    "customerTarget": "2026-05-11"
-   },
-   "baselineAt": {
-    "resourceLockedFrom": "2026-04-01T16:05:54+05:30",
-    "resourceLockedTill": "2026-04-01T16:05:54+05:30",
-    "internalTarget": "2026-04-01T16:05:54+05:30",
-    "customerTarget": "2026-04-01T16:05:54+05:30"
-   },
-   "changes": [
-    {
-     "at": "2026-04-28T13:01:18+05:30",
-     "field": "resourceLockedTill",
-     "from": "2026-05-20",
-     "to": "2026-05-31"
-    },
-    {
-     "at": "2026-08-25T12:49:48+05:30",
-     "field": "resourceLockedFrom",
-     "from": "2026-03-30",
-     "to": "2026-08-25"
-    },
-    {
-     "at": "2026-08-25T12:49:48+05:30",
-     "field": "resourceLockedTill",
-     "from": "2026-05-31",
-     "to": "2026-09-30"
-    },
-    {
-     "at": "2026-08-25T12:49:48+05:30",
-     "field": "internalTarget",
-     "from": "2026-05-06",
-     "to": "2026-09-15"
-    },
-    {
-     "at": "2026-08-25T12:49:48+05:30",
-     "field": "customerTarget",
-     "from": "2026-05-11",
-     "to": "2026-09-14"
-    },
-    {
-     "at": "2026-10-05T22:26:37+05:30",
-     "field": "resourceLockedTill",
-     "from": "2026-09-30",
-     "to": "2026-10-09"
-    },
-    {
-     "at": "2026-10-05T22:26:37+05:30",
-     "field": "internalTarget",
-     "from": "2026-09-15",
-     "to": "2026-10-07"
-    },
-    {
-     "at": "2026-10-05T22:26:37+05:30",
-     "field": "customerTarget",
-     "from": "2026-09-14",
-     "to": "2026-10-08"
-    },
-    {
-     "at": "2026-10-21T15:41:30+05:30",
-     "field": "resourceLockedTill",
-     "from": "2026-10-09",
-     "to": "2026-10-30"
-    },
-    {
-     "at": "2026-10-21T15:41:30+05:30",
-     "field": "internalTarget",
-     "from": "2026-10-07",
-     "to": "2026-10-26"
-    },
-    {
-     "at": "2026-10-21T15:41:30+05:30",
-     "field": "customerTarget",
-     "from": "2026-10-08",
-     "to": "2026-10-28"
-    },
-    {
-     "at": "2026-10-30T16:40:29+05:30",
-     "field": "resourceLockedFrom",
-     "from": "2026-08-25",
-     "to": "2026-10-05"
-    },
-    {
-     "at": "2026-10-30T16:40:29+05:30",
-     "field": "resourceLockedTill",
-     "from": "2026-10-30",
-     "to": "2026-12-11"
-    },
-    {
-     "at": "2026-10-30T16:40:29+05:30",
-     "field": "internalTarget",
-     "from": "2026-10-26",
-     "to": "2026-12-07"
-    },
-    {
-     "at": "2026-10-30T16:40:29+05:30",
-     "field": "customerTarget",
-     "from": "2026-10-28",
-     "to": "2026-11-06"
-    },
-    {
-     "at": "2026-11-03T13:24:19+05:30",
-     "field": "customerTarget",
-     "from": "2026-11-06",
-     "to": "2026-11-30"
-    },
-    {
-     "at": "2026-11-27T12:53:33+05:30",
-     "field": "resourceLockedTill",
-     "from": "2026-12-11",
-     "to": "2026-12-12"
-    },
-    {
-     "at": "2026-11-27T12:53:33+05:30",
-     "field": "customerTarget",
-     "from": "2026-11-30",
-     "to": "2026-12-11"
-    }
-   ]
-  },
-  "3A-TC-26039": {
-   "projectName": "3A-TC-26039_Assy_Stn_for_46P_and_6P_Connector",
-   "firstSeenAt": "2026-04-07T13:07:11+05:30",
-   "source": "history",
-   "baseline": {
-    "resourceLockedFrom": "2026-04-08",
-    "resourceLockedTill": "2026-06-30",
-    "internalTarget": "2026-05-20",
-    "customerTarget": "2026-06-01"
-   },
-   "baselineAt": {
-    "resourceLockedFrom": "2026-04-07T13:07:11+05:30",
-    "resourceLockedTill": "2026-04-07T13:07:11+05:30",
-    "internalTarget": "2026-04-07T13:07:11+05:30",
-    "customerTarget": "2026-04-07T13:07:11+05:30"
-   },
-   "changes": [
-    {
-     "at": "2026-07-10T17:43:21+05:30",
-     "field": "resourceLockedTill",
-     "from": "2026-06-30",
-     "to": "2026-08-30"
-    },
-    {
-     "at": "2026-07-10T17:43:21+05:30",
-     "field": "internalTarget",
-     "from": "2026-05-20",
-     "to": "2026-07-25"
-    },
-    {
-     "at": "2026-07-10T17:43:21+05:30",
-     "field": "customerTarget",
-     "from": "2026-06-01",
-     "to": "2026-07-28"
-    },
-    {
-     "at": "2026-08-02T18:34:30+05:30",
-     "field": "internalTarget",
-     "from": "2026-07-25",
-     "to": "2026-08-11"
-    },
-    {
-     "at": "2026-08-02T18:34:30+05:30",
-     "field": "customerTarget",
-     "from": "2026-07-28",
-     "to": "2026-08-15"
-    },
-    {
-     "at": "2026-08-18T16:38:21+05:30",
-     "field": "resourceLockedTill",
-     "from": "2026-08-30",
-     "to": "2026-08-31"
-    },
-    {
-     "at": "2026-08-18T16:38:21+05:30",
-     "field": "internalTarget",
-     "from": "2026-08-11",
-     "to": "2026-08-18"
-    },
-    {
-     "at": "2026-08-18T16:38:21+05:30",
-     "field": "customerTarget",
-     "from": "2026-08-15",
-     "to": "2026-08-21"
-    },
-    {
-     "at": "2026-08-29T16:10:39+05:30",
-     "field": "resourceLockedTill",
-     "from": "2026-08-31",
-     "to": "2026-09-04"
-    },
-    {
-     "at": "2026-08-29T16:10:39+05:30",
-     "field": "customerTarget",
-     "from": "2026-08-21",
-     "to": "2026-08-29"
-    },
-    {
-     "at": "2026-09-01T13:01:13+05:30",
-     "field": "internalTarget",
-     "from": "2026-08-18",
-     "to": "2026-09-03"
-    },
-    {
-     "at": "2026-09-01T13:01:13+05:30",
-     "field": "customerTarget",
-     "from": "2026-08-29",
-     "to": "2026-09-03"
-    },
-    {
-     "at": "2026-09-04T09:56:28+05:30",
-     "field": "resourceLockedTill",
-     "from": "2026-09-04",
-     "to": "2026-09-11"
-    },
-    {
-     "at": "2026-09-04T09:56:28+05:30",
-     "field": "customerTarget",
-     "from": "2026-09-03",
-     "to": "2026-09-08"
-    },
-    {
-     "at": "2026-10-26T17:43:35+05:30",
-     "field": "resourceLockedTill",
-     "from": "2026-09-11",
-     "to": "2026-10-30"
-    },
-    {
-     "at": "2026-10-26T17:43:35+05:30",
-     "field": "internalTarget",
-     "from": "2026-09-03",
-     "to": "2026-10-27"
-    },
-    {
-     "at": "2026-10-26T17:43:35+05:30",
-     "field": "customerTarget",
-     "from": "2026-09-08",
-     "to": "2026-10-29"
-    },
-    {
-     "at": "2026-11-03T13:26:49+05:30",
-     "field": "resourceLockedTill",
-     "from": "2026-10-30",
-     "to": "2026-11-20"
-    },
-    {
-     "at": "2026-11-03T13:26:49+05:30",
-     "field": "internalTarget",
-     "from": "2026-10-27",
-     "to": "2026-11-16"
-    },
-    {
-     "at": "2026-11-03T13:26:49+05:30",
-     "field": "customerTarget",
-     "from": "2026-10-29",
-     "to": "2026-11-20"
-    },
-    {
-     "at": "2026-11-24T17:17:12+05:30",
-     "field": "resourceLockedTill",
-     "from": "2026-11-20",
-     "to": "2026-12-18"
-    },
-    {
-     "at": "2026-11-24T17:17:12+05:30",
-     "field": "internalTarget",
-     "from": "2026-11-16",
-     "to": "2026-12-14"
-    },
-    {
-     "at": "2026-11-24T17:17:12+05:30",
-     "field": "customerTarget",
-     "from": "2026-11-20",
-     "to": "2026-12-17"
-    }
-   ]
-  },
-  "3A-TC1-26039": {
-   "projectName": "3A-TC1-26039_TE_46P and 6P Assembly",
-   "firstSeenAt": "2026-04-08T09:59:01+05:30",
-   "source": "history",
-   "baseline": {
-    "resourceLockedFrom": "2026-04-07",
-    "resourceLockedTill": "2026-06-30",
-    "internalTarget": "2026-05-20",
-    "customerTarget": "2026-06-16"
-   },
-   "baselineAt": {
-    "resourceLockedFrom": "2026-04-08T09:59:01+05:30",
-    "resourceLockedTill": "2026-04-08T09:59:01+05:30",
-    "internalTarget": "2026-04-08T09:59:01+05:30",
-    "customerTarget": "2026-04-08T09:59:01+05:30"
-   },
-   "changes": [
-    {
-     "at": "2026-04-21T21:43:25+05:30",
-     "field": "resourceLockedFrom",
-     "from": "2026-04-07",
-     "to": "2026-04-16"
-    },
-    {
-     "at": "2026-04-21T21:43:25+05:30",
-     "field": "internalTarget",
-     "from": "2026-05-20",
-     "to": "2026-06-30"
-    },
-    {
-     "at": "2026-04-21T21:43:25+05:30",
-     "field": "customerTarget",
-     "from": "2026-06-16",
-     "to": "2026-06-30"
-    },
-    {
-     "at": "2026-12-09T10:25:42+05:30",
-     "field": "resourceLockedFrom",
-     "from": "2026-04-16",
-     "to": "2026-03-09"
-    },
-    {
-     "at": "2026-12-09T10:25:42+05:30",
-     "field": "resourceLockedTill",
-     "from": "2026-06-30",
-     "to": "2026-12-10"
-    },
-    {
-     "at": "2026-12-09T10:25:42+05:30",
-     "field": "internalTarget",
-     "from": "2026-06-30",
-     "to": "2026-12-08"
-    },
-    {
-     "at": "2026-12-09T10:25:42+05:30",
-     "field": "customerTarget",
-     "from": "2026-06-30",
-     "to": "2026-12-09"
-    }
-   ]
-  },
-  "3A-AD1-26046": {
-   "projectName": "3A-AD1-26046-ASAHI DENSO-Switch Endurance Testing Station",
-   "firstSeenAt": "2026-04-21T21:38:02+05:30",
-   "source": "history",
-   "baseline": {
-    "resourceLockedFrom": "2026-04-21",
-    "resourceLockedTill": "2026-06-30",
-    "internalTarget": "2026-05-28",
-    "customerTarget": "2026-05-31"
-   },
-   "baselineAt": {
-    "resourceLockedFrom": "2026-04-21T21:38:02+05:30",
-    "resourceLockedTill": "2026-04-21T21:38:02+05:30",
-    "internalTarget": "2026-04-21T21:38:02+05:30",
-    "customerTarget": "2026-04-21T21:38:02+05:30"
-   },
-   "changes": [
-    {
-     "at": "2026-06-17T10:53:27+05:30",
-     "field": "resourceLockedTill",
-     "from": "2026-06-30",
-     "to": "2026-07-30"
-    },
-    {
-     "at": "2026-06-17T10:53:27+05:30",
-     "field": "internalTarget",
-     "from": "2026-05-28",
-     "to": "2026-07-15"
-    },
-    {
-     "at": "2026-06-17T10:53:27+05:30",
-     "field": "customerTarget",
-     "from": "2026-05-31",
-     "to": "2026-07-28"
-    },
-    {
-     "at": "2026-06-18T09:57:56+05:30",
-     "field": "resourceLockedFrom",
-     "from": "2026-04-21",
-     "to": "2026-06-16"
-    },
-    {
-     "at": "2026-08-03T11:37:38+05:30",
-     "field": "resourceLockedFrom",
-     "from": "2026-06-16",
-     "to": "2026-07-20"
-    },
-    {
-     "at": "2026-08-03T11:37:38+05:30",
-     "field": "resourceLockedTill",
-     "from": "2026-07-30",
-     "to": "2026-08-14"
-    },
-    {
-     "at": "2026-08-03T11:37:38+05:30",
-     "field": "internalTarget",
-     "from": "2026-07-15",
-     "to": "2026-08-06"
-    },
-    {
-     "at": "2026-08-03T11:37:38+05:30",
-     "field": "customerTarget",
-     "from": "2026-07-28",
-     "to": "2026-07-31"
-    },
-    {
-     "at": "2026-09-01T12:37:30+05:30",
-     "field": "resourceLockedTill",
-     "from": "2026-08-14",
-     "to": "2026-09-02"
-    },
-    {
-     "at": "2026-09-02T10:55:59+05:30",
-     "field": "resourceLockedTill",
-     "from": "2026-09-02",
-     "to": "2026-09-11"
-    }
-   ]
-  },
-  "3A-VA1-26001": {
-   "projectName": "3A-VA1-26001-LN2 Shrink fitting & Stator housing assembly new variant addition - AE110E",
-   "firstSeenAt": "2026-04-24T13:24:35+05:30",
-   "source": "history",
-   "baseline": {
-    "resourceLockedFrom": "2026-04-09",
-    "resourceLockedTill": "2026-07-30",
-    "internalTarget": "2026-06-10",
-    "customerTarget": "2026-06-30"
-   },
-   "baselineAt": {
-    "resourceLockedFrom": "2026-04-24T13:24:35+05:30",
-    "resourceLockedTill": "2026-04-24T13:24:35+05:30",
-    "internalTarget": "2026-04-24T13:24:35+05:30",
-    "customerTarget": "2026-04-24T13:24:35+05:30"
-   },
-   "changes": []
-  },
-  "3A-S03-25066": {
-   "projectName": "3A-S03-25066 - D8 Press-in Blind Hole Receptacle - Auto Assembly - SouthCo",
-   "firstSeenAt": "2026-04-28T13:02:05+05:30",
-   "source": "history",
-   "baseline": {
-    "resourceLockedFrom": "2025-11-01",
-    "resourceLockedTill": "2026-04-30",
-    "internalTarget": "2026-04-29",
-    "customerTarget": "2026-04-30"
-   },
-   "baselineAt": {
-    "resourceLockedFrom": "2026-04-28T13:02:05+05:30",
-    "resourceLockedTill": "2026-04-28T13:02:05+05:30",
-    "internalTarget": "2026-04-28T13:02:05+05:30",
-    "customerTarget": "2026-04-28T13:02:05+05:30"
-   },
-   "changes": [
-    {
-     "at": "2026-08-18T16:39:46+05:30",
-     "field": "resourceLockedTill",
-     "from": "2026-04-30",
-     "to": "2026-09-30"
-    },
-    {
-     "at": "2026-08-18T16:39:46+05:30",
-     "field": "internalTarget",
-     "from": "2026-04-29",
-     "to": "2026-08-28"
-    },
-    {
-     "at": "2026-08-18T16:39:46+05:30",
-     "field": "customerTarget",
-     "from": "2026-04-30",
-     "to": "2026-08-31"
-    },
-    {
-     "at": "2026-10-06T10:48:30+05:30",
-     "field": "resourceLockedTill",
-     "from": "2026-09-30",
-     "to": "2026-10-16"
-    },
-    {
-     "at": "2026-10-06T10:48:30+05:30",
-     "field": "internalTarget",
-     "from": "2026-08-28",
-     "to": "2026-10-12"
-    },
-    {
-     "at": "2026-10-06T10:48:30+05:30",
-     "field": "customerTarget",
-     "from": "2026-08-31",
-     "to": "2026-10-14"
-    },
-    {
-     "at": "2026-10-26T17:44:10+05:30",
-     "field": "internalTarget",
-     "from": "2026-10-12",
-     "to": "2026-10-27"
-    },
-    {
-     "at": "2026-10-26T17:44:10+05:30",
-     "field": "customerTarget",
-     "from": "2026-10-14",
-     "to": "2026-10-30"
-    },
-    {
-     "at": "2026-11-03T13:26:03+05:30",
-     "field": "resourceLockedTill",
-     "from": "2026-10-16",
-     "to": "2026-11-30"
-    },
-    {
-     "at": "2026-11-03T13:26:03+05:30",
-     "field": "internalTarget",
-     "from": "2026-10-27",
-     "to": "2026-11-22"
-    },
-    {
-     "at": "2026-11-03T13:26:03+05:30",
-     "field": "customerTarget",
-     "from": "2026-10-30",
-     "to": "2026-11-27"
-    },
-    {
-     "at": "2026-11-24T17:14:21+05:30",
-     "field": "resourceLockedTill",
-     "from": "2026-11-30",
-     "to": "2026-12-18"
-    },
-    {
-     "at": "2026-11-24T17:14:21+05:30",
-     "field": "internalTarget",
-     "from": "2026-11-22",
-     "to": "2026-12-07"
-    },
-    {
-     "at": "2026-11-24T17:14:21+05:30",
-     "field": "customerTarget",
-     "from": "2026-11-27",
-     "to": "2026-12-11"
-    }
-   ]
-  },
-  "3A-IS1-26051": {
-   "projectName": "3A-IS1-26051 Final Line Filling Equipment Interlinking with Conveyor.",
-   "firstSeenAt": "2026-05-04T20:54:23+05:30",
-   "source": "history",
-   "baseline": {
-    "resourceLockedFrom": "2026-05-01",
-    "resourceLockedTill": "2026-05-31",
-    "internalTarget": "2026-05-23",
-    "customerTarget": "2026-05-23"
-   },
-   "baselineAt": {
-    "resourceLockedFrom": "2026-05-04T20:54:23+05:30",
-    "resourceLockedTill": "2026-05-04T20:54:23+05:30",
-    "internalTarget": "2026-05-04T20:54:23+05:30",
-    "customerTarget": "2026-05-04T20:54:23+05:30"
-   },
-   "changes": [
-    {
-     "at": "2026-05-07T17:10:48+05:30",
-     "field": "internalTarget",
-     "from": "2026-05-23",
-     "to": "2026-05-25"
-    },
-    {
-     "at": "2026-05-07T17:10:48+05:30",
-     "field": "customerTarget",
-     "from": "2026-05-23",
-     "to": "2026-05-28"
-    },
-    {
-     "at": "2026-05-08T19:01:15+05:30",
-     "field": "internalTarget",
-     "from": "2026-05-25",
-     "to": "2026-05-23"
-    },
-    {
-     "at": "2026-05-08T19:01:15+05:30",
-     "field": "customerTarget",
-     "from": "2026-05-28",
-     "to": "2026-05-23"
-    },
-    {
-     "at": "2026-05-27T11:51:20+05:30",
-     "field": "resourceLockedFrom",
-     "from": "2026-05-01",
-     "to": "2026-05-18"
-    },
-    {
-     "at": "2026-05-27T11:51:20+05:30",
-     "field": "resourceLockedTill",
-     "from": "2026-05-31",
-     "to": "2026-06-29"
-    },
-    {
-     "at": "2026-05-27T11:51:20+05:30",
-     "field": "internalTarget",
-     "from": "2026-05-23",
-     "to": "2026-06-19"
-    },
-    {
-     "at": "2026-05-27T11:51:20+05:30",
-     "field": "customerTarget",
-     "from": "2026-05-23",
-     "to": "2026-06-30"
-    },
-    {
-     "at": "2026-07-10T17:44:58+05:30",
-     "field": "resourceLockedFrom",
-     "from": "2026-05-18",
-     "to": "2026-06-01"
-    },
-    {
-     "at": "2026-07-10T17:44:58+05:30",
-     "field": "resourceLockedTill",
-     "from": "2026-06-29",
-     "to": "2026-06-30"
-    },
-    {
-     "at": "2026-07-10T17:44:58+05:30",
-     "field": "internalTarget",
-     "from": "2026-06-19",
-     "to": "2026-06-28"
-    }
-   ]
-  },
-  "3A-AV1-25120": {
-   "projectName": "3A-AV1-25120-Eddy Current Testing Equipment",
-   "firstSeenAt": "2026-05-07T16:58:26+05:30",
-   "source": "history",
-   "baseline": {
-    "resourceLockedFrom": "2026-05-01",
-    "resourceLockedTill": "2026-08-30",
-    "internalTarget": "2026-06-15",
-    "customerTarget": "2026-06-28"
-   },
-   "baselineAt": {
-    "resourceLockedFrom": "2026-05-07T16:58:26+05:30",
-    "resourceLockedTill": "2026-05-07T16:58:26+05:30",
-    "internalTarget": "2026-05-07T16:58:26+05:30",
-    "customerTarget": "2026-05-07T16:58:26+05:30"
-   },
-   "changes": [
-    {
-     "at": "2026-06-17T10:52:12+05:30",
-     "field": "internalTarget",
-     "from": "2026-06-15",
-     "to": "2026-07-15"
-    },
-    {
-     "at": "2026-06-17T10:52:12+05:30",
-     "field": "customerTarget",
-     "from": "2026-06-28",
-     "to": "2026-07-28"
-    },
-    {
-     "at": "2026-06-17T10:52:36+05:30",
-     "field": "resourceLockedTill",
-     "from": "2026-08-30",
-     "to": "2026-07-30"
-    },
-    {
-     "at": "2026-07-16T11:04:20+05:30",
-     "field": "resourceLockedFrom",
-     "from": "2026-05-01",
-     "to": "2026-05-13"
-    },
-    {
-     "at": "2026-07-16T11:04:20+05:30",
-     "field": "resourceLockedTill",
-     "from": "2026-07-30",
-     "to": "2026-07-31"
-    },
-    {
-     "at": "2026-07-16T11:04:20+05:30",
-     "field": "internalTarget",
-     "from": "2026-07-15",
-     "to": "2026-07-21"
-    },
-    {
-     "at": "2026-08-04T05:56:58+05:30",
-     "field": "internalTarget",
-     "from": "2026-07-21",
-     "to": "2026-08-08"
-    },
-    {
-     "at": "2026-08-04T05:56:58+05:30",
-     "field": "customerTarget",
-     "from": "2026-07-28",
-     "to": "2026-08-10"
-    },
-    {
-     "at": "2026-08-24T13:27:20+05:30",
-     "field": "resourceLockedFrom",
-     "from": "2026-05-13",
-     "to": "2026-07-01"
-    },
-    {
-     "at": "2026-08-24T13:27:20+05:30",
-     "field": "resourceLockedTill",
-     "from": "2026-07-31",
-     "to": "2026-08-22"
-    },
-    {
-     "at": "2026-08-24T13:27:20+05:30",
-     "field": "internalTarget",
-     "from": "2026-08-08",
-     "to": "2026-08-18"
-    },
-    {
-     "at": "2026-08-24T13:27:20+05:30",
-     "field": "customerTarget",
-     "from": "2026-08-10",
-     "to": "2026-08-21"
-    },
-    {
-     "at": "2026-08-24T16:29:39+05:30",
-     "field": "resourceLockedFrom",
-     "from": "2026-07-01",
-     "to": "2026-08-01"
-    },
-    {
-     "at": "2026-08-24T16:39:52+05:30",
-     "field": "resourceLockedFrom",
-     "from": "2026-08-01",
-     "to": "2026-08-19"
-    },
-    {
-     "at": "2026-08-24T16:39:52+05:30",
-     "field": "internalTarget",
-     "from": "2026-08-18",
-     "to": "2026-08-19"
-    },
-    {
-     "at": "2026-08-24T16:42:05+05:30",
-     "field": "resourceLockedFrom",
-     "from": "2026-08-19",
-     "to": "2026-08-10"
-    }
-   ]
-  },
-  "3A-IE1-26042": {
-   "projectName": "3A-IE1-26042 & 3A-IE1-26043 -INDIC-Wave Soldering Machine Conveyor Assembly -Misumi & Bosch",
-   "firstSeenAt": "2026-05-12T10:44:26+05:30",
-   "source": "history",
-   "baseline": {
-    "resourceLockedFrom": "2026-05-01",
-    "resourceLockedTill": "2026-07-31",
-    "internalTarget": "2026-06-30",
-    "customerTarget": "2026-07-02"
-   },
-   "baselineAt": {
-    "resourceLockedFrom": "2026-05-12T10:44:26+05:30",
-    "resourceLockedTill": "2026-05-12T10:44:26+05:30",
-    "internalTarget": "2026-05-12T10:44:26+05:30",
-    "customerTarget": "2026-05-12T10:44:26+05:30"
-   },
-   "changes": []
-  },
-  "3A-CC1-26040": {
-   "projectName": "[3A-CC1-26040] Classified Cycling-7SP HUB ASSEMBLY & EO",
-   "firstSeenAt": "2026-05-27T11:50:16+05:30",
-   "source": "history",
-   "baseline": {
-    "resourceLockedFrom": "2026-05-26",
-    "resourceLockedTill": "2026-07-31",
-    "internalTarget": "2026-06-30",
-    "customerTarget": "2026-06-26"
-   },
-   "baselineAt": {
-    "resourceLockedFrom": "2026-05-27T11:50:16+05:30",
-    "resourceLockedTill": "2026-05-27T11:50:16+05:30",
-    "internalTarget": "2026-05-27T11:50:16+05:30",
-    "customerTarget": "2026-05-27T11:50:16+05:30"
-   },
-   "changes": [
-    {
-     "at": "2026-08-03T11:35:56+05:30",
-     "field": "resourceLockedTill",
-     "from": "2026-07-31",
-     "to": "2026-09-30"
-    },
-    {
-     "at": "2026-08-03T11:35:56+05:30",
-     "field": "internalTarget",
-     "from": "2026-06-30",
-     "to": "2026-09-23"
-    },
-    {
-     "at": "2026-08-03T11:35:56+05:30",
-     "field": "customerTarget",
-     "from": "2026-06-26",
-     "to": "2026-09-26"
-    },
-    {
-     "at": "2026-08-18T10:59:06+05:30",
-     "field": "resourceLockedFrom",
-     "from": "2026-05-26",
-     "to": "2026-08-03"
-    },
-    {
-     "at": "2026-09-21T12:15:43+05:30",
-     "field": "resourceLockedTill",
-     "from": "2026-09-30",
-     "to": "2026-10-30"
-    },
-    {
-     "at": "2026-09-21T12:15:43+05:30",
-     "field": "internalTarget",
-     "from": "2026-09-23",
-     "to": "2026-09-30"
-    },
-    {
-     "at": "2026-09-21T12:15:43+05:30",
-     "field": "customerTarget",
-     "from": "2026-09-26",
-     "to": "2026-10-08"
-    },
-    {
-     "at": "2026-10-14T13:54:37+05:30",
-     "field": "resourceLockedFrom",
-     "from": "2026-08-03",
-     "to": "2026-09-08"
-    },
-    {
-     "at": "2026-10-14T13:54:37+05:30",
-     "field": "resourceLockedTill",
-     "from": "2026-10-30",
-     "to": "2026-11-30"
-    },
-    {
-     "at": "2026-10-14T13:54:37+05:30",
-     "field": "internalTarget",
-     "from": "2026-09-30",
-     "to": "2026-10-28"
-    },
-    {
-     "at": "2026-10-14T13:54:37+05:30",
-     "field": "customerTarget",
-     "from": "2026-10-08",
-     "to": "2026-10-30"
-    },
-    {
-     "at": "2026-10-26T17:47:10+05:30",
-     "field": "internalTarget",
-     "from": "2026-10-28",
-     "to": "2026-11-16"
-    },
-    {
-     "at": "2026-10-26T17:47:10+05:30",
-     "field": "customerTarget",
-     "from": "2026-10-30",
-     "to": "2026-11-20"
-    },
-    {
-     "at": "2026-11-18T10:22:30+05:30",
-     "field": "internalTarget",
-     "from": "2026-11-16",
-     "to": "2026-11-19"
-    },
-    {
-     "at": "2026-11-24T17:10:22+05:30",
-     "field": "resourceLockedFrom",
-     "from": "2026-09-08",
-     "to": "2026-11-16"
-    },
-    {
-     "at": "2026-11-24T17:10:22+05:30",
-     "field": "internalTarget",
-     "from": "2026-11-19",
-     "to": "2026-11-25"
-    },
-    {
-     "at": "2026-11-24T17:10:22+05:30",
-     "field": "customerTarget",
-     "from": "2026-11-20",
-     "to": "2026-11-27"
-    },
-    {
-     "at": "2026-11-24T17:18:13+05:30",
-     "field": "internalTarget",
-     "from": "2026-11-25",
-     "to": "2026-11-27"
-    },
-    {
-     "at": "2026-11-24T17:18:13+05:30",
-     "field": "customerTarget",
-     "from": "2026-11-27",
-     "to": "2026-11-30"
-    },
-    {
-     "at": "2026-11-27T12:55:28+05:30",
-     "field": "resourceLockedTill",
-     "from": "2026-11-30",
-     "to": "2026-12-18"
-    },
-    {
-     "at": "2026-11-27T12:55:28+05:30",
-     "field": "internalTarget",
-     "from": "2026-11-27",
-     "to": "2026-12-14"
-    },
-    {
-     "at": "2026-11-27T12:55:28+05:30",
-     "field": "customerTarget",
-     "from": "2026-11-30",
-     "to": "2026-12-18"
-    },
-    {
-     "at": "2026-12-01T09:54:12+05:30",
-     "field": "resourceLockedTill",
-     "from": "2026-12-18",
-     "to": "2026-12-12"
-    },
-    {
-     "at": "2026-12-01T09:54:12+05:30",
-     "field": "internalTarget",
-     "from": "2026-12-14",
-     "to": "2026-12-07"
-    },
-    {
-     "at": "2026-12-01T09:54:12+05:30",
-     "field": "customerTarget",
-     "from": "2026-12-18",
-     "to": "2026-12-10"
-    },
-    {
-     "at": "2026-12-20T10:13:52+05:30",
-     "field": "resourceLockedTill",
-     "from": "2026-12-12",
-     "to": "2026-12-25"
-    },
-    {
-     "at": "2026-12-20T10:13:52+05:30",
-     "field": "internalTarget",
-     "from": "2026-12-07",
-     "to": "2026-12-21"
-    },
-    {
-     "at": "2026-12-20T10:13:52+05:30",
-     "field": "customerTarget",
-     "from": "2026-12-10",
-     "to": "2026-12-24"
-    }
-   ]
-  },
-  "3A-SO1-25025": {
-   "projectName": "3A-SO1-25025_Bailer_Assembly",
-   "firstSeenAt": "2026-06-30T13:32:41+05:30",
-   "source": "history",
-   "baseline": {
-    "resourceLockedFrom": "2025-06-04",
-    "resourceLockedTill": "2026-07-31",
-    "internalTarget": "2026-07-17",
-    "customerTarget": "2026-07-20"
-   },
-   "baselineAt": {
-    "resourceLockedFrom": "2026-06-30T13:32:41+05:30",
-    "resourceLockedTill": "2026-06-30T13:32:41+05:30",
-    "internalTarget": "2026-06-30T13:32:41+05:30",
-    "customerTarget": "2026-06-30T13:32:41+05:30"
-   },
-   "changes": [
-    {
-     "at": "2026-08-18T17:02:55+05:30",
-     "field": "resourceLockedTill",
-     "from": "2026-07-31",
-     "to": "2026-08-31"
-    },
-    {
-     "at": "2026-08-18T17:02:55+05:30",
-     "field": "customerTarget",
-     "from": "2026-07-20",
-     "to": "2026-08-31"
-    },
-    {
-     "at": "2026-08-20T13:05:46+05:30",
-     "field": "resourceLockedFrom",
-     "from": "2025-06-04",
-     "to": "2025-08-04"
-    },
-    {
-     "at": "2026-08-20T13:05:46+05:30",
-     "field": "internalTarget",
-     "from": "2026-07-17",
-     "to": "2026-08-28"
-    },
-    {
-     "at": "2026-09-02T11:03:28+05:30",
-     "field": "resourceLockedTill",
-     "from": "2026-08-31",
-     "to": "2026-09-18"
-    },
-    {
-     "at": "2026-09-02T11:03:28+05:30",
-     "field": "customerTarget",
-     "from": "2026-08-31",
-     "to": "2026-09-10"
-    },
-    {
-     "at": "2026-11-04T09:38:48+05:30",
-     "field": "resourceLockedTill",
-     "from": "2026-09-18",
-     "to": "2026-11-30"
-    },
-    {
-     "at": "2026-11-04T09:38:48+05:30",
-     "field": "internalTarget",
-     "from": "2026-08-28",
-     "to": "2026-11-23"
-    },
-    {
-     "at": "2026-11-04T09:38:48+05:30",
-     "field": "customerTarget",
-     "from": "2026-09-10",
-     "to": "2026-11-27"
-    },
-    {
-     "at": "2026-11-27T12:54:24+05:30",
-     "field": "resourceLockedTill",
-     "from": "2026-11-30",
-     "to": "2026-12-30"
-    },
-    {
-     "at": "2026-11-27T12:54:24+05:30",
-     "field": "internalTarget",
-     "from": "2026-11-23",
-     "to": "2026-12-21"
-    },
-    {
-     "at": "2026-11-27T12:54:24+05:30",
-     "field": "customerTarget",
-     "from": "2026-11-27",
-     "to": "2026-12-24"
-    }
-   ]
-  },
-  "trumpfsheetbending": {
-   "projectName": "Trumpf Sheet Bending",
-   "firstSeenAt": "2026-07-27T16:49:17+05:30",
-   "source": "history",
-   "baseline": {
-    "resourceLockedFrom": "2026-07-27",
-    "resourceLockedTill": "2026-07-29",
-    "internalTarget": "2026-07-27",
-    "customerTarget": "2026-07-27"
-   },
-   "baselineAt": {
-    "resourceLockedFrom": "2026-07-27T16:49:17+05:30",
-    "resourceLockedTill": "2026-07-27T16:49:17+05:30",
-    "internalTarget": "2026-07-27T16:49:17+05:30",
-    "customerTarget": "2026-07-27T16:49:17+05:30"
-   },
-   "changes": []
-  },
-  "3A-JC2-26110": {
-   "projectName": "3A-JC2-26110-JCB India Limited-Drop Box Assembly Line",
-   "firstSeenAt": "2026-09-09T13:03:40+05:30",
-   "source": "history",
-   "baseline": {
-    "resourceLockedFrom": "2026-09-07",
-    "resourceLockedTill": "2026-11-30",
-    "internalTarget": "2026-10-20",
-    "customerTarget": "2026-10-23"
-   },
-   "baselineAt": {
-    "resourceLockedFrom": "2026-09-09T13:03:40+05:30",
-    "resourceLockedTill": "2026-09-09T13:03:40+05:30",
-    "internalTarget": "2026-09-09T13:03:40+05:30",
-    "customerTarget": "2026-09-09T13:03:40+05:30"
-   },
-   "changes": [
-    {
-     "at": "2026-10-26T17:45:03+05:30",
-     "field": "internalTarget",
-     "from": "2026-10-20",
-     "to": "2026-10-27"
-    },
-    {
-     "at": "2026-10-26T17:45:03+05:30",
-     "field": "customerTarget",
-     "from": "2026-10-23",
-     "to": "2026-10-29"
-    },
-    {
-     "at": "2026-11-03T13:25:31+05:30",
-     "field": "internalTarget",
-     "from": "2026-10-27",
-     "to": "2026-11-23"
-    },
-    {
-     "at": "2026-11-03T13:25:31+05:30",
-     "field": "customerTarget",
-     "from": "2026-10-29",
-     "to": "2026-11-27"
-    },
-    {
-     "at": "2026-11-27T12:53:50+05:30",
-     "field": "resourceLockedTill",
-     "from": "2026-11-30",
-     "to": "2026-12-30"
-    },
-    {
-     "at": "2026-11-27T12:53:50+05:30",
-     "field": "internalTarget",
-     "from": "2026-11-23",
-     "to": "2026-12-21"
-    },
-    {
-     "at": "2026-11-27T12:53:50+05:30",
-     "field": "customerTarget",
-     "from": "2026-11-27",
-     "to": "2026-12-25"
-    }
-   ]
-  },
-  "3A-CC1-26100": {
-   "projectName": "3A-CC1-26100 \u2013 Classified Cycling-Calibration Test Bench",
-   "firstSeenAt": "2026-09-16T10:06:25+05:30",
-   "source": "history",
-   "baseline": {
-    "resourceLockedFrom": "2026-09-11",
-    "resourceLockedTill": "2026-11-30",
-    "internalTarget": "2026-10-16",
-    "customerTarget": "2026-09-30"
-   },
-   "baselineAt": {
-    "resourceLockedFrom": "2026-09-16T10:06:25+05:30",
-    "resourceLockedTill": "2026-09-16T10:06:25+05:30",
-    "internalTarget": "2026-09-16T10:06:25+05:30",
-    "customerTarget": "2026-09-16T10:06:25+05:30"
-   },
-   "changes": [
-    {
-     "at": "2026-09-21T12:32:38+05:30",
-     "field": "customerTarget",
-     "from": "2026-09-30",
-     "to": "2026-10-28"
-    },
-    {
-     "at": "2026-11-03T13:22:34+05:30",
-     "field": "internalTarget",
-     "from": "2026-10-16",
-     "to": "2026-11-26"
-    },
-    {
-     "at": "2026-11-03T13:22:34+05:30",
-     "field": "customerTarget",
-     "from": "2026-10-28",
-     "to": "2026-11-30"
-    },
-    {
-     "at": "2026-11-27T12:55:07+05:30",
-     "field": "resourceLockedTill",
-     "from": "2026-11-30",
-     "to": "2026-12-31"
-    },
-    {
-     "at": "2026-11-27T12:55:07+05:30",
-     "field": "internalTarget",
-     "from": "2026-11-26",
-     "to": "2026-12-28"
-    },
-    {
-     "at": "2026-11-27T12:55:07+05:30",
-     "field": "customerTarget",
-     "from": "2026-11-30",
-     "to": "2026-12-30"
-    }
-   ]
-  },
-  "3A-RS1-26111": {
-   "projectName": "3A-RS1-26111 R-STAHL SHEET FOLLOWER PROJECT",
-   "firstSeenAt": "2026-09-21T12:20:13+05:30",
-   "source": "history",
-   "baseline": {
-    "resourceLockedFrom": "2026-09-21",
-    "resourceLockedTill": "2026-10-31",
-    "internalTarget": "2026-10-21",
-    "customerTarget": "2026-10-22"
-   },
-   "baselineAt": {
-    "resourceLockedFrom": "2026-09-21T12:20:13+05:30",
-    "resourceLockedTill": "2026-09-21T12:20:13+05:30",
-    "internalTarget": "2026-09-21T12:20:13+05:30",
-    "customerTarget": "2026-09-21T12:20:13+05:30"
-   },
-   "changes": []
-  },
-  "3A-GB1-25038": {
-   "projectName": "13) 3A-GB1-25038_(Type-1) Pressure Tester Machine for Ultrasound Probes",
-   "firstSeenAt": "2026-10-03T12:19:04+05:30",
-   "source": "history",
-   "baseline": {
-    "resourceLockedFrom": "2026-09-08",
-    "resourceLockedTill": "2026-10-16",
-    "internalTarget": "2026-10-07",
-    "customerTarget": "2026-10-09"
-   },
-   "baselineAt": {
-    "resourceLockedFrom": "2026-10-03T12:19:04+05:30",
-    "resourceLockedTill": "2026-10-03T12:19:04+05:30",
-    "internalTarget": "2026-10-03T12:19:04+05:30",
-    "customerTarget": "2026-10-03T12:19:04+05:30"
-   },
-   "changes": []
-  },
-  "3A-SL1-26070": {
-   "projectName": "3A-SL1-26070 - Summit Laemchabang-New Vacuum Cold Press Machine",
-   "firstSeenAt": "2026-11-10T11:48:24+05:30",
-   "source": "history",
-   "baseline": {
-    "resourceLockedFrom": "2026-11-06",
-    "resourceLockedTill": "2026-12-31",
-    "internalTarget": "2026-12-07",
-    "customerTarget": "2026-12-11"
-   },
-   "baselineAt": {
-    "resourceLockedFrom": "2026-11-10T11:48:24+05:30",
-    "resourceLockedTill": "2026-11-10T11:48:24+05:30",
-    "internalTarget": "2026-11-10T11:48:24+05:30",
-    "customerTarget": "2026-11-10T11:48:24+05:30"
-   },
-   "changes": []
-  },
-  "3A-JC2-26138": {
-   "projectName": "3A-JC2-26138- JCB INDIA LIMITED-3400011150_Front axle facility relayout",
-   "firstSeenAt": "2026-12-03T10:04:06+05:30",
-   "source": "history",
-   "baseline": {
-    "resourceLockedFrom": "2026-12-02",
-    "resourceLockedTill": "2027-01-31",
-    "internalTarget": "2027-01-26",
-    "customerTarget": "2027-01-29"
-   },
-   "baselineAt": {
-    "resourceLockedFrom": "2026-12-03T10:04:06+05:30",
-    "resourceLockedTill": "2026-12-03T10:04:06+05:30",
-    "internalTarget": "2026-12-03T10:04:06+05:30",
-    "customerTarget": "2026-12-03T10:04:06+05:30"
-   },
-   "changes": []
-  },
-  "3A-YI1-26117": {
-   "projectName": "3A-YI1-26117-Horizontal Twisting SPM",
-   "firstSeenAt": "2026-12-03T10:24:19+05:30",
-   "source": "history",
-   "baseline": {
-    "resourceLockedFrom": "2026-12-02",
-    "resourceLockedTill": "2027-01-31",
-    "internalTarget": "2027-01-26",
-    "customerTarget": "2027-01-29"
-   },
-   "baselineAt": {
-    "resourceLockedFrom": "2026-12-03T10:24:19+05:30",
-    "resourceLockedTill": "2026-12-03T10:24:19+05:30",
-    "internalTarget": "2026-12-03T10:24:19+05:30",
-    "customerTarget": "2026-12-03T10:24:19+05:30"
-   },
-   "changes": [
-    {
-     "at": "2026-12-09T16:33:59+05:30",
-     "field": "resourceLockedTill",
-     "from": "2027-01-31",
-     "to": "2027-02-28"
-    },
-    {
-     "at": "2026-12-09T16:33:59+05:30",
-     "field": "internalTarget",
-     "from": "2027-01-26",
-     "to": "2027-02-24"
-    },
-    {
-     "at": "2026-12-09T16:33:59+05:30",
-     "field": "customerTarget",
-     "from": "2027-01-29",
-     "to": "2027-02-26"
-    }
-   ]
-  },
-  "pipeshrinkagefittingmachine": {
-   "projectName": "Pipe shrinkage & Fitting machine",
-   "firstSeenAt": "2026-12-04T12:55:19+05:30",
-   "source": "history",
-   "baseline": {
-    "resourceLockedFrom": "2026-12-02",
-    "resourceLockedTill": "2027-02-28",
-    "internalTarget": "2027-02-15",
-    "customerTarget": "2027-02-18"
-   },
-   "baselineAt": {
-    "resourceLockedFrom": "2026-12-04T12:55:19+05:30",
-    "resourceLockedTill": "2026-12-04T12:55:19+05:30",
-    "internalTarget": "2026-12-04T12:55:19+05:30",
-    "customerTarget": "2026-12-04T12:55:19+05:30"
-   },
-   "changes": [
-    {
-     "at": "2026-12-07T10:48:16+05:30",
-     "field": "resourceLockedFrom",
-     "from": "2026-12-02",
-     "to": "2026-12-07"
-    },
-    {
-     "at": "2026-12-07T10:48:16+05:30",
-     "field": "internalTarget",
-     "from": "2027-02-15",
-     "to": "2027-02-22"
-    },
-    {
-     "at": "2026-12-07T10:48:16+05:30",
-     "field": "customerTarget",
-     "from": "2027-02-18",
-     "to": "2027-02-25"
-    }
-   ]
-  },
-  "tackweldingmachine": {
-   "projectName": "Tack Welding Machine",
-   "firstSeenAt": "2026-12-04T12:56:16+05:30",
-   "source": "history",
-   "baseline": {
-    "resourceLockedFrom": "2026-12-03",
-    "resourceLockedTill": "2027-02-28",
-    "internalTarget": "2027-02-22",
-    "customerTarget": "2027-02-25"
-   },
-   "baselineAt": {
-    "resourceLockedFrom": "2026-12-04T12:56:16+05:30",
-    "resourceLockedTill": "2026-12-04T12:56:16+05:30",
-    "internalTarget": "2026-12-04T12:56:16+05:30",
-    "customerTarget": "2026-12-04T12:56:16+05:30"
-   },
-   "changes": [
-    {
-     "at": "2026-12-07T10:49:37+05:30",
-     "field": "resourceLockedFrom",
-     "from": "2026-12-03",
-     "to": "2026-12-07"
-    }
-   ]
-  }
- },
- "alerts": {},
- "lastUpdated": "2026-12-20T00:00:00.000Z"
+  "lastUpdated": "2026-12-20T05:45:01.234Z"
 }
