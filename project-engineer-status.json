@@ -420,10 +420,10 @@
           "displayName": "Ramkumar Annamalai",
           "currentStatus": "sat",
           "resourceLockedFrom": "2026-07-20",
-          "resourceLockedTill": "2026-12-11",
-          "internalTarget": "2026-12-07",
-          "customerTarget": "2026-12-10",
-          "updatedAt": "2026-12-01T05:24:06.935Z"
+          "resourceLockedTill": "2026-12-26",
+          "internalTarget": "2026-12-22",
+          "customerTarget": "2026-12-25",
+          "updatedAt": "2026-12-20T04:44:12.237Z"
         },
         "veeresh m": {
           "displayName": "Veeresh M",
@@ -689,5 +689,5 @@
       }
     }
   },
-  "lastUpdated": "2026-12-09T11:02:39.012Z"
+  "lastUpdated": "2026-12-20T04:44:12.237Z"
 }
