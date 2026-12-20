@@ -6866,7 +6866,7 @@
     },
     {
       "id": "wa-1796273658723",
-      "engineerName": "Santhosh N",
+      "engineerName": "Baskar",
       "weekStart": "2026-11-30",
       "projectName": "3A-YI1-26117-Horizontal Twisting SPM",
       "resourceLockedFrom": "2026-12-02",
@@ -6874,7 +6874,7 @@
       "internalTarget": "2027-02-24",
       "customerTarget": "2027-02-26",
       "tasks": [],
-      "currentStatus": "not_started",
+      "currentStatus": "electrical_design",
       "constraint": "04-12-26 PHD not available\n07-12-26 Electrical Designer not yet assigned - Baskar\n09-12-26 Delta Hardware Quote received by Baskar. Processing BOM\n14-12-26 Controls engineer not yet assigned"
     },
     {
@@ -7564,5 +7564,5 @@
       "constraint": ""
     }
   ],
-  "lastUpdated": "2026-12-20T04:47:41.854Z"
+  "lastUpdated": "2026-12-20T04:48:13.054Z"
 }
