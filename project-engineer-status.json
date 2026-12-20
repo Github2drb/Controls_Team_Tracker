@@ -204,12 +204,12 @@
         },
         "susanth k m": {
           "displayName": "Susanth K M",
-          "currentStatus": "sat",
+          "currentStatus": "equipment_handover",
           "resourceLockedFrom": "2026-03-25",
           "resourceLockedTill": "2026-12-11",
           "internalTarget": "2026-12-07",
           "customerTarget": "2026-12-10",
-          "updatedAt": "2026-12-01T04:37:41.166Z"
+          "updatedAt": "2026-12-20T04:47:50.905Z"
         },
         "santhosh n": {
           "displayName": "Santhosh N",
@@ -689,5 +689,5 @@
       }
     }
   },
-  "lastUpdated": "2026-12-20T04:44:12.237Z"
+  "lastUpdated": "2026-12-20T04:47:50.905Z"
 }
