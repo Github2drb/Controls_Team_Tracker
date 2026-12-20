@@ -411,7 +411,194 @@
       ],
       "author": "Admin",
       "createdAt": "2026-09-25T10:14:47.901Z"
+    },
+    {
+      "id": "delay-dk125110oduassemblyautoline",
+      "title": "Delay loss ₹11,75,000 — DK1-25110- ODU Assembly auto line",
+      "message": "DK1-25110- ODU Assembly auto line: 117.5 engineer-days spent beyond the original plan (resource locked till 30 Mar 26 (now 18 Dec 26, +263d); customer target 18 Feb 26 (now 17 Dec 26, +302d)). Loss ≈ ₹11,75,000. Mostly Susanth K M 94d, Harsha K 12.5d, Santhosh N 6d.",
+      "type": "warning",
+      "link": "/project-tracker",
+      "isTicker": true,
+      "readBy": [],
+      "author": "Delay monitor",
+      "createdAt": "2026-12-20T05:45:00.082Z"
+    },
+    {
+      "id": "delay-3A-CC1-26040",
+      "title": "Delay loss ₹11,30,000 — 3A-CC1-26040 Classified Cycling-7SP HUB ASSEMBLY & EO",
+      "message": "3A-CC1-26040 Classified Cycling-7SP HUB ASSEMBLY & EO: 113 engineer-days spent beyond the original plan (resource locked till 31 Jul 26 (now 26 Dec 26, +148d); customer target 26 Jun 26 (now 25 Dec 26, +182d)). Loss ≈ ₹11,30,000. Mostly Ramkumar Annamalai 70.5d, Indrakumar 35d, Swapnil Pradip Patil 7.5d.",
+      "type": "warning",
+      "link": "/project-tracker",
+      "isTicker": true,
+      "readBy": [],
+      "author": "Delay monitor",
+      "createdAt": "2026-12-20T05:45:00.082Z"
+    },
+    {
+      "id": "delay-3A-DK1-25077",
+      "title": "Delay loss ₹9,50,000 — 3A-DK1-25077 Dehydration Project",
+      "message": "3A-DK1-25077 Dehydration Project: 95 engineer-days spent beyond the original plan (resource locked till 31 Jan 26 (now 10 Sept 26, +222d); customer target 20 Jan 26 (now 11 Sept 26, +234d)). Loss ≈ ₹9,50,000. Mostly Harsha K 67.5d, Susanth K M 12.5d, Santhosh N 7d.",
+      "type": "warning",
+      "link": "/project-tracker",
+      "isTicker": true,
+      "readBy": [],
+      "author": "Delay monitor",
+      "createdAt": "2026-12-20T05:45:00.082Z"
+    },
+    {
+      "id": "delay-3A-S03-25066",
+      "title": "Delay loss ₹5,90,000 — 3A-S03-25066 D8 Press-in Blind Hole Receptacle - Auto Assemb",
+      "message": "3A-S03-25066 D8 Press-in Blind Hole Receptacle - Auto Assemb: 59 engineer-days spent beyond the original plan (resource locked till 30 Apr 26 (now 24 Dec 26, +238d); customer target 30 Apr 26 (now 18 Dec 26, +232d)). Loss ≈ ₹5,90,000. Mostly Harsha K 20d, Dhanesh M 17.5d, Susanth K M 12.5d.",
+      "type": "warning",
+      "link": "/project-tracker",
+      "isTicker": true,
+      "readBy": [],
+      "author": "Delay monitor",
+      "createdAt": "2026-12-20T05:45:00.082Z"
+    },
+    {
+      "id": "delay-3A-S02-25054",
+      "title": "Delay loss ₹5,60,000 — 3A-S02-25054 Surface Hinge Assembly",
+      "message": "3A-S02-25054 Surface Hinge Assembly: 56 engineer-days spent beyond the original plan (resource locked till 31 Jan 26 (now 30 Dec 26, +333d); customer target 26 Jan 26 (now 24 Dec 26, +332d)). Loss ≈ ₹5,60,000. Mostly Veeresh M 33.5d, Ramkumar Annamalai 12.5d, Indrakumar 10d.",
+      "type": "warning",
+      "link": "/project-tracker",
+      "isTicker": true,
+      "readBy": [],
+      "author": "Delay monitor",
+      "createdAt": "2026-12-20T05:45:00.082Z"
+    },
+    {
+      "id": "delay-3A-SS1-26012",
+      "title": "Delay loss ₹3,75,000 — 3A-SS1-26012 Sartorius- Glass bead blasting automation",
+      "message": "3A-SS1-26012 Sartorius- Glass bead blasting automation: 37.5 engineer-days spent beyond the original plan (resource locked till 31 May 26 (now 30 Dec 26, +213d); customer target 06 May 26 (now 18 Dec 26, +226d)). Loss ≈ ₹3,75,000. Mostly Dhanesh M 37.5d.",
+      "type": "warning",
+      "link": "/project-tracker",
+      "isTicker": true,
+      "readBy": [],
+      "author": "Delay monitor",
+      "createdAt": "2026-12-20T05:45:00.082Z"
+    },
+    {
+      "id": "delay-3A-TC-26039",
+      "title": "Delay loss ₹3,70,000 — 3A-TC-26039 Assy_Stn_for_46P_and_6P_Connector",
+      "message": "3A-TC-26039 Assy_Stn_for_46P_and_6P_Connector: 37 engineer-days spent beyond the original plan (resource locked till 30 Jun 26 (now 18 Dec 26, +171d); customer target 01 Jun 26 (now 17 Dec 26, +199d)). Loss ≈ ₹3,70,000. Mostly Eswanth Potnuri 17d, Deekshitha HC 7.5d, Swapnil Pradip Patil 7.5d.",
+      "type": "warning",
+      "link": "/project-tracker",
+      "isTicker": true,
+      "readBy": [],
+      "author": "Delay monitor",
+      "createdAt": "2026-12-20T05:45:00.082Z"
+    },
+    {
+      "id": "delay-3A-AV1-25120",
+      "title": "Delay loss ₹3,35,000 — 3A-AV1-25120 Eddy Current Testing Equipment",
+      "message": "3A-AV1-25120 Eddy Current Testing Equipment: 33.5 engineer-days spent beyond the original plan (resource locked till 30 Aug 26 (now 07 Dec 26, +99d); customer target 28 Jun 26 (now 07 Dec 26, +162d)). Loss ≈ ₹3,35,000. Mostly Indrakumar 28.5d, Santhosh N 5d.",
+      "type": "warning",
+      "link": "/project-tracker",
+      "isTicker": true,
+      "readBy": [],
+      "author": "Delay monitor",
+      "createdAt": "2026-12-20T05:45:00.082Z"
+    },
+    {
+      "id": "delay-3A-AD1-26046",
+      "title": "Delay loss ₹3,20,000 — 3A-AD1-26046 ASAHI DENSO-Switch Endurance Testing Station",
+      "message": "3A-AD1-26046 ASAHI DENSO-Switch Endurance Testing Station: 32 engineer-days spent beyond the original plan (resource locked till 30 Jun 26 (now 11 Sept 26, +73d); customer target 31 May 26 (now 27 Aug 26, +88d)). Loss ≈ ₹3,20,000. Mostly Dhanesh M 25d, Santhosh N 7d.",
+      "type": "warning",
+      "link": "/project-tracker",
+      "isTicker": true,
+      "readBy": [],
+      "author": "Delay monitor",
+      "createdAt": "2026-12-20T05:45:00.082Z"
+    },
+    {
+      "id": "delay-3A-IE1-26042",
+      "title": "Delay loss ₹2,50,000 — 3A-IE1-26042 3A-IE1-26043 -INDIC-Wave Soldering Machine Conv",
+      "message": "3A-IE1-26042 3A-IE1-26043 -INDIC-Wave Soldering Machine Conv: 25 engineer-days spent beyond the original plan (resource locked till 31 Jul 26 (now 31 Aug 26, +31d); customer target 02 Jul 26 (now 31 Aug 26, +60d)). Loss ≈ ₹2,50,000. Mostly Dhanesh M 25d.",
+      "type": "warning",
+      "link": "/project-tracker",
+      "isTicker": true,
+      "readBy": [],
+      "author": "Delay monitor",
+      "createdAt": "2026-12-20T05:45:00.082Z"
+    },
+    {
+      "id": "delay-3A-TC1-26039",
+      "title": "Delay loss ₹1,25,000 — 3A-TC1-26039 TE_46P and 6P Assembly",
+      "message": "3A-TC1-26039 TE_46P and 6P Assembly: 12.5 engineer-days spent beyond the original plan (resource locked till 30 Jun 26 (now 10 Dec 26, +163d); customer target 16 Jun 26 (now 09 Dec 26, +176d)). Loss ≈ ₹1,25,000. Mostly Swapnil Pradip Patil 5d, Santhosh N 5d, Dhanesh M 2.5d.",
+      "type": "warning",
+      "link": "/project-tracker",
+      "isTicker": true,
+      "readBy": [],
+      "author": "Delay monitor",
+      "createdAt": "2026-12-20T05:45:00.082Z"
+    },
+    {
+      "id": "delay-3A-CC1-26100",
+      "title": "Delay loss ₹1,00,000 — 3A-CC1-26100 – Classified Cycling-Calibration Test Bench",
+      "message": "3A-CC1-26100 – Classified Cycling-Calibration Test Bench: 10 engineer-days spent beyond the original plan (resource locked till 30 Nov 26 (now 31 Dec 26, +31d); customer target 30 Sept 26 (now 30 Dec 26, +91d)). Loss ≈ ₹1,00,000. Mostly Veeresh M 10d.",
+      "type": "warning",
+      "link": "/project-tracker",
+      "isTicker": true,
+      "readBy": [],
+      "author": "Delay monitor",
+      "createdAt": "2026-12-20T05:45:00.082Z"
+    },
+    {
+      "id": "delay-3A-DK2-25143",
+      "title": "Delay loss ₹75,000 — 3A-DK2-25143 STEP 4-Leak Testing Machine",
+      "message": "3A-DK2-25143 STEP 4-Leak Testing Machine: 7.5 engineer-days spent beyond the original plan (resource locked till 30 Jun 26 (now 30 Dec 26, +183d); customer target 30 Jun 26 (now 30 Dec 26, +183d)). Loss ≈ ₹75,000. Mostly Indrakumar 7.5d.",
+      "type": "warning",
+      "link": "/project-tracker",
+      "isTicker": true,
+      "readBy": [],
+      "author": "Delay monitor",
+      "createdAt": "2026-12-20T05:45:00.082Z"
+    },
+    {
+      "id": "delay-3A-GB1-26007",
+      "title": "Delay loss ₹50,000 — 3A-GB1-26007 GE_Pressure Tester",
+      "message": "3A-GB1-26007 GE_Pressure Tester: 5 engineer-days spent beyond the original plan (resource locked till 20 May 26 (now 19 Dec 26, +213d); customer target 11 May 26 (now 18 Dec 26, +221d)). Loss ≈ ₹50,000. Mostly Dhanesh M 5d.",
+      "type": "warning",
+      "link": "/project-tracker",
+      "isTicker": true,
+      "readBy": [],
+      "author": "Delay monitor",
+      "createdAt": "2026-12-20T05:45:00.082Z"
+    },
+    {
+      "id": "delay-3A-SO1-25025",
+      "title": "Delay loss ₹50,000 — 3A-SO1-25025 Bailer_Assembly",
+      "message": "3A-SO1-25025 Bailer_Assembly: 5 engineer-days spent beyond the original plan (resource locked till 31 Jul 26 (now 30 Dec 26, +152d); customer target 20 Jul 26 (now 29 Dec 26, +162d)). Loss ≈ ₹50,000. Mostly Santhosh N 5d.",
+      "type": "warning",
+      "link": "/project-tracker",
+      "isTicker": true,
+      "readBy": [],
+      "author": "Delay monitor",
+      "createdAt": "2026-12-20T05:45:00.082Z"
+    },
+    {
+      "id": "delay-3A-SL1-26070",
+      "title": "Delay loss ₹50,000 — 3A-SL1-26070 Summit Laemchabang-New Vacuum Cold Press Machin",
+      "message": "3A-SL1-26070 Summit Laemchabang-New Vacuum Cold Press Machin: 5 engineer-days spent beyond the original plan (resource locked till 31 Dec 26; customer target 11 Dec 26 (now 24 Dec 26, +13d)). Loss ≈ ₹50,000. Mostly Harsha K 5d.",
+      "type": "warning",
+      "link": "/project-tracker",
+      "isTicker": true,
+      "readBy": [],
+      "author": "Delay monitor",
+      "createdAt": "2026-12-20T05:45:00.082Z"
+    },
+    {
+      "id": "delay-3A-DK2-25142",
+      "title": "Delay loss ₹25,000 — 3A-DK2-25142 STEP 4 - Dehydration",
+      "message": "3A-DK2-25142 STEP 4 - Dehydration: 2.5 engineer-days spent beyond the original plan (resource locked till 31 Jul 26 (now 31 Dec 26, +153d); customer target 30 Jun 26 (now 31 Dec 26, +184d)). Loss ≈ ₹25,000. Mostly Harsha K 2.5d.",
+      "type": "warning",
+      "link": "/project-tracker",
+      "isTicker": true,
+      "readBy": [],
+      "author": "Delay monitor",
+      "createdAt": "2026-12-20T05:45:00.082Z"
     }
   ],
-  "lastUpdated": "2026-10-02T05:00:21.355Z"
+  "lastUpdated": "2026-12-20T05:45:00.082Z"
 }
