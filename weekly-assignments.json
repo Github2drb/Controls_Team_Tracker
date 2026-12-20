@@ -423,9 +423,9 @@
       "weekStart": "2026-05-27",
       "projectName": "3A-SO1-25025_Bailer_Assembly",
       "tasks": [],
-      "currentStatus": "fat",
+      "currentStatus": "ready_to_dispatch",
       "notes": "Trial Support",
-      "constraint": "RFID with new Gripper logic need to be implemented\nIndexing with new gripper, Keyence profile integration need to be checked - 25-08-26\nKeyence and Stepper trials going on -26/08 - Completed\n24-09 Keyence trial still going on\n09-10-26  - Auto Cycle Completed.F.A.T Planned on 13-10-26- Completed\n16-10-26 One variant proven. Machine will be lifted and rest of the variants will be tested by customer",
+      "constraint": "RFID with new Gripper logic need to be implemented\nIndexing with new gripper, Keyence profile integration need to be checked - 25-08-26\nKeyence and Stepper trials going on -26/08 - Completed\n24-09 Keyence trial still going on\n09-10-26  - Auto Cycle Completed.F.A.T Planned on 13-10-26- Completed\n16-10-26 One variant proven. Machine will be lifted and rest of the variants will be tested by customer\n18-12-26 Equipment packing started",
       "resourceLockedFrom": "2025-06-04",
       "resourceLockedTill": "2026-12-30",
       "internalTarget": "2026-12-21",
@@ -7564,5 +7564,5 @@
       "constraint": ""
     }
   ],
-  "lastUpdated": "2026-12-20T04:48:39.415Z"
+  "lastUpdated": "2026-12-20T04:49:05.421Z"
 }
