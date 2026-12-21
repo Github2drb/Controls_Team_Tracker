@@ -414,8 +414,8 @@
     },
     {
       "id": "delay-dk125110oduassemblyautoline",
-      "title": "Delay loss ₹11,75,000 — DK1-25110- ODU Assembly auto line",
-      "message": "DK1-25110- ODU Assembly auto line: 117.5 engineer-days spent beyond the original plan (resource locked till 30 Mar 26 (now 18 Dec 26, +263d); customer target 18 Feb 26 (now 17 Dec 26, +302d)). Loss ≈ ₹11,75,000. Mostly Susanth K M 94d, Harsha K 12.5d, Santhosh N 6d.",
+      "title": "Delay loss ₹11,85,000 — DK1-25110- ODU Assembly auto line",
+      "message": "DK1-25110- ODU Assembly auto line: 118.5 engineer-days spent beyond the original plan (resource locked till 30 Mar 26 (now 18 Dec 26, +263d); customer target 18 Feb 26 (now 17 Dec 26, +302d)). Loss ≈ ₹11,85,000. Mostly Susanth K M 95d, Harsha K 12.5d, Santhosh N 6d.",
       "type": "warning",
       "link": "/project-tracker",
       "isTicker": true,
@@ -427,8 +427,8 @@
     },
     {
       "id": "delay-3A-CC1-26040",
-      "title": "Delay loss ₹11,30,000 — 3A-CC1-26040 Classified Cycling-7SP HUB ASSEMBLY & EO",
-      "message": "3A-CC1-26040 Classified Cycling-7SP HUB ASSEMBLY & EO: 113 engineer-days spent beyond the original plan (resource locked till 31 Jul 26 (now 26 Dec 26, +148d); customer target 26 Jun 26 (now 25 Dec 26, +182d)). Loss ≈ ₹11,30,000. Mostly Ramkumar Annamalai 70.5d, Indrakumar 35d, Swapnil Pradip Patil 7.5d.",
+      "title": "Delay loss ₹11,40,000 — 3A-CC1-26040 Classified Cycling-7SP HUB ASSEMBLY & EO",
+      "message": "3A-CC1-26040 Classified Cycling-7SP HUB ASSEMBLY & EO: 114 engineer-days spent beyond the original plan (resource locked till 31 Jul 26 (now 26 Dec 26, +148d); customer target 26 Jun 26 (now 25 Dec 26, +182d)). Loss ≈ ₹11,40,000. Mostly Ramkumar Annamalai 70.5d, Indrakumar 36d, Swapnil Pradip Patil 7.5d.",
       "type": "warning",
       "link": "/project-tracker",
       "isTicker": true,
@@ -635,5 +635,5 @@
       "createdAt": "2026-12-20T05:45:00.082Z"
     }
   ],
-  "lastUpdated": "2026-12-21T04:49:38.202Z"
+  "lastUpdated": "2026-12-21T07:30:07.832Z"
 }
