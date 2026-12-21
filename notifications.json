@@ -419,7 +419,9 @@
       "type": "warning",
       "link": "/project-tracker",
       "isTicker": true,
-      "readBy": [],
+      "readBy": [
+        "device-t0t4nve89"
+      ],
       "author": "Delay monitor",
       "createdAt": "2026-12-20T05:45:00.082Z"
     },
@@ -430,7 +432,9 @@
       "type": "warning",
       "link": "/project-tracker",
       "isTicker": true,
-      "readBy": [],
+      "readBy": [
+        "device-t0t4nve89"
+      ],
       "author": "Delay monitor",
       "createdAt": "2026-12-20T05:45:00.082Z"
     },
@@ -441,7 +445,9 @@
       "type": "warning",
       "link": "/project-tracker",
       "isTicker": true,
-      "readBy": [],
+      "readBy": [
+        "device-t0t4nve89"
+      ],
       "author": "Delay monitor",
       "createdAt": "2026-12-20T05:45:00.082Z"
     },
@@ -452,7 +458,9 @@
       "type": "warning",
       "link": "/project-tracker",
       "isTicker": true,
-      "readBy": [],
+      "readBy": [
+        "device-t0t4nve89"
+      ],
       "author": "Delay monitor",
       "createdAt": "2026-12-20T05:45:00.082Z"
     },
@@ -464,7 +472,8 @@
       "link": "/project-tracker",
       "isTicker": true,
       "readBy": [
-        "admin"
+        "admin",
+        "device-t0t4nve89"
       ],
       "author": "Delay monitor",
       "createdAt": "2026-12-20T05:45:00.082Z"
@@ -476,7 +485,9 @@
       "type": "warning",
       "link": "/project-tracker",
       "isTicker": true,
-      "readBy": [],
+      "readBy": [
+        "device-t0t4nve89"
+      ],
       "author": "Delay monitor",
       "createdAt": "2026-12-20T05:45:00.082Z"
     },
@@ -487,7 +498,9 @@
       "type": "warning",
       "link": "/project-tracker",
       "isTicker": true,
-      "readBy": [],
+      "readBy": [
+        "device-t0t4nve89"
+      ],
       "author": "Delay monitor",
       "createdAt": "2026-12-20T05:45:00.082Z"
     },
@@ -498,7 +511,9 @@
       "type": "warning",
       "link": "/project-tracker",
       "isTicker": true,
-      "readBy": [],
+      "readBy": [
+        "device-t0t4nve89"
+      ],
       "author": "Delay monitor",
       "createdAt": "2026-12-20T05:45:00.082Z"
     },
@@ -509,7 +524,9 @@
       "type": "warning",
       "link": "/project-tracker",
       "isTicker": true,
-      "readBy": [],
+      "readBy": [
+        "device-t0t4nve89"
+      ],
       "author": "Delay monitor",
       "createdAt": "2026-12-20T05:45:00.082Z"
     },
@@ -520,7 +537,9 @@
       "type": "warning",
       "link": "/project-tracker",
       "isTicker": true,
-      "readBy": [],
+      "readBy": [
+        "device-t0t4nve89"
+      ],
       "author": "Delay monitor",
       "createdAt": "2026-12-20T05:45:00.082Z"
     },
@@ -531,7 +550,9 @@
       "type": "warning",
       "link": "/project-tracker",
       "isTicker": true,
-      "readBy": [],
+      "readBy": [
+        "device-t0t4nve89"
+      ],
       "author": "Delay monitor",
       "createdAt": "2026-12-20T05:45:00.082Z"
     },
@@ -542,7 +563,9 @@
       "type": "warning",
       "link": "/project-tracker",
       "isTicker": true,
-      "readBy": [],
+      "readBy": [
+        "device-t0t4nve89"
+      ],
       "author": "Delay monitor",
       "createdAt": "2026-12-20T05:45:00.082Z"
     },
@@ -553,7 +576,9 @@
       "type": "warning",
       "link": "/project-tracker",
       "isTicker": true,
-      "readBy": [],
+      "readBy": [
+        "device-t0t4nve89"
+      ],
       "author": "Delay monitor",
       "createdAt": "2026-12-20T05:45:00.082Z"
     },
@@ -564,7 +589,9 @@
       "type": "warning",
       "link": "/project-tracker",
       "isTicker": true,
-      "readBy": [],
+      "readBy": [
+        "device-t0t4nve89"
+      ],
       "author": "Delay monitor",
       "createdAt": "2026-12-20T05:45:00.082Z"
     },
@@ -575,7 +602,9 @@
       "type": "warning",
       "link": "/project-tracker",
       "isTicker": true,
-      "readBy": [],
+      "readBy": [
+        "device-t0t4nve89"
+      ],
       "author": "Delay monitor",
       "createdAt": "2026-12-20T05:45:00.082Z"
     },
@@ -586,7 +615,9 @@
       "type": "warning",
       "link": "/project-tracker",
       "isTicker": true,
-      "readBy": [],
+      "readBy": [
+        "device-t0t4nve89"
+      ],
       "author": "Delay monitor",
       "createdAt": "2026-12-20T05:45:00.082Z"
     },
@@ -597,10 +628,12 @@
       "type": "warning",
       "link": "/project-tracker",
       "isTicker": true,
-      "readBy": [],
+      "readBy": [
+        "device-t0t4nve89"
+      ],
       "author": "Delay monitor",
       "createdAt": "2026-12-20T05:45:00.082Z"
     }
   ],
-  "lastUpdated": "2026-12-20T05:58:28.632Z"
+  "lastUpdated": "2026-12-21T04:49:36.765Z"
 }
