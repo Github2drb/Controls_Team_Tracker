@@ -2900,15 +2900,15 @@
   "alerts": {
     "dk125110oduassemblyautoline": {
       "notifId": "delay-dk125110oduassemblyautoline",
-      "lastLossDays": 118.5,
+      "lastLossDays": 119.5,
       "lastNotifiedLossDays": 117.5,
-      "updatedAt": "2026-12-21T07:30:07.832Z"
+      "updatedAt": "2026-12-21T20:58:33.632Z"
     },
     "3A-CC1-26040": {
       "notifId": "delay-3A-CC1-26040",
-      "lastLossDays": 114,
+      "lastLossDays": 115,
       "lastNotifiedLossDays": 113,
-      "updatedAt": "2026-12-21T07:30:07.832Z"
+      "updatedAt": "2026-12-21T20:58:33.632Z"
     },
     "3A-DK1-25077": {
       "notifId": "delay-3A-DK1-25077",
@@ -3001,5 +3001,5 @@
       "updatedAt": "2026-12-20T05:45:00.082Z"
     }
   },
-  "lastUpdated": "2026-12-21T07:30:09.035Z"
+  "lastUpdated": "2026-12-21T20:58:34.744Z"
 }
