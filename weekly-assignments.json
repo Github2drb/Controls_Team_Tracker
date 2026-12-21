@@ -7585,7 +7585,37 @@
       ],
       "currentStatus": "in_progress",
       "constraint": ""
+    },
+    {
+      "id": "wa-1797830472682",
+      "engineerName": "Dhanesh M",
+      "weekStart": "2026-12-21",
+      "projectName": "3A-S03-25066 - D8 Press-in Blind Hole Receptacle - Auto Assembly - SouthCo",
+      "resourceLockedFrom": "",
+      "resourceLockedTill": "",
+      "internalTarget": "",
+      "customerTarget": "",
+      "tasks": [
+        {
+          "id": "t-1797830462683",
+          "taskName": "Washer Gantry Trials",
+          "type": "weekly",
+          "assignedDate": "2026-12-21",
+          "status": "not_started",
+          "targetDate": "2026-12-21"
+        },
+        {
+          "id": "t-1797830470036",
+          "taskName": "Conveyor Line Trials",
+          "type": "weekly",
+          "assignedDate": "2026-12-21",
+          "status": "not_started",
+          "targetDate": "2026-12-21"
+        }
+      ],
+      "currentStatus": "not_started",
+      "constraint": ""
     }
   ],
-  "lastUpdated": "2026-12-21T05:20:37.496Z"
+  "lastUpdated": "2026-12-21T05:21:12.682Z"
 }
