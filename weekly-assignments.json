@@ -7615,7 +7615,29 @@
       ],
       "currentStatus": "not_started",
       "constraint": ""
+    },
+    {
+      "id": "wa-1797830506030",
+      "engineerName": "Indrakumar",
+      "weekStart": "2026-12-21",
+      "projectName": "[3A-CC1-26040] Classified Cycling-7SP HUB ASSEMBLY & EO",
+      "resourceLockedFrom": "",
+      "resourceLockedTill": "",
+      "internalTarget": "",
+      "customerTarget": "",
+      "tasks": [
+        {
+          "id": "t-1797830503601",
+          "taskName": "Final Points Clear, Sign off Support",
+          "type": "weekly",
+          "assignedDate": "2026-12-21",
+          "status": "not_started",
+          "targetDate": "2026-12-21"
+        }
+      ],
+      "currentStatus": "in_progress",
+      "constraint": ""
     }
   ],
-  "lastUpdated": "2026-12-21T05:21:12.682Z"
+  "lastUpdated": "2026-12-21T05:21:46.030Z"
 }
