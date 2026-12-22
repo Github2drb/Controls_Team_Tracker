@@ -7642,7 +7642,37 @@
       ],
       "currentStatus": "not_started",
       "constraint": ""
+    },
+    {
+      "id": "wa-1797916827891",
+      "engineerName": "Ramkumar Annamalai",
+      "weekStart": "2026-12-21",
+      "projectName": "[3A-CC1-26040] Classified Cycling-7SP HUB ASSEMBLY & EO",
+      "resourceLockedFrom": "",
+      "resourceLockedTill": "",
+      "internalTarget": "",
+      "customerTarget": "",
+      "tasks": [
+        {
+          "id": "t-1797916796174",
+          "taskName": "Torque Data not saving in HMI and DB",
+          "type": "daily",
+          "assignedDate": "2026-12-22",
+          "status": "not_started",
+          "targetDate": "2026-12-22"
+        },
+        {
+          "id": "t-1797916814505",
+          "taskName": "Stn2 & 3 Greasing Count check revalidation",
+          "type": "daily",
+          "assignedDate": "2026-12-22",
+          "status": "not_started",
+          "targetDate": "2026-12-22"
+        }
+      ],
+      "currentStatus": "in_progress",
+      "constraint": ""
     }
   ],
-  "lastUpdated": "2026-12-22T04:50:10.922Z"
+  "lastUpdated": "2026-12-22T05:20:28.372Z"
 }
