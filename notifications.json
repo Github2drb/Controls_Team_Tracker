@@ -601,7 +601,7 @@
       "message": "3A-SO1-25025 Bailer_Assembly: 5 engineer-days spent beyond the original plan (resource locked till 31 Jul 26 (now 30 Dec 26, +152d); customer target 20 Jul 26 (now 29 Dec 26, +162d)). Loss ≈ ₹50,000. Mostly Santhosh N 5d.",
       "type": "warning",
       "link": "/project-tracker",
-      "isTicker": true,
+      "isTicker": false,
       "readBy": [
         "device-t0t4nve89"
       ],
@@ -614,7 +614,7 @@
       "message": "3A-SL1-26070 Summit Laemchabang-New Vacuum Cold Press Machin: 5 engineer-days spent beyond the original plan (resource locked till 31 Dec 26; customer target 11 Dec 26 (now 24 Dec 26, +13d)). Loss ≈ ₹50,000. Mostly Harsha K 5d.",
       "type": "warning",
       "link": "/project-tracker",
-      "isTicker": true,
+      "isTicker": false,
       "readBy": [
         "device-t0t4nve89"
       ],
@@ -635,5 +635,5 @@
       "createdAt": "2026-12-20T05:45:00.082Z"
     }
   ],
-  "lastUpdated": "2026-12-22T04:42:56.094Z"
+  "lastUpdated": "2026-12-22T04:42:57.244Z"
 }
