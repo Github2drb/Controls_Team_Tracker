@@ -418,12 +418,12 @@
         },
         "ramkumar annamalai": {
           "displayName": "Ramkumar Annamalai",
-          "currentStatus": "equipment_handover",
+          "currentStatus": "sat",
           "resourceLockedFrom": "2026-07-20",
           "resourceLockedTill": "2026-12-26",
           "internalTarget": "2026-12-22",
           "customerTarget": "2026-12-25",
-          "updatedAt": "2026-12-20T04:50:02.250Z"
+          "updatedAt": "2026-12-22T04:48:45.633Z"
         },
         "veeresh m": {
           "displayName": "Veeresh M",
@@ -689,5 +689,5 @@
       }
     }
   },
-  "lastUpdated": "2026-12-20T04:50:10.485Z"
+  "lastUpdated": "2026-12-22T04:48:45.633Z"
 }
