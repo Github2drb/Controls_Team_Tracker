@@ -470,7 +470,7 @@
       "message": "3A-S02-25054 Surface Hinge Assembly: 56 engineer-days spent beyond the original plan (resource locked till 31 Jan 26 (now 30 Dec 26, +333d); customer target 26 Jan 26 (now 24 Dec 26, +332d)). Loss ≈ ₹5,60,000. Mostly Veeresh M 33.5d, Ramkumar Annamalai 12.5d, Indrakumar 10d.",
       "type": "warning",
       "link": "/project-tracker",
-      "isTicker": true,
+      "isTicker": false,
       "readBy": [
         "admin",
         "device-t0t4nve89"
@@ -484,7 +484,7 @@
       "message": "3A-SS1-26012 Sartorius- Glass bead blasting automation: 37.5 engineer-days spent beyond the original plan (resource locked till 31 May 26 (now 30 Dec 26, +213d); customer target 06 May 26 (now 18 Dec 26, +226d)). Loss ≈ ₹3,75,000. Mostly Dhanesh M 37.5d.",
       "type": "warning",
       "link": "/project-tracker",
-      "isTicker": true,
+      "isTicker": false,
       "readBy": [
         "device-t0t4nve89"
       ],
@@ -635,5 +635,5 @@
       "createdAt": "2026-12-20T05:45:00.082Z"
     }
   ],
-  "lastUpdated": "2026-12-22T04:42:46.511Z"
+  "lastUpdated": "2026-12-22T04:42:47.850Z"
 }
