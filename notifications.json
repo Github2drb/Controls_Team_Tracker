@@ -431,7 +431,7 @@
       "message": "3A-CC1-26040 Classified Cycling-7SP HUB ASSEMBLY & EO: 115 engineer-days spent beyond the original plan (resource locked till 31 Jul 26 (now 26 Dec 26, +148d); customer target 26 Jun 26 (now 25 Dec 26, +182d)). Loss ≈ ₹11,50,000. Mostly Ramkumar Annamalai 70.5d, Indrakumar 37d, Swapnil Pradip Patil 7.5d.",
       "type": "warning",
       "link": "/project-tracker",
-      "isTicker": true,
+      "isTicker": false,
       "readBy": [
         "device-t0t4nve89"
       ],
@@ -635,5 +635,5 @@
       "createdAt": "2026-12-20T05:45:00.082Z"
     }
   ],
-  "lastUpdated": "2026-12-22T04:42:42.634Z"
+  "lastUpdated": "2026-12-22T04:42:44.062Z"
 }
