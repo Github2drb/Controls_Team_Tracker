@@ -414,8 +414,8 @@
     },
     {
       "id": "delay-dk125110oduassemblyautoline",
-      "title": "Delay loss ₹11,95,000 — DK1-25110- ODU Assembly auto line",
-      "message": "DK1-25110- ODU Assembly auto line: 119.5 engineer-days spent beyond the original plan (resource locked till 30 Mar 26 (now 18 Dec 26, +263d); customer target 18 Feb 26 (now 17 Dec 26, +302d)). Loss ≈ ₹11,95,000. Mostly Susanth K M 96d, Harsha K 12.5d, Santhosh N 6d.",
+      "title": "Delay loss ₹12,15,000 — DK1-25110- ODU Assembly auto line",
+      "message": "DK1-25110- ODU Assembly auto line: 121.5 engineer-days spent beyond the original plan (resource locked till 30 Mar 26 (now 18 Dec 26, +263d); customer target 18 Feb 26 (now 17 Dec 26, +302d)). Loss ≈ ₹12,15,000. Mostly Susanth K M 98d, Harsha K 12.5d, Santhosh N 6d.",
       "type": "warning",
       "link": "/project-tracker",
       "isTicker": false,
@@ -651,5 +651,5 @@
       "createdAt": "2026-12-20T05:45:00.082Z"
     }
   ],
-  "lastUpdated": "2026-12-22T05:54:49.680Z"
+  "lastUpdated": "2026-12-22T06:32:39.733Z"
 }
