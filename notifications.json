@@ -418,7 +418,7 @@
       "message": "DK1-25110- ODU Assembly auto line: 119.5 engineer-days spent beyond the original plan (resource locked till 30 Mar 26 (now 18 Dec 26, +263d); customer target 18 Feb 26 (now 17 Dec 26, +302d)). Loss ≈ ₹11,95,000. Mostly Susanth K M 96d, Harsha K 12.5d, Santhosh N 6d.",
       "type": "warning",
       "link": "/project-tracker",
-      "isTicker": true,
+      "isTicker": false,
       "readBy": [
         "device-t0t4nve89"
       ],
@@ -635,5 +635,5 @@
       "createdAt": "2026-12-20T05:45:00.082Z"
     }
   ],
-  "lastUpdated": "2026-12-21T20:58:33.632Z"
+  "lastUpdated": "2026-12-22T04:42:42.634Z"
 }
