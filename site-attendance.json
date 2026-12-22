@@ -37,6 +37,11 @@
         "project": "DK1-25110- ODU Assembly auto line",
         "updatedBy": "admin",
         "updatedAt": "2026-12-22T06:28:59.982Z"
+      },
+      "2026-12-11": {
+        "onSite": true,
+        "updatedBy": "admin",
+        "updatedAt": "2026-12-22T06:30:00.312Z"
       }
     },
     "Indrakumar": {
@@ -96,5 +101,5 @@
       }
     }
   },
-  "lastUpdated": "2026-12-22T06:29:55.941Z"
+  "lastUpdated": "2026-12-22T06:30:00.312Z"
 }
