@@ -420,7 +420,8 @@
       "link": "/project-tracker",
       "isTicker": false,
       "readBy": [
-        "device-t0t4nve89"
+        "device-t0t4nve89",
+        "admin"
       ],
       "author": "Delay monitor",
       "createdAt": "2026-12-20T05:45:00.082Z"
@@ -433,7 +434,8 @@
       "link": "/project-tracker",
       "isTicker": false,
       "readBy": [
-        "device-t0t4nve89"
+        "device-t0t4nve89",
+        "admin"
       ],
       "author": "Delay monitor",
       "createdAt": "2026-12-20T05:45:00.082Z"
@@ -446,7 +448,8 @@
       "link": "/project-tracker",
       "isTicker": true,
       "readBy": [
-        "device-t0t4nve89"
+        "device-t0t4nve89",
+        "admin"
       ],
       "author": "Delay monitor",
       "createdAt": "2026-12-20T05:45:00.082Z"
@@ -459,7 +462,8 @@
       "link": "/project-tracker",
       "isTicker": false,
       "readBy": [
-        "device-t0t4nve89"
+        "device-t0t4nve89",
+        "admin"
       ],
       "author": "Delay monitor",
       "createdAt": "2026-12-20T05:45:00.082Z"
@@ -486,7 +490,8 @@
       "link": "/project-tracker",
       "isTicker": false,
       "readBy": [
-        "device-t0t4nve89"
+        "device-t0t4nve89",
+        "admin"
       ],
       "author": "Delay monitor",
       "createdAt": "2026-12-20T05:45:00.082Z"
@@ -499,7 +504,8 @@
       "link": "/project-tracker",
       "isTicker": true,
       "readBy": [
-        "device-t0t4nve89"
+        "device-t0t4nve89",
+        "admin"
       ],
       "author": "Delay monitor",
       "createdAt": "2026-12-20T05:45:00.082Z"
@@ -512,7 +518,8 @@
       "link": "/project-tracker",
       "isTicker": false,
       "readBy": [
-        "device-t0t4nve89"
+        "device-t0t4nve89",
+        "admin"
       ],
       "author": "Delay monitor",
       "createdAt": "2026-12-20T05:45:00.082Z"
@@ -525,7 +532,8 @@
       "link": "/project-tracker",
       "isTicker": true,
       "readBy": [
-        "device-t0t4nve89"
+        "device-t0t4nve89",
+        "admin"
       ],
       "author": "Delay monitor",
       "createdAt": "2026-12-20T05:45:00.082Z"
@@ -538,7 +546,8 @@
       "link": "/project-tracker",
       "isTicker": false,
       "readBy": [
-        "device-t0t4nve89"
+        "device-t0t4nve89",
+        "admin"
       ],
       "author": "Delay monitor",
       "createdAt": "2026-12-20T05:45:00.082Z"
@@ -551,7 +560,8 @@
       "link": "/project-tracker",
       "isTicker": false,
       "readBy": [
-        "device-t0t4nve89"
+        "device-t0t4nve89",
+        "admin"
       ],
       "author": "Delay monitor",
       "createdAt": "2026-12-20T05:45:00.082Z"
@@ -564,7 +574,8 @@
       "link": "/project-tracker",
       "isTicker": true,
       "readBy": [
-        "device-t0t4nve89"
+        "device-t0t4nve89",
+        "admin"
       ],
       "author": "Delay monitor",
       "createdAt": "2026-12-20T05:45:00.082Z"
@@ -577,7 +588,8 @@
       "link": "/project-tracker",
       "isTicker": true,
       "readBy": [
-        "device-t0t4nve89"
+        "device-t0t4nve89",
+        "admin"
       ],
       "author": "Delay monitor",
       "createdAt": "2026-12-20T05:45:00.082Z"
@@ -590,7 +602,8 @@
       "link": "/project-tracker",
       "isTicker": false,
       "readBy": [
-        "device-t0t4nve89"
+        "device-t0t4nve89",
+        "admin"
       ],
       "author": "Delay monitor",
       "createdAt": "2026-12-20T05:45:00.082Z"
@@ -603,7 +616,8 @@
       "link": "/project-tracker",
       "isTicker": false,
       "readBy": [
-        "device-t0t4nve89"
+        "device-t0t4nve89",
+        "admin"
       ],
       "author": "Delay monitor",
       "createdAt": "2026-12-20T05:45:00.082Z"
@@ -616,7 +630,8 @@
       "link": "/project-tracker",
       "isTicker": false,
       "readBy": [
-        "device-t0t4nve89"
+        "device-t0t4nve89",
+        "admin"
       ],
       "author": "Delay monitor",
       "createdAt": "2026-12-20T05:45:00.082Z"
@@ -629,11 +644,12 @@
       "link": "/project-tracker",
       "isTicker": false,
       "readBy": [
-        "device-t0t4nve89"
+        "device-t0t4nve89",
+        "admin"
       ],
       "author": "Delay monitor",
       "createdAt": "2026-12-20T05:45:00.082Z"
     }
   ],
-  "lastUpdated": "2026-12-22T04:42:58.597Z"
+  "lastUpdated": "2026-12-22T04:43:04.396Z"
 }
