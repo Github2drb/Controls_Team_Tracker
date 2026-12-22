@@ -375,10 +375,17 @@
           "date": "2026-11-30",
           "type": "update",
           "createdAt": "2026-11-30T11:11:39.468Z"
+        },
+        {
+          "id": "c-1797916910774",
+          "text": "Teams meeting with MD. expressed disappointment in work and planning and asked to move out of office.",
+          "date": "2026-12-22",
+          "type": "note",
+          "createdAt": "2026-12-22T05:21:50.774Z"
         }
       ],
       "dismissedMissed": []
     }
   },
-  "lastUpdated": "2026-11-30T11:11:39.468Z"
+  "lastUpdated": "2026-12-22T05:21:50.774Z"
 }
