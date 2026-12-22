@@ -536,7 +536,7 @@
       "message": "3A-IE1-26042 3A-IE1-26043 -INDIC-Wave Soldering Machine Conv: 25 engineer-days spent beyond the original plan (resource locked till 31 Jul 26 (now 31 Aug 26, +31d); customer target 02 Jul 26 (now 31 Aug 26, +60d)). Loss ≈ ₹2,50,000. Mostly Dhanesh M 25d.",
       "type": "warning",
       "link": "/project-tracker",
-      "isTicker": true,
+      "isTicker": false,
       "readBy": [
         "device-t0t4nve89"
       ],
@@ -635,5 +635,5 @@
       "createdAt": "2026-12-20T05:45:00.082Z"
     }
   ],
-  "lastUpdated": "2026-12-22T04:42:50.033Z"
+  "lastUpdated": "2026-12-22T04:42:52.086Z"
 }
