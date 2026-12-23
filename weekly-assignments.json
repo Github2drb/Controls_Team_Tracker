@@ -6596,7 +6596,7 @@
           "taskName": "Provision to store Calibration bench data in main plc",
           "type": "weekly",
           "assignedDate": "2026-11-25",
-          "status": "not_started",
+          "status": "in_progress",
           "targetDate": "2026-11-25"
         }
       ],
