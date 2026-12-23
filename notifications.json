@@ -570,7 +570,7 @@
       "message": "3A-CC1-26100 – Classified Cycling-Calibration Test Bench: 10 engineer-days spent beyond the original plan (resource locked till 30 Nov 26 (now 31 Dec 26, +31d); customer target 30 Sept 26 (now 30 Dec 26, +91d)). Loss ≈ ₹1,00,000. Mostly Veeresh M 10d.",
       "type": "warning",
       "link": "/project-tracker",
-      "isTicker": true,
+      "isTicker": false,
       "readBy": [
         "device-t0t4nve89",
         "admin"
@@ -649,5 +649,5 @@
       "createdAt": "2026-12-20T05:45:00.082Z"
     }
   ],
-  "lastUpdated": "2026-12-23T05:58:19.393Z"
+  "lastUpdated": "2026-12-23T05:58:21.027Z"
 }
