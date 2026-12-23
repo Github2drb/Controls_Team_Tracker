@@ -6704,7 +6704,7 @@
           "taskName": "S.A.T Completion and Sign off",
           "type": "weekly",
           "assignedDate": "2026-11-27",
-          "status": "not_started",
+          "status": "in_progress",
           "targetDate": "2026-11-27"
         }
       ],
