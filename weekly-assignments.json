@@ -7688,7 +7688,7 @@
           "taskName": "Stn1B OD Sensor Value reading",
           "type": "daily",
           "assignedDate": "2026-12-23",
-          "status": "not_started",
+          "status": "in_progress",
           "targetDate": "2026-12-23"
         }
       ],
