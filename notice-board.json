@@ -382,10 +382,17 @@
           "date": "2026-12-22",
           "type": "note",
           "createdAt": "2026-12-22T05:21:50.774Z"
+        },
+        {
+          "id": "c-1798000621754",
+          "text": "Dhanesh has been assigned to Spain project headed by Rajiv Gandhi",
+          "date": "2026-12-23",
+          "type": "note",
+          "createdAt": "2026-12-23T04:37:01.754Z"
         }
       ],
       "dismissedMissed": []
     }
   },
-  "lastUpdated": "2026-12-22T05:21:50.774Z"
+  "lastUpdated": "2026-12-23T04:37:01.754Z"
 }
