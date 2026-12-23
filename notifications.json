@@ -528,7 +528,7 @@
       "message": "3A-AD1-26046 ASAHI DENSO-Switch Endurance Testing Station: 32 engineer-days spent beyond the original plan (resource locked till 30 Jun 26 (now 11 Sept 26, +73d); customer target 31 May 26 (now 27 Aug 26, +88d)). Loss ≈ ₹3,20,000. Mostly Dhanesh M 25d, Santhosh N 7d.",
       "type": "warning",
       "link": "/project-tracker",
-      "isTicker": true,
+      "isTicker": false,
       "readBy": [
         "device-t0t4nve89",
         "admin"
@@ -649,5 +649,5 @@
       "createdAt": "2026-12-20T05:45:00.082Z"
     }
   ],
-  "lastUpdated": "2026-12-23T05:58:17.952Z"
+  "lastUpdated": "2026-12-23T05:58:19.393Z"
 }
