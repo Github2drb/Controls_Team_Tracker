@@ -500,7 +500,7 @@
       "message": "3A-TC-26039 Assy_Stn_for_46P_and_6P_Connector: 37 engineer-days spent beyond the original plan (resource locked till 30 Jun 26 (now 18 Dec 26, +171d); customer target 01 Jun 26 (now 17 Dec 26, +199d)). Loss ≈ ₹3,70,000. Mostly Eswanth Potnuri 17d, Deekshitha HC 7.5d, Swapnil Pradip Patil 7.5d.",
       "type": "warning",
       "link": "/project-tracker",
-      "isTicker": true,
+      "isTicker": false,
       "readBy": [
         "device-t0t4nve89",
         "admin"
@@ -649,5 +649,5 @@
       "createdAt": "2026-12-20T05:45:00.082Z"
     }
   ],
-  "lastUpdated": "2026-12-23T05:58:13.656Z"
+  "lastUpdated": "2026-12-23T05:58:17.952Z"
 }
