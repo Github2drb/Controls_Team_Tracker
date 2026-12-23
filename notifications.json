@@ -414,29 +414,23 @@
     },
     {
       "id": "delay-dk125110oduassemblyautoline",
-      "title": "Delay loss ₹12,15,000 — DK1-25110- ODU Assembly auto line",
-      "message": "DK1-25110- ODU Assembly auto line: 121.5 engineer-days spent beyond the original plan (resource locked till 30 Mar 26 (now 18 Dec 26, +263d); customer target 18 Feb 26 (now 17 Dec 26, +302d)). Loss ≈ ₹12,15,000. Mostly Susanth K M 98d, Harsha K 12.5d, Santhosh N 6d.",
+      "title": "Delay loss ₹12,25,000 — DK1-25110- ODU Assembly auto line",
+      "message": "DK1-25110- ODU Assembly auto line: 122.5 engineer-days spent beyond the original plan (resource locked till 30 Mar 26 (now 18 Dec 26, +263d); customer target 18 Feb 26 (now 17 Dec 26, +302d)). Loss ≈ ₹12,25,000. Mostly Susanth K M 99d, Harsha K 12.5d, Santhosh N 6d.",
       "type": "warning",
       "link": "/project-tracker",
       "isTicker": false,
-      "readBy": [
-        "device-t0t4nve89",
-        "admin"
-      ],
+      "readBy": [],
       "author": "Delay monitor",
       "createdAt": "2026-12-20T05:45:00.082Z"
     },
     {
       "id": "delay-3A-CC1-26040",
-      "title": "Delay loss ₹11,70,000 — 3A-CC1-26040 Classified Cycling-7SP HUB ASSEMBLY & EO",
-      "message": "3A-CC1-26040 Classified Cycling-7SP HUB ASSEMBLY & EO: 117 engineer-days spent beyond the original plan (resource locked till 31 Jul 26 (now 26 Dec 26, +148d); customer target 26 Jun 26 (now 25 Dec 26, +182d)). Loss ≈ ₹11,70,000. Mostly Ramkumar Annamalai 72.5d, Indrakumar 37d, Swapnil Pradip Patil 7.5d.",
+      "title": "Delay loss ₹11,90,000 — 3A-CC1-26040 Classified Cycling-7SP HUB ASSEMBLY & EO",
+      "message": "3A-CC1-26040 Classified Cycling-7SP HUB ASSEMBLY & EO: 119 engineer-days spent beyond the original plan (resource locked till 31 Jul 26 (now 26 Dec 26, +148d); customer target 26 Jun 26 (now 25 Dec 26, +182d)). Loss ≈ ₹11,90,000. Mostly Ramkumar Annamalai 73.5d, Indrakumar 38d, Swapnil Pradip Patil 7.5d.",
       "type": "warning",
       "link": "/project-tracker",
       "isTicker": false,
-      "readBy": [
-        "device-t0t4nve89",
-        "admin"
-      ],
+      "readBy": [],
       "author": "Delay monitor",
       "createdAt": "2026-12-20T05:45:00.082Z"
     },
@@ -651,5 +645,5 @@
       "createdAt": "2026-12-20T05:45:00.082Z"
     }
   ],
-  "lastUpdated": "2026-12-22T06:32:39.733Z"
+  "lastUpdated": "2026-12-23T04:29:10.251Z"
 }
