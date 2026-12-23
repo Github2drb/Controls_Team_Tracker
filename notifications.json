@@ -420,7 +420,8 @@
       "link": "/project-tracker",
       "isTicker": false,
       "readBy": [
-        "device-t0t4nve89"
+        "device-t0t4nve89",
+        "admin"
       ],
       "author": "Delay monitor",
       "createdAt": "2026-12-20T05:45:00.082Z"
@@ -433,7 +434,8 @@
       "link": "/project-tracker",
       "isTicker": false,
       "readBy": [
-        "device-t0t4nve89"
+        "device-t0t4nve89",
+        "admin"
       ],
       "author": "Delay monitor",
       "createdAt": "2026-12-20T05:45:00.082Z"
@@ -649,5 +651,5 @@
       "createdAt": "2026-12-20T05:45:00.082Z"
     }
   ],
-  "lastUpdated": "2026-12-23T05:58:21.027Z"
+  "lastUpdated": "2026-12-23T05:58:30.838Z"
 }
