@@ -444,7 +444,7 @@
       "message": "3A-DK1-25077 Dehydration Project: 95 engineer-days spent beyond the original plan (resource locked till 31 Jan 26 (now 10 Sept 26, +222d); customer target 20 Jan 26 (now 11 Sept 26, +234d)). Loss ≈ ₹9,50,000. Mostly Harsha K 67.5d, Susanth K M 12.5d, Santhosh N 7d.",
       "type": "warning",
       "link": "/project-tracker",
-      "isTicker": true,
+      "isTicker": false,
       "readBy": [
         "device-t0t4nve89",
         "admin"
@@ -649,5 +649,5 @@
       "createdAt": "2026-12-20T05:45:00.082Z"
     }
   ],
-  "lastUpdated": "2026-12-23T05:36:19.977Z"
+  "lastUpdated": "2026-12-23T05:58:13.656Z"
 }
