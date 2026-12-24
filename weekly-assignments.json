@@ -7223,7 +7223,7 @@
       "internalTarget": "2027-02-22",
       "customerTarget": "2027-02-25",
       "tasks": [],
-      "currentStatus": "not_started",
+      "currentStatus": "handed_to_another",
       "constraint": "14-12-26 Still now project number not yet created"
     },
     {
@@ -7758,5 +7758,5 @@
       "constraint": ""
     }
   ],
-  "lastUpdated": "2026-12-24T05:03:45.602Z"
+  "lastUpdated": "2026-12-24T05:04:00.175Z"
 }
