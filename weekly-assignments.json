@@ -7666,8 +7666,9 @@
           "taskName": "Stn2 & 3 Greasing Count check revalidation",
           "type": "daily",
           "assignedDate": "2026-12-22",
-          "status": "in_progress",
-          "targetDate": "2026-12-22"
+          "status": "completed",
+          "targetDate": "2026-12-22",
+          "completionDate": "2026-12-24"
         }
       ],
       "currentStatus": "in_progress",
