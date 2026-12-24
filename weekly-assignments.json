@@ -7726,7 +7726,37 @@
       ],
       "currentStatus": "in_progress",
       "constraint": ""
+    },
+    {
+      "id": "wa-1798088099163",
+      "engineerName": "Indrakumar",
+      "weekStart": "2026-12-21",
+      "projectName": "[3A-CC1-26040] Classified Cycling-7SP HUB ASSEMBLY & EO",
+      "resourceLockedFrom": "",
+      "resourceLockedTill": "",
+      "internalTarget": "",
+      "customerTarget": "",
+      "tasks": [
+        {
+          "id": "t-1798088086335",
+          "taskName": "Project Production and Training Support",
+          "type": "daily",
+          "assignedDate": "2026-12-24",
+          "status": "not_started",
+          "targetDate": "2026-12-24"
+        },
+        {
+          "id": "t-1798088095980",
+          "taskName": "Barcode Scanning",
+          "type": "daily",
+          "assignedDate": "2026-12-24",
+          "status": "not_started",
+          "targetDate": "2026-12-24"
+        }
+      ],
+      "currentStatus": "in_progress",
+      "constraint": ""
     }
   ],
-  "lastUpdated": "2026-12-24T04:53:16.214Z"
+  "lastUpdated": "2026-12-24T04:54:59.163Z"
 }
