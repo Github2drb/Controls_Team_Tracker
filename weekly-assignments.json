@@ -7696,7 +7696,37 @@
       ],
       "currentStatus": "in_progress",
       "constraint": ""
+    },
+    {
+      "id": "wa-1798087995591",
+      "engineerName": "Susanth K M",
+      "weekStart": "2026-12-21",
+      "projectName": "3A-DK2-25142_STEP 4 - Dehydration",
+      "resourceLockedFrom": "",
+      "resourceLockedTill": "",
+      "internalTarget": "",
+      "customerTarget": "",
+      "tasks": [
+        {
+          "id": "t-1798087976545",
+          "taskName": "Pirani gauge Serial Communication with FX5U PLC",
+          "type": "weekly",
+          "assignedDate": "2026-12-24",
+          "status": "not_started",
+          "targetDate": "2026-12-24"
+        },
+        {
+          "id": "t-1798087993061",
+          "taskName": "Banner Radio Signal Powerup and Check",
+          "type": "weekly",
+          "assignedDate": "2026-12-24",
+          "status": "not_started",
+          "targetDate": "2026-12-24"
+        }
+      ],
+      "currentStatus": "in_progress",
+      "constraint": ""
     }
   ],
-  "lastUpdated": "2026-12-24T04:38:49.146Z"
+  "lastUpdated": "2026-12-24T04:53:16.214Z"
 }
