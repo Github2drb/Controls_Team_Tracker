@@ -131,7 +131,7 @@
       "ü",
       "ü",
       "ü",
-      "y"
+      "WCA"
     ],
     "proj-11": [
       "ü",
@@ -168,8 +168,8 @@
       "ü",
       "ü",
       "ü",
-      "PC",
-      "y"
+      "ü",
+      "ü"
     ],
     "proj-15": [
       "ü",
@@ -321,7 +321,7 @@
       "ü",
       "ü",
       "ü",
-      "PS"
+      "WCA"
     ],
     "live-3a-s03-25066-d8-press-in-blind-hole-receptacle-auto-assembly-southco": [
       "ü",
@@ -338,7 +338,7 @@
       "ü",
       "ü",
       "ü",
-      "ü",
+      "PS",
       "PC",
       "û"
     ],
@@ -847,20 +847,10 @@
       "engineer": "—"
     },
     {
-      "id": "live-pipe-shrinkage-fitting-machine",
-      "name": "Pipe shrinkage & Fitting machine",
-      "engineer": "Baskar"
-    },
-    {
-      "id": "live-tack-welding-machine",
-      "name": "Tack Welding Machine",
-      "engineer": "Baskar"
-    },
-    {
       "id": "live-trumpf-sheet-bending",
       "name": "Trumpf Sheet Bending",
       "engineer": "Dhanesh M"
     }
   ],
-  "lastUpdated": "2026-12-22T04:57:53.439Z"
+  "lastUpdated": "2026-12-24T05:06:35.266Z"
 }
