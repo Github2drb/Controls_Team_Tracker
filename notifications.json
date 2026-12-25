@@ -414,8 +414,8 @@
     },
     {
       "id": "delay-dk125110oduassemblyautoline",
-      "title": "Delay loss ₹12,15,000 — DK1-25110- ODU Assembly auto line",
-      "message": "DK1-25110- ODU Assembly auto line: 121.5 engineer-days spent beyond the original plan (resource locked till 30 Mar 26 (now 18 Dec 26, +263d); customer target 18 Feb 26 (now 17 Dec 26, +302d)). Loss ≈ ₹12,15,000. Mostly Susanth K M 98d, Harsha K 12.5d, Santhosh N 6d.",
+      "title": "Delay loss ₹12,20,000 — DK1-25110- ODU Assembly auto line",
+      "message": "DK1-25110- ODU Assembly auto line: 122 engineer-days spent beyond the original plan (resource locked till 30 Mar 26 (now 18 Dec 26, +263d); customer target 18 Feb 26 (now 17 Dec 26, +302d)). Loss ≈ ₹12,20,000. Mostly Susanth K M 98.5d, Harsha K 12.5d, Santhosh N 6d.",
       "type": "warning",
       "link": "/project-tracker",
       "isTicker": false,
@@ -428,8 +428,8 @@
     },
     {
       "id": "delay-3A-CC1-26040",
-      "title": "Delay loss ₹12,10,000 — 3A-CC1-26040 Classified Cycling-7SP HUB ASSEMBLY & EO",
-      "message": "3A-CC1-26040 Classified Cycling-7SP HUB ASSEMBLY & EO: 121 engineer-days spent beyond the original plan (resource locked till 31 Jul 26 (now 26 Dec 26, +148d); customer target 26 Jun 26 (now 25 Dec 26, +182d)). Loss ≈ ₹12,10,000. Mostly Ramkumar Annamalai 74.5d, Indrakumar 39d, Swapnil Pradip Patil 7.5d.",
+      "title": "Delay loss ₹12,30,000 — 3A-CC1-26040 Classified Cycling-7SP HUB ASSEMBLY & EO",
+      "message": "3A-CC1-26040 Classified Cycling-7SP HUB ASSEMBLY & EO: 123 engineer-days spent beyond the original plan (resource locked till 31 Jul 26 (now 26 Dec 26, +148d); customer target 26 Jun 26 (now 25 Dec 26, +182d)). Loss ≈ ₹12,30,000. Mostly Ramkumar Annamalai 75.5d, Indrakumar 40d, Swapnil Pradip Patil 7.5d.",
       "type": "warning",
       "link": "/project-tracker",
       "isTicker": false,
@@ -638,8 +638,8 @@
     },
     {
       "id": "delay-3A-DK2-25142",
-      "title": "Delay loss ₹45,000 — 3A-DK2-25142 STEP 4 - Dehydration",
-      "message": "3A-DK2-25142 STEP 4 - Dehydration: 4.5 engineer-days spent beyond the original plan (resource locked till 31 Jul 26 (now 31 Dec 26, +153d); customer target 30 Jun 26 (now 31 Dec 26, +184d)). Loss ≈ ₹45,000. Mostly Harsha K 2.5d, Susanth K M 2d.",
+      "title": "Delay loss ₹50,000 — 3A-DK2-25142 STEP 4 - Dehydration",
+      "message": "3A-DK2-25142 STEP 4 - Dehydration: 5 engineer-days spent beyond the original plan (resource locked till 31 Jul 26 (now 31 Dec 26, +153d); customer target 30 Jun 26 (now 31 Dec 26, +184d)). Loss ≈ ₹50,000. Mostly Harsha K 2.5d, Susanth K M 2.5d.",
       "type": "warning",
       "link": "/project-tracker",
       "isTicker": false,
@@ -651,5 +651,5 @@
       "createdAt": "2026-12-20T05:45:00.082Z"
     }
   ],
-  "lastUpdated": "2026-12-24T05:00:12.491Z"
+  "lastUpdated": "2026-12-25T00:04:23.105Z"
 }
