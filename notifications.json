@@ -428,22 +428,19 @@
     },
     {
       "id": "delay-3A-CC1-26040",
-      "title": "Delay loss ₹12,30,000 — 3A-CC1-26040 Classified Cycling-7SP HUB ASSEMBLY & EO",
-      "message": "3A-CC1-26040 Classified Cycling-7SP HUB ASSEMBLY & EO: 123 engineer-days spent beyond the original plan (resource locked till 31 Jul 26 (now 26 Dec 26, +148d); customer target 26 Jun 26 (now 25 Dec 26, +182d)). Loss ≈ ₹12,30,000. Mostly Ramkumar Annamalai 75.5d, Indrakumar 40d, Swapnil Pradip Patil 7.5d.",
+      "title": "Delay loss ₹12,50,000 — 3A-CC1-26040 Classified Cycling-7SP HUB ASSEMBLY & EO",
+      "message": "3A-CC1-26040 Classified Cycling-7SP HUB ASSEMBLY & EO: 125 engineer-days spent beyond the original plan (resource locked till 31 Jul 26 (now 26 Dec 26, +148d); customer target 26 Jun 26 (now 25 Dec 26, +182d)). Loss ≈ ₹12,50,000. Mostly Ramkumar Annamalai 76.5d, Indrakumar 41d, Swapnil Pradip Patil 7.5d.",
       "type": "warning",
       "link": "/project-tracker",
       "isTicker": false,
-      "readBy": [
-        "device-t0t4nve89",
-        "admin"
-      ],
+      "readBy": [],
       "author": "Delay monitor",
       "createdAt": "2026-12-20T05:45:00.082Z"
     },
     {
       "id": "delay-3A-DK1-25077",
-      "title": "Delay loss ₹9,50,000 — 3A-DK1-25077 Dehydration Project",
-      "message": "3A-DK1-25077 Dehydration Project: 95 engineer-days spent beyond the original plan (resource locked till 31 Jan 26 (now 10 Sept 26, +222d); customer target 20 Jan 26 (now 11 Sept 26, +234d)). Loss ≈ ₹9,50,000. Mostly Harsha K 67.5d, Susanth K M 12.5d, Santhosh N 7d.",
+      "title": "Delay loss ₹9,60,000 — 3A-DK1-25077 Dehydration Project",
+      "message": "3A-DK1-25077 Dehydration Project: 96 engineer-days spent beyond the original plan (resource locked till 31 Jan 26 (now 10 Sept 26, +222d); customer target 20 Jan 26 (now 11 Sept 26, +234d)). Loss ≈ ₹9,60,000. Mostly Harsha K 67.5d, Susanth K M 13.5d, Santhosh N 7d.",
       "type": "warning",
       "link": "/project-tracker",
       "isTicker": false,
@@ -651,5 +648,5 @@
       "createdAt": "2026-12-20T05:45:00.082Z"
     }
   ],
-  "lastUpdated": "2026-12-25T00:04:23.105Z"
+  "lastUpdated": "2026-12-28T04:51:36.634Z"
 }
