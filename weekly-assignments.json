@@ -7778,7 +7778,29 @@
       ],
       "currentStatus": "in_progress",
       "constraint": ""
+    },
+    {
+      "id": "wa-1798432804641",
+      "engineerName": "Ramkumar Annamalai",
+      "weekStart": "2026-12-28",
+      "projectName": "[3A-CC1-26040] Classified Cycling-7SP HUB ASSEMBLY & EO",
+      "resourceLockedFrom": "",
+      "resourceLockedTill": "",
+      "internalTarget": "",
+      "customerTarget": "",
+      "tasks": [
+        {
+          "id": "t-1798432798621",
+          "taskName": "Online support for line production",
+          "type": "weekly",
+          "assignedDate": "2026-12-28",
+          "status": "not_started",
+          "targetDate": "2026-12-28"
+        }
+      ],
+      "currentStatus": "in_progress",
+      "constraint": ""
     }
   ],
-  "lastUpdated": "2026-12-28T04:39:43.122Z"
+  "lastUpdated": "2026-12-28T04:40:04.642Z"
 }
