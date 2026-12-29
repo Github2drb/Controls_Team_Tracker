@@ -22,7 +22,28 @@
       "createdBy": "Admin",
       "createdAt": "2026-12-29T09:49:37.994Z",
       "lastUpdated": "2026-12-29T09:49:59.881Z"
+    },
+    {
+      "id": "plc-1798538006824-i4uk3",
+      "name": "SMC Drive Point Table Library with Frontend",
+      "category": "SMC Ethernet_Ip Communication",
+      "description": "SMC Actuator Library with front end for testing in Point Table Mode.",
+      "versions": [
+        {
+          "version": 1,
+          "filename": "LEKFS25_HMI.zip",
+          "path": "PLC_Library/SMC Ethernet_Ip Communication/smc-drive-point-table-library-with-frontend/v1__LEKFS25_HMI.zip",
+          "downloadUrl": "https://raw.githubusercontent.com/Github2drb/Controls_Team_Tracker/main/PLC_Library/SMC%20Ethernet_Ip%20Communication/smc-drive-point-table-library-with-frontend/v1__LEKFS25_HMI.zip",
+          "size": 33593,
+          "uploadedBy": "Admin",
+          "uploadedAt": "2026-12-29T09:53:25.211Z",
+          "approvals": []
+        }
+      ],
+      "createdBy": "Admin",
+      "createdAt": "2026-12-29T09:53:25.211Z",
+      "lastUpdated": "2026-12-29T09:53:25.211Z"
     }
   ],
-  "lastUpdated": "2026-12-29T09:49:59.881Z"
+  "lastUpdated": "2026-12-29T09:53:25.211Z"
 }
