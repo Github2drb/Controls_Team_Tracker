@@ -15,14 +15,13 @@
           "uploadedBy": "Admin",
           "uploadedAt": "2026-12-29T09:49:37.994Z",
           "approvals": [
-            "Admin",
-            "Harsha K"
+            "Admin"
           ]
         }
       ],
       "createdBy": "Admin",
       "createdAt": "2026-12-29T09:49:37.994Z",
-      "lastUpdated": "2026-12-30T08:57:03.689Z"
+      "lastUpdated": "2026-12-30T08:57:07.542Z"
     },
     {
       "id": "plc-1798538006824-i4uk3",
@@ -152,5 +151,5 @@
       "lastUpdated": "2026-12-30T04:48:57.176Z"
     }
   ],
-  "lastUpdated": "2026-12-30T08:57:03.689Z"
+  "lastUpdated": "2026-12-30T08:57:07.542Z"
 }
