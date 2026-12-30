@@ -1,0 +1,23 @@
+{
+  "projects": {
+    "dk1-25110- odu assembly auto line": {
+      "projectName": "DK1-25110- ODU Assembly auto line",
+      "allocations": {
+        "installation_commissioning": {
+          "startDate": "2027-01-04",
+          "allocatedDays": 5
+        },
+        "sat": {
+          "startDate": "",
+          "allocatedDays": 0
+        },
+        "signoff": {
+          "startDate": "",
+          "allocatedDays": 0
+        }
+      },
+      "entries": []
+    }
+  },
+  "lastUpdated": "2026-12-30T05:19:44.384Z"
+}
