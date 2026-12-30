@@ -126,7 +126,28 @@
       "createdBy": "Admin",
       "createdAt": "2026-12-30T04:47:46.579Z",
       "lastUpdated": "2026-12-30T04:47:53.304Z"
+    },
+    {
+      "id": "plc-1798606132435-h4ydp",
+      "name": "Festo FX5U Communication",
+      "category": "Festo EIP Block",
+      "description": "FX5U communication with Festo CMMT Drive for various controls",
+      "versions": [
+        {
+          "version": 1,
+          "filename": "Mitsubishi_FX5U_EthernetIP.zip",
+          "path": "PLC_Library/Festo EIP Block/festo-fx5u-communication/v1__Mitsubishi_FX5U_EthernetIP.zip",
+          "downloadUrl": "https://raw.githubusercontent.com/Github2drb/Controls_Team_Tracker/main/PLC_Library/Festo%20EIP%20Block/festo-fx5u-communication/v1__Mitsubishi_FX5U_EthernetIP.zip",
+          "size": 5365467,
+          "uploadedBy": "Admin",
+          "uploadedAt": "2026-12-30T04:48:48.308Z",
+          "approvals": []
+        }
+      ],
+      "createdBy": "Admin",
+      "createdAt": "2026-12-30T04:48:48.308Z",
+      "lastUpdated": "2026-12-30T04:48:48.308Z"
     }
   ],
-  "lastUpdated": "2026-12-30T04:47:53.304Z"
+  "lastUpdated": "2026-12-30T04:48:48.308Z"
 }
