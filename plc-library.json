@@ -118,13 +118,15 @@
           "size": 183575,
           "uploadedBy": "Admin",
           "uploadedAt": "2026-12-30T04:47:46.579Z",
-          "approvals": []
+          "approvals": [
+            "Admin"
+          ]
         }
       ],
       "createdBy": "Admin",
       "createdAt": "2026-12-30T04:47:46.579Z",
-      "lastUpdated": "2026-12-30T04:47:46.579Z"
+      "lastUpdated": "2026-12-30T04:47:53.304Z"
     }
   ],
-  "lastUpdated": "2026-12-30T04:47:46.579Z"
+  "lastUpdated": "2026-12-30T04:47:53.304Z"
 }
