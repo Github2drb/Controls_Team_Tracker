@@ -56,6 +56,34 @@
           "daysNeeded": null,
           "createdAt": "2026-09-10T07:33:21.453Z",
           "updatedAt": "2026-09-10T07:57:55.367Z"
+        },
+        {
+          "id": "my9qcl4mj6gxym",
+          "date": "2027-01-04",
+          "engineer": "Admin",
+          "stationId": "general",
+          "stationLabel": "General / Whole Project",
+          "targetCount": 2,
+          "targetDescription": "Machine warm-up",
+          "completedCount": 0,
+          "completedDescription": "",
+          "pendingDescription": "",
+          "constraints": "",
+          "postponedDescription": "",
+          "postponedReason": "",
+          "daysNeeded": null,
+          "phase": "signoff",
+          "plannedDays": 5,
+          "supplierSupport": {
+            "needed": false,
+            "type": "",
+            "detail": ""
+          },
+          "additionalHardware": "",
+          "additionalSoftware": "",
+          "attachments": [],
+          "createdAt": "2026-12-30T06:04:22.135Z",
+          "updatedAt": "2026-12-30T06:04:22.135Z"
         }
       ]
     },
@@ -155,5 +183,5 @@
       ]
     }
   },
-  "lastUpdated": "2026-10-15T13:15:03.950Z"
+  "lastUpdated": "2026-12-30T06:04:22.135Z"
 }
