@@ -233,5 +233,16 @@
     "updatedAt": "2026-10-08T05:13:09.132Z",
     "alarms": [],
     "updatedBy": "admin"
+  },
+  {
+    "projectName": "3A-DK2-25143_STEP 4-Leak Testing Machine",
+    "synopsis": "",
+    "plcArchitecture": "",
+    "safetyLayout": "Keyence Safety PLC, E-Stop at Multiple Location",
+    "hasMultipleStations": false,
+    "stations": [],
+    "updatedAt": "2026-12-30T10:56:31.607Z",
+    "alarms": [],
+    "updatedBy": "admin"
   }
 ]
