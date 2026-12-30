@@ -428,8 +428,8 @@
     },
     {
       "id": "delay-3A-CC1-26040",
-      "title": "Delay loss ₹12,70,000 — 3A-CC1-26040 Classified Cycling-7SP HUB ASSEMBLY & EO",
-      "message": "3A-CC1-26040 Classified Cycling-7SP HUB ASSEMBLY & EO: 127 engineer-days spent beyond the original plan (resource locked till 31 Jul 26 (now 26 Dec 26, +148d); customer target 26 Jun 26 (now 25 Dec 26, +182d)). Loss ≈ ₹12,70,000. Mostly Ramkumar Annamalai 77.5d, Indrakumar 42d, Swapnil Pradip Patil 7.5d.",
+      "title": "Delay loss ₹12,90,000 — 3A-CC1-26040 Classified Cycling-7SP HUB ASSEMBLY & EO",
+      "message": "3A-CC1-26040 Classified Cycling-7SP HUB ASSEMBLY & EO: 129 engineer-days spent beyond the original plan (resource locked till 31 Jul 26 (now 26 Dec 26, +148d); customer target 26 Jun 26 (now 25 Dec 26, +182d)). Loss ≈ ₹12,90,000. Mostly Ramkumar Annamalai 78.5d, Indrakumar 43d, Swapnil Pradip Patil 7.5d.",
       "type": "warning",
       "link": "/project-tracker",
       "isTicker": false,
@@ -441,8 +441,8 @@
     },
     {
       "id": "delay-3A-DK1-25077",
-      "title": "Delay loss ₹9,70,000 — 3A-DK1-25077 Dehydration Project",
-      "message": "3A-DK1-25077 Dehydration Project: 97 engineer-days spent beyond the original plan (resource locked till 31 Jan 26 (now 10 Sept 26, +222d); customer target 20 Jan 26 (now 11 Sept 26, +234d)). Loss ≈ ₹9,70,000. Mostly Harsha K 67.5d, Susanth K M 14.5d, Santhosh N 7d.",
+      "title": "Delay loss ₹9,80,000 — 3A-DK1-25077 Dehydration Project",
+      "message": "3A-DK1-25077 Dehydration Project: 98 engineer-days spent beyond the original plan (resource locked till 31 Jan 26 (now 10 Sept 26, +222d); customer target 20 Jan 26 (now 11 Sept 26, +234d)). Loss ≈ ₹9,80,000. Mostly Harsha K 67.5d, Susanth K M 15.5d, Santhosh N 7d.",
       "type": "warning",
       "link": "/project-tracker",
       "isTicker": false,
@@ -650,5 +650,5 @@
       "createdAt": "2026-12-20T05:45:00.082Z"
     }
   ],
-  "lastUpdated": "2026-12-29T01:36:12.511Z"
+  "lastUpdated": "2026-12-30T04:11:53.414Z"
 }
