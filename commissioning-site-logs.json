@@ -8,8 +8,8 @@
           "allocatedDays": 5
         },
         "sat": {
-          "startDate": "",
-          "allocatedDays": 0
+          "startDate": "2026-12-07",
+          "allocatedDays": 5
         },
         "signoff": {
           "startDate": "",
@@ -19,5 +19,5 @@
       "entries": []
     }
   },
-  "lastUpdated": "2026-12-30T05:19:44.384Z"
+  "lastUpdated": "2026-12-30T05:20:03.765Z"
 }
