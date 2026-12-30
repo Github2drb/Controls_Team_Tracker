@@ -17,7 +17,25 @@
         }
       },
       "entries": []
+    },
+    "[3a-cc1-26040] classified cycling-7sp hub assembly & eo": {
+      "projectName": "[3A-CC1-26040] Classified Cycling-7SP HUB ASSEMBLY & EO",
+      "allocations": {
+        "installation_commissioning": {
+          "startDate": "",
+          "allocatedDays": 0
+        },
+        "sat": {
+          "startDate": "",
+          "allocatedDays": 0
+        },
+        "signoff": {
+          "startDate": "2026-12-30",
+          "allocatedDays": 2
+        }
+      },
+      "entries": []
     }
   },
-  "lastUpdated": "2026-12-30T05:20:46.793Z"
+  "lastUpdated": "2026-12-30T06:29:42.617Z"
 }
