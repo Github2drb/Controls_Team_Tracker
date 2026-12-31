@@ -2978,9 +2978,9 @@
     },
     "3A-GB1-26007": {
       "notifId": "delay-3A-GB1-26007",
-      "lastLossDays": 5,
+      "lastLossDays": 6,
       "lastNotifiedLossDays": 5,
-      "updatedAt": "2026-12-20T05:45:00.082Z"
+      "updatedAt": "2026-12-31T04:45:27.500Z"
     },
     "3A-SO1-25025": {
       "notifId": "delay-3A-SO1-25025",
@@ -3001,5 +3001,5 @@
       "updatedAt": "2026-12-25T00:04:23.105Z"
     }
   },
-  "lastUpdated": "2026-12-31T04:15:20.707Z"
+  "lastUpdated": "2026-12-31T04:45:28.677Z"
 }
