@@ -2906,15 +2906,15 @@
     },
     "3A-CC1-26040": {
       "notifId": "delay-3A-CC1-26040",
-      "lastLossDays": 129,
-      "lastNotifiedLossDays": 125,
-      "updatedAt": "2026-12-30T04:11:53.414Z"
+      "lastLossDays": 131,
+      "lastNotifiedLossDays": 131,
+      "updatedAt": "2026-12-31T04:15:19.201Z"
     },
     "3A-DK1-25077": {
       "notifId": "delay-3A-DK1-25077",
-      "lastLossDays": 98,
+      "lastLossDays": 99,
       "lastNotifiedLossDays": 95,
-      "updatedAt": "2026-12-30T04:11:53.414Z"
+      "updatedAt": "2026-12-31T04:15:19.201Z"
     },
     "3A-S03-25066": {
       "notifId": "delay-3A-S03-25066",
@@ -3001,5 +3001,5 @@
       "updatedAt": "2026-12-25T00:04:23.105Z"
     }
   },
-  "lastUpdated": "2026-12-30T04:11:54.719Z"
+  "lastUpdated": "2026-12-31T04:15:20.707Z"
 }
