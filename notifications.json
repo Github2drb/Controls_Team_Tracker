@@ -433,7 +433,9 @@
       "type": "warning",
       "link": "/project-tracker",
       "isTicker": false,
-      "readBy": [],
+      "readBy": [
+        "device-t0t4nve89"
+      ],
       "author": "Delay monitor",
       "createdAt": "2026-12-20T05:45:00.082Z"
     },
@@ -649,5 +651,5 @@
       "createdAt": "2026-12-20T05:45:00.082Z"
     }
   ],
-  "lastUpdated": "2026-12-31T04:15:19.201Z"
+  "lastUpdated": "2026-12-31T04:16:19.354Z"
 }
