@@ -179,9 +179,37 @@
           "daysNeeded": null,
           "createdAt": "2026-10-08T04:25:03.932Z",
           "updatedAt": "2026-10-08T04:25:03.932Z"
+        },
+        {
+          "id": "myb2ufn8kzsjrf",
+          "date": "2026-12-30",
+          "engineer": "Indrakumar",
+          "stationId": "general",
+          "stationLabel": "General / Whole Project",
+          "targetCount": 1,
+          "targetDescription": "MONITORING AUTO SEQUENCE AND CHECKING 1B OD",
+          "completedCount": 0,
+          "completedDescription": "",
+          "pendingDescription": "BOTH STATION 1A&1B NEED TO CHECK",
+          "constraints": "OD THROUGH TCP NOT STABLE",
+          "postponedDescription": "",
+          "postponedReason": "",
+          "daysNeeded": null,
+          "phase": "signoff",
+          "plannedDays": null,
+          "supplierSupport": {
+            "needed": false,
+            "type": "",
+            "detail": ""
+          },
+          "additionalHardware": "",
+          "additionalSoftware": "",
+          "attachments": [],
+          "createdAt": "2026-12-31T04:40:54.366Z",
+          "updatedAt": "2026-12-31T04:40:54.366Z"
         }
       ]
     }
   },
-  "lastUpdated": "2026-12-30T06:04:22.135Z"
+  "lastUpdated": "2026-12-31T04:40:54.366Z"
 }
