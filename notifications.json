@@ -596,8 +596,8 @@
     },
     {
       "id": "delay-3A-GB1-26007",
-      "title": "Delay loss ₹50,000 — 3A-GB1-26007 GE_Pressure Tester",
-      "message": "3A-GB1-26007 GE_Pressure Tester: 5 engineer-days spent beyond the original plan (resource locked till 20 May 26 (now 19 Dec 26, +213d); customer target 11 May 26 (now 18 Dec 26, +221d)). Loss ≈ ₹50,000. Mostly Dhanesh M 5d.",
+      "title": "Delay loss ₹60,000 — 3A-GB1-26007 GE_Pressure Tester",
+      "message": "3A-GB1-26007 GE_Pressure Tester: 6 engineer-days spent beyond the original plan (resource locked till 20 May 26 (now 19 Dec 26, +213d); customer target 11 May 26 (now 18 Dec 26, +221d)). Loss ≈ ₹60,000. Mostly Dhanesh M 6d.",
       "type": "warning",
       "link": "/project-tracker",
       "isTicker": false,
@@ -651,5 +651,5 @@
       "createdAt": "2026-12-20T05:45:00.082Z"
     }
   ],
-  "lastUpdated": "2026-12-31T04:16:19.354Z"
+  "lastUpdated": "2026-12-31T04:45:27.500Z"
 }
