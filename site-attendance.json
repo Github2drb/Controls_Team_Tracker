@@ -140,6 +140,11 @@
         "project": "[3A-CC1-26040] Classified Cycling-7SP HUB ASSEMBLY & EO",
         "updatedBy": "admin",
         "updatedAt": "2026-12-31T04:25:01.854Z"
+      },
+      "2026-12-30": {
+        "onSite": true,
+        "updatedBy": "admin",
+        "updatedAt": "2026-12-31T04:25:11.554Z"
       }
     },
     "Ramkumar Annamalai": {
@@ -157,5 +162,5 @@
       }
     }
   },
-  "lastUpdated": "2026-12-31T04:25:01.854Z"
+  "lastUpdated": "2026-12-31T04:25:11.554Z"
 }
