@@ -403,10 +403,17 @@
           "date": "2026-12-28",
           "type": "note",
           "createdAt": "2026-12-28T09:41:35.856Z"
+        },
+        {
+          "id": "c-1798703333493",
+          "text": "AIOI Connection check with new driver and unit without flap",
+          "date": "2026-12-31",
+          "type": "note",
+          "createdAt": "2026-12-31T07:48:53.493Z"
         }
       ],
       "dismissedMissed": []
     }
   },
-  "lastUpdated": "2026-12-28T09:41:35.856Z"
+  "lastUpdated": "2026-12-31T07:48:53.493Z"
 }
