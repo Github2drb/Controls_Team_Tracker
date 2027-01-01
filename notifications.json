@@ -421,7 +421,8 @@
       "isTicker": false,
       "readBy": [
         "device-t0t4nve89",
-        "admin"
+        "admin",
+        "device-nm8fimwig"
       ],
       "author": "Delay monitor",
       "createdAt": "2026-12-20T05:45:00.082Z"
@@ -649,5 +650,5 @@
       "createdAt": "2026-12-20T05:45:00.082Z"
     }
   ],
-  "lastUpdated": "2027-01-01T04:12:31.599Z"
+  "lastUpdated": "2027-01-01T05:02:02.340Z"
 }
